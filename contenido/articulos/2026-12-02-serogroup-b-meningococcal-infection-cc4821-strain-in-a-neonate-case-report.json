@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-02-serogroup-b-meningococcal-infection-cc4821-strain-in-a-neonate-case-report",
+  "estado": "pendiente",
+  "pmid": "43112150",
+  "doi": "10.1097/MD.0000000000051797",
+  "titulo": "Serogroup B meningococcal infection (CC4821 strain) in a neonate: Case report",
+  "tituloEs": null,
+  "revista": "Medicine",
+  "autores": [
+    "Li Z",
+    "Zhang Y",
+    "Tao Z",
+    "Zhang X",
+    "Zhu D",
+    "Li X",
+    "Huang S",
+    "Zhao B",
+    "Xu J"
+  ],
+  "fechaPublicacion": "2026 Nov 30",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Case Reports"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43112150/",
+  "resumenOriginal": "Rationale: Neisseria meningitidis (N meningitidis) is a Gram-negative bacterium and an important cause of serious invasive diseases, such as bacterial meningitis and septicemia. However, it is rarely implicated in invasive infections among neonates. Herein, we report a neonate with sepsis caused by N meningitidis of the CC4821 serogroup B strains in Yantai, Shandong Province, China. This is the first reported neonatal invasive meningococcal disease (IMD) case caused by Group B N meningitidis in Yantai City over the past decade.\n\nPatient concerns: A neonate was diagnosed with sepsis and meningitis 7 days after birth.\n\nDiagnoses: The diagnosis of this IMD case mainly relies on the patient's clinical features, including persistent fever and respiratory symptoms, along with positive blood culture for Neisseria meningitidis, markedly elevated white blood cell count, and reduced glucose and chloride levels.\n\nInterventions: The newborn was treated with a full dose of the sensitive antibiotic meropenem, combined with symptomatic and supportive care such as fever reduction and management of nutritional and water-electrolyte balance.\n\nOutcomes: The newborn was discharged home without any signs of neurological sequelae.\n\nLessons: For neonates with severe or respiratory-like symptoms in winter and spring, clinicians should consider IMD despite its rarity. Given the lack of a serogroup B vaccine in China and the bacterium's evolving antimicrobial resistance, enhancing nationwide surveillance and resistance testing is crucial to inform both antibiotic selection and public health prevention.",
+  "mesh": [
+    "Humans",
+    "Infant, Newborn",
+    "Anti-Bacterial Agents",
+    "China",
+    "Meningitis, Meningococcal",
+    "Meningococcal Infections",
+    "Meropenem",
+    "Neisseria meningitidis, Serogroup B",
+    "Sepsis",
+    "Thienamycins"
+  ],
+  "palabrasClave": [
+    "case report",
+    "meningitides serogroup B",
+    "meningitis",
+    "neonatal sepsis"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-02",
+  "publicadoEl": "2026-12-02",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-02-nationwide-surveillance-of-novel-antibiotics-for-multi-resistant-bacteria-in-ped",
+  "estado": "pendiente",
+  "pmid": "43110209",
+  "doi": "10.1016/j.idnow.2026.105400",
+  "titulo": "Nationwide surveillance of novel antibiotics for multi-resistant bacteria in pediatric infections",
+  "tituloEs": null,
+  "revista": "Infectious diseases now",
+  "autores": [
+    "Raymond J",
+    "Levy C",
+    "Pinquier D",
+    "Bridonneau C",
+    "Francois D",
+    "Tromeur T",
+    "Caseris M",
+    "Emeraud C",
+    "Ricco L",
+    "Toubiana J",
+    "Romain AS",
+    "Bizot E"
+  ],
+  "fechaPublicacion": "2026 Nov 28",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43110209/",
+  "resumenOriginal": "Background: This study aimed to describe the use of \"last-resort\" antibiotics in children and to assess the appropriateness of these prescriptions in accordance with the clinical and microbiological context.\n\nMethods: This multicenter retrospective observational study included children aged one day to 18&#x202f;years and treated in 13 pediatric wards between April 2023 and December 2025 with at least one last-resort antibiotic,. Prescriptions were independently reviewed for appropriateness by an expert committee. We defined two groups: Group A encompassed antibiotics targeting Gram-positive bacteria, and Group B comprised novel agents targeting Gram-negative bacteria.\n\nResults: Among 297 children, Group A included 260 children and Group B the remaining 37. In Group A, 156 infections were documented, primarily osteoarticular (23.1%) and central venous catheter-related (21.8%). Coagulase-negative staphylococci (n&#x202f;=&#x202f;85), methicillin-susceptible Staphylococcus aureus (n&#x202f;=&#x202f;22), and methicillin-resistant S. aureus (n&#x202f;=&#x202f;15) predominated. Empirical therapy accounted for 29% of prescriptions in Group A and 17.4% in Group B. With regard to the 37 documented infections, the prescriptions targeted infections due to AmpC or efflux-mediated resistance (n&#x202f;=&#x202f;5), as well as 19 carbapenemase and 5 ESBL producers respectively. Either alone or in combination, ceftazidime-avibactam was the most frequently prescribed antibiotic (n&#x202f;=&#x202f;21 children). Following expert review, 21.6% of prescriptions in Group A and 35.1% in Group B were deemed unjustified.\n\nConclusion: These findings reveal persistent challenges to optimal antibiotic prescription and suggest a need for closer collaboration between microbiologists and pediatric infectious disease physicians. Improved access to rapid molecular diagnostics and reinforced pediatric antimicrobial stewardship programs should contribute to appropriate use of last-resort antibiotics in children.",
+  "mesh": [],
+  "palabrasClave": [
+    "Antibiotics",
+    "Children",
+    "Infections",
+    "Multi-resistant bacteria"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Diagnóstico microbiológico",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 29,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-02",
+  "publicadoEl": "2026-12-02",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

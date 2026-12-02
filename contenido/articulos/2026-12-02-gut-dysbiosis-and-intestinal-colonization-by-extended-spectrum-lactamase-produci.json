@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-02-gut-dysbiosis-and-intestinal-colonization-by-extended-spectrum-lactamase-produci",
+  "estado": "pendiente",
+  "pmid": "43118900",
+  "doi": "10.3345/cep.2026.01970",
+  "titulo": "Gut dysbiosis and intestinal colonization by extended-spectrum β-lactamase-producing Enterobacterales in neonatal intensive care units: links to neonatal sepsis",
+  "tituloEs": null,
+  "revista": "Clinical and experimental pediatrics",
+  "autores": [
+    "Dash RK",
+    "Panda SS",
+    "Panda SK",
+    "Mohapatra I",
+    "Mohapatra S",
+    "Singh N",
+    "Nayak MK",
+    "Pattnaik D"
+  ],
+  "fechaPublicacion": "2026 Nov 26",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43118900/",
+  "resumenOriginal": "Neonatal sepsis remains a major contributor to illness and death among preterm neonates admitted to neonatal intensive care units (NICUs). Multidrug-resistant gram-negative bacteria, particularly extended-spectrum &#x3b2;-lactamase (ESBL)-producing Enterobacterales, represent a significant clinical challenge because of their high prevalence and antimicrobial resistance. The neonatal gut microbiome, which is profoundly disrupted in low-birth-weight and preterm neonates, is increasingly recognized as a critical determinant of intestinal colonization by antimicrobial-resistant organisms and subsequent systemic infection. This narrative review summarizes current evidence on the interrelationship between gut dysbiosis, gastrointestinal colonization by ESBL-producing Enterobacterales, antimicrobial resistance, and the pathogenesis of neonatal sepsis in NICU settings. Preterm neonates commonly exhibit an altered gut microbial composition showing reduced microbial diversity, diminished populations of beneficial commensal bacteria such as Bifidobacterium and Lactobacillus species, and increased abundance of Proteobacteria, particularly Klebsiella pneumoniae, Enterobacter species, and Escherichia coli. Gut immaturity and reduced production of short-chain fatty acids (SCFAs) further compromise intestinal barrier integrity and promote bacterial translocation into the systemic circulation. Colonization rates with ESBL-producing Enterobacterales in NICUs range from approximately 10% to over 54%, with blaCTX-M-15, frequently carried on mobile genetic elements, representing the predominant ESBL determinant worldwide. In a substantial proportion of neonates, intestinal colonization precedes bloodstream infection, highlighting the gut as a major reservoir for invasive disease. Major risk factors are low birth weight, prematurity, prolonged use of broad- spectrum antibiotics, formula feeding, invasive medical devices, cesarean delivery, and prolonged NICU hospitalization. Antimicrobial stewardship, infection prevention and control measures, microbiome surveillance, and microbiome-targeted interventions, including breast milk feeding and administration of probiotics, represent promising strategies to reduce ESBL colonization and subsequent neonatal sepsis. Gut dysbiosis is a critical precursor to ESBL colonization and invasive infection, underscoring the importance of integrating microbiome surveillance, molecular epidemiology, judicious antimicrobial stewardship, and evidence-based infection preventive strategies to reduce the burden of ESBL-associated neonatal sepsis.",
+  "mesh": [],
+  "palabrasClave": [
+    "Antimicrobial stewardship",
+    "Bacterial translocation",
+    "ESBL-producing Enterobacterales",
+    "Gut dysbiosis",
+    "Gut microbiome",
+    "Neonatal sepsis"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico"
+  ],
+  "puntaje": 34.5,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-02",
+  "publicadoEl": "2026-12-02",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
