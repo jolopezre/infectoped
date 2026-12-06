@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-06-multidrug-resistant-ralstonia-in-the-united-states-a-10-year-cohort-surveillance",
+  "estado": "pendiente",
+  "pmid": "43130578",
+  "doi": "10.1128/aac.01082-26",
+  "titulo": "Multidrug-resistant Ralstonia in the United States: a 10-year cohort surveillance to antimicrobials including OXA-active β-lactamase inhibitors",
+  "tituloEs": null,
+  "revista": "Antimicrobial agents and chemotherapy",
+  "autores": [
+    "Kenyon KA",
+    "Padgett AM",
+    "Fratoni AJ",
+    "Caverly LJ",
+    "Zurawski DV",
+    "Asempa TE"
+  ],
+  "fechaPublicacion": "2026 Dec 3",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43130578/",
+  "resumenOriginal": "Ralstonia species are emerging, opportunistic pathogens associated with infections in neonates and immunocompromised patients. Despite increasing case reports, comparative minimum inhibitory concentration (MIC) data remain scarce. Furthermore, Ralstonia can harbor diverse OXA-type &#x3b2;-lactamases; however, the efficacy of OXA-active &#x3b2;-lactamase inhibitors has not been investigated. We evaluated 102 clinical Ralstonia isolates (R. pickettii, R. mannitolilytica, and R. insidiosa) collected across the United States (2016-2025). Seven antibiotics were tested against all isolates via manual broth microdilution; a subset of isolates (2020-2025) was screened against five additional agents, including novel &#x3b2;-lactam/&#x3b2;-lactamase inhibitors and cefiderocol. MICs were recorded at 20 and 48 h to evaluate the impact of incubation time. Frequently labeled as a low-virulence pathogen, the neutropenic murine lung model was also utilized to assess pathogenicity among five representative strains. Trimethoprim-sulfamethoxazole (MIC&#x2089;&#x2080;: 0.25 mg/L), levofloxacin (1 mg/L), and minocycline (2 mg/L) demonstrated high potency. While all the &#x3b2;-lactams and avibactam-based agents exhibited elevated MICs, sulbactam-durlobactam was highly potent (1 mg/L) relative to sulbactam (8 mg/L). R. mannitolilytica demonstrated elevated &#x3b2;-lactam MICs compared with R. pickettii and R. insidiosa. Overall, MIC values remained stable between the 20- and 48-h readings. Bacterial growth in the lung model was observed in mice infected with R. mannitolilytica but not R. pickettii or R. insidiosa. These findings support trimethoprim-sulfamethoxazole, fluoroquinolones, and tetracyclines as viable treatment options. Among &#x3b2;-lactam agents, sulbactam-durlobactam shows potent activity due to extended Class D OXA coverage. Given species-level differences, additional studies are warranted to monitor resistance patterns, understand genus/species virulence, and optimize patient outcomes.",
+  "mesh": [],
+  "palabrasClave": [
+    "OXA",
+    "Ralstonia",
+    "multidrug-resistant"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-06",
+  "publicadoEl": "2026-12-06",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-06-risk-factors-for-mortality-in-neonates-with-bloodstream-infections-development-a",
+  "estado": "pendiente",
+  "pmid": "43135936",
+  "doi": "10.21037/tp-2026-0726",
+  "titulo": "Risk factors for mortality in neonates with bloodstream infections: development and validation of a nomogram",
+  "tituloEs": null,
+  "revista": "Translational pediatrics",
+  "autores": [
+    "Li JZ",
+    "Yu XX",
+    "Wang JH",
+    "Yang SH"
+  ],
+  "fechaPublicacion": "2026 Nov 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43135936/",
+  "resumenOriginal": "Background: Neonatal bloodstream infection (BSI) is one of the major causes of neonatal death. A prediction model for adverse outcomes may support risk stratification in neonates with BSIs; however, its clinical utility requires appropriate validation. This study aimed to develop and temporally validate a nomogram for predicting a study-defined composite outcome in neonates with BSIs.\n\nMethods: This single-center retrospective study evaluated predictors of a composite outcome comprising in-hospital death attributed to BSI or discharge against medical advice after clinical deterioration despite maximal therapy. Death after discharge was not confirmed. A nomogram was developed to estimate the probability of the study-defined composite outcome, and its predictive performance was evaluated. The clinical data of 181 neonates with BSIs admitted to Tianjin Central Hospital of Gynecology Obstetrics from September 2018 to September 2023 were used as the modeling cohort, whereas patients admitted from October 2023 to December 2024 at the same hospital constituted the temporal validation cohort. We analyzed the species and proportions of pathogens detected in blood cultures. The data were analyzed using R version 4.4.2. Least absolute shrinkage and selection operator (LASSO) regression and multivariate logistic regression were employed to identify predictors associated with the study-defined outcome. We then constructed a nomogram, and its performance was evaluated using the calibration curve, receiver operating characteristic curve and area under the curve (AUC).\n\nResults: The final nomogram incorporated six variables: gestational age (GA), Apgar score, respiratory distress, hyperbilirubinemia, procalcitonin (PCT), and carbapenem exposure. GA was retained after LASSO selection because of its established clinical relevance, although it did not reach conventional statistical significance in the multivariable model. Graphical calibration in the modeling cohort showed deviations between predicted probabilities and observed outcome proportions. In the modeling cohort, the nomogram had an AUC of 0.822, whereas the AUC was 0.863 in the temporal validation cohort, indicating good discriminative performance.\n\nConclusions: An exploratory six-variable nomogram was developed to predict the study-defined outcome and showed good discrimination in the modeling and same-center temporal validation cohorts. Graphical calibration showed deviations from ideal agreement in the modeling cohort. Further independent external validation and prospective evaluation of its clinical utility are required before clinical implementation.",
+  "mesh": [],
+  "palabrasClave": [
+    "Bloodstream infections (BSIs)",
+    "mortality",
+    "neonate",
+    "nomogram",
+    "risk factors"
+  ],
+  "temas": [
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 33,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-06",
+  "publicadoEl": "2026-12-06",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

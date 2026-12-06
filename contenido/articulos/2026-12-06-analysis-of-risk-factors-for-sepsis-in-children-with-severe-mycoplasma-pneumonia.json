@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-06-analysis-of-risk-factors-for-sepsis-in-children-with-severe-mycoplasma-pneumonia",
+  "estado": "pendiente",
+  "pmid": "43135492",
+  "doi": "10.21037/tp-2026-0825",
+  "titulo": "Analysis of risk factors for sepsis in children with severe Mycoplasma pneumoniae pneumonia",
+  "tituloEs": null,
+  "revista": "Translational pediatrics",
+  "autores": [
+    "You Z",
+    "Guo R",
+    "Wang M",
+    "Yun Y",
+    "Zou Y"
+  ],
+  "fechaPublicacion": "2026 Nov 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43135492/",
+  "resumenOriginal": "Background: Mycoplasma pneumoniae pneumonia (MPP) is a leading cause of community-acquired pneumonia (CAP) in children. In recent years, the incidence of severe Mycoplasma pneumoniae pneumonia (SMPP) has increased substantially, with a subset of patients progressing to sepsis. Although sepsis is a relatively rare complication of SMPP, it is associated with high mortality in pediatric populations. This study aimed to analyze the clinical characteristics of children diagnosed with SMPP complicated by sepsis and identify the risk factors for sepsis development in pediatric SMPP patients.\n\nMethods: This retrospective cohort study enrolled 2,106 hospitalized children with SMPP at Tianjin Children's Hospital from 2021 to 2024. Baseline characteristics, clinical features, laboratory findings, and treatment regimens were collected for each patient. Firth bias-corrected logistic regression was employed to identify independent risk factors for sepsis, and sensitivity analysis was performed to evaluate the robustness of the results.\n\nResults: Among the 2,106 SMPP patients, 35 (1.66%) developed sepsis. Multivariate Firth logistic regression revealed that lactate [adjusted odds ratio (OR)=2.177, 95% confidence interval (CI): 1.722-2.752, P<0.001], lactate dehydrogenase (LDH) (adjusted OR =1.734, 95% CI: 1.400-2.148, P<0.001), and interleukin-6 (IL-6) (adjusted OR =1.174, 95% CI: 1.036-1.330, P=0.01) were independently associated with sepsis. Lactate exhibited the strongest association with sepsis, followed by LDH. Sensitivity analysis confirmed the robustness of the associations between lactate and LDH and sepsis across different analytical scenarios.\n\nConclusions: Elevated serum lactate, LDH, and IL-6 are independent risk factors for sepsis in children with SMPP, among which lactate has the greatest predictive value. Routine monitoring of these biomarkers-particularly lactate-may facilitate early identification of sepsis in pediatric SMPP patients, enabling timely intervention and potentially improving clinical outcomes.",
+  "mesh": [],
+  "palabrasClave": [
+    "Severe Mycoplasma pneumoniae pneumonia (SMPP)",
+    "risk factors",
+    "sepsis"
+  ],
+  "temas": [
+    "Sepsis y cuidado crítico",
+    "Infecciones respiratorias",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 31.5,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-06",
+  "publicadoEl": "2026-12-06",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

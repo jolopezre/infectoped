@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-06-antimicrobial-resistance-related-signals-in-preschool-communities-a-one-year-lon",
+  "estado": "pendiente",
+  "pmid": "43130986",
+  "doi": "10.1093/jpids/piag128",
+  "titulo": "Antimicrobial resistance-related signals in preschool communities: a one-year longitudinal wastewater study",
+  "tituloEs": null,
+  "revista": "Journal of the Pediatric Infectious Diseases Society",
+  "autores": [
+    "Fonzo C A M",
+    "Baldovin T",
+    "Amoruso I",
+    "Carraro S",
+    "Bertoncello C"
+  ],
+  "fechaPublicacion": "2026 Dec 3",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43130986/",
+  "resumenOriginal": "Background: Community antimicrobial resistance (AMR) in young children is difficult to observe longitudinally outside clinical settings, despite children being frequent antibiotic recipients, living in dense contact networks, and potentially contributing to the circulation of resistant commensal bacteria. We assessed AMR-related signals in wastewater from preschool buildings and compared them with adult community, long-term care, and healthcare settings.\n\nMethods: We conducted a one-year building-level wastewater study involving 9 buildings in Padova, Italy, between February 2025 and February 2026. Monthly samples yielded 435 confirmed E. coli isolates from 91 site-months. Isolates were characterized phenotypically by growth on ESBL- and CRE-selective media and genotypically for blaCTX-M and intI1 genes; antimicrobial susceptibility testing was performed on isolates positive on either selective medium. The overall AMR/mobilome-related signal was defined as positivity for at least one phenotypic or molecular endpoint. Beta-binomial regression compared preschool buildings with each comparison setting, adjusting for culturable E. coli load, wastewater temperature, and sampling month.\n\nResults: The overall AMR/mobilome-related signal was detected in 41.7% of preschool isolates and 58.3% of preschool site-months, compared with 20.5% and 35.3% in adult community settings, 46.8% and 65.4% in long-term care, and 53.7% and 70.8% in healthcare settings, respectively. The largest preschool-versus-adult community adjusted estimates were observed for intI1 positivity (aOR 2.86; 95% CI, 0.79-10.26) and the overall AMR/mobilome-related signal (aOR 3.43; 95% CI, 1.03-11.44).\n\nConclusions: AMR-related signals were consistently detectable in preschool-building wastewater throughout one year of observation, at levels intermediate between adult community and healthcare settings, although between-setting comparisons were imprecise. Building-level wastewater surveillance may complement existing approaches by enabling repeated, non-invasive observation of defined paediatric community settings.",
+  "mesh": [],
+  "palabrasClave": [
+    "Escherichia coli",
+    "Antimicrobial resistance",
+    "Antimicrobial stewardship",
+    "Preschool children",
+    "Wastewater-based epidemiology"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-06",
+  "publicadoEl": "2026-12-06",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
