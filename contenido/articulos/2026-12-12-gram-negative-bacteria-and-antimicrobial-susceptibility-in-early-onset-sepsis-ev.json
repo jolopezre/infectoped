@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-12-gram-negative-bacteria-and-antimicrobial-susceptibility-in-early-onset-sepsis-ev",
+  "estado": "pendiente",
+  "pmid": "43155174",
+  "doi": "10.1038/s41390-026-05609-w",
+  "titulo": "Gram-negative bacteria and antimicrobial susceptibility in early-onset sepsis evaluation: national cross-sectional analysis, Israel, 2013-2022",
+  "tituloEs": null,
+  "revista": "Pediatric research",
+  "autores": [
+    "Binyaminy B",
+    "Sefty H",
+    "Ekaterina K",
+    "Glikman D",
+    "Ashkenazi-Hoffnung L",
+    "Kassis I",
+    "Keller N",
+    "Strauss T",
+    "Fratty IS",
+    "Kuperman A",
+    "Lavie-Nevo K",
+    "Smolkin T"
+  ],
+  "fechaPublicacion": "2026 Dec 8",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43155174/",
+  "resumenOriginal": "Background: Antimicrobial resistant (AMR) Gram-negative bacteria (GNB) challenge standard empirical treatments for early-onset sepsis (EOS). We characterized GNB distribution and susceptibility among newborns with suspected EOS over a decade.\n\nMethods: We analyzed GNB isolates from sterile body fluids (days 0-3) in 30 Israeli hospitals (2013-2022), by day-of-life, gestational age, sex, and antimicrobial susceptibility. A medical records substudy was conducted to assess the risk factors for multiple AMR Escherichia coli (E. coli) and Klebsiella pneumoniae (K. pneumoniae) cases.\n\nResults: Among 548 GNB, E. coli (66.1%) and K. pneumoniae (12.4%) predominated. Highest GNB burden occurred on day 0 and among preterm newborns. Gentamicin non-susceptibility affected 12.5% of E. coli and 25.4% of K. pneumoniae isolates, with minimal amikacin non-susceptibility. Cefotaxime/ceftriaxone non-susceptibility affected 10.4% of E. coli and 41.5% of K. pneumoniae isolates. Non-susceptibility to ampicillin-gentamicin and ampicillin-gentamicin-cefotaxime/ceftriaxone combinations affected 11.7% and 3.9% of E. coli and 25.0% and 22.4% of K. pneumoniae isolates, respectively. While AMR to multiple antibiotics was more frequent following vaginal delivery or antimicrobial exposure in pregnancy, these differences were not statistically significant.\n\nConclusions: The non-susceptibility to EOS empirical antibiotic combinations detected in this study requires vigilant surveillance and cautious updating of empirical protocols.\n\nImpact: Antimicrobial resistance in Gram-negative bacteria (GNB) increasingly challenges standard empirical treatment for early-onset sepsis (EOS). This national study identified concerning GNB resistance to commonly used EOS empirical antibiotics, both individually and in combination. This national surveillance study encompasses a full decade, while providing one of the most extensive retrospective analyses. Our findings highlight the need to balance several measures simultaneously: maintaining vigilant susceptibility monitoring for EOS GNB, revising preventive strategies, identifying alternative empirical regimens, and determining the necessity, timing, clinical context, and target neonatal populations for empirical antibiotic protocol updates.",
+  "mesh": [],
+  "palabrasClave": [],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico"
+  ],
+  "puntaje": 34.5,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-12",
+  "publicadoEl": "2026-12-12",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

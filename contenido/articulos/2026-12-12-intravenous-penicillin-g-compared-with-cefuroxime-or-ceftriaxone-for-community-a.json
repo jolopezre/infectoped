@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-12-intravenous-penicillin-g-compared-with-cefuroxime-or-ceftriaxone-for-community-a",
+  "estado": "pendiente",
+  "pmid": "43165076",
+  "doi": "10.1007/s00431-026-07690-z",
+  "titulo": "Intravenous penicillin G compared with cefuroxime or ceftriaxone for community-acquired pneumonia in hospitalized children: a propensity score-matched cohort study",
+  "tituloEs": null,
+  "revista": "European journal of pediatrics",
+  "autores": [
+    "Ehrlich S",
+    "Agbaria A",
+    "Bilavsky E",
+    "Ashkenazi-Hoffnung L"
+  ],
+  "fechaPublicacion": "2026 Dec 10",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Comparative Study"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43165076/",
+  "resumenOriginal": "Unlabelled: Although guidelines recommend narrow-spectrum &#x3b2;-lactams for uncomplicated community-acquired pneumonia (CAP), cephalosporins remain widely used. We compared intravenous penicillin G with cefuroxime or ceftriaxone in children hospitalized with CAP during the post-pneumococcal conjugate vaccine era. In this retrospective cohort study (2015-2022), children aged 6 months to 10 years hospitalized with uncomplicated CAP were included. Propensity-score matching based on age, baseline C-reactive protein, and chest radiographic classification was used to compare outcomes. A multivariable model assessed length of stay (LOS) in the full cohort. Of 418 children, 85 received penicillin G and 333 received cefuroxime or ceftriaxone. Median age was 1.8 years (IQR 1.3-4.3), and 328 (78.5%) had received at least three pneumococcal conjugate vaccine doses. After 1:1 matching (85 per group), mean LOS was 3.75&#x2009;&#xb1;&#x2009;1.24 versus 4.21&#x2009;&#xb1;&#x2009;1.31 days, respectively (P&#x2009;=&#x2009;0.023). No statistically significant differences were found in fever duration, treatment failure, complications, or adverse events; there were no 30-day readmissions or deaths. In the full cohort, penicillin G was associated with a 0.57-day shorter adjusted LOS (95% CI&#x2009;-&#x2009;0.92 to&#x2009;-&#x2009;0.22).\n\nConclusion: &#xa0;In selected children hospitalized with uncomplicated CAP, penicillin G was associated with a modestly shorter hospital stay without detected differences in other clinical outcomes. These observational findings support narrow-spectrum treatment when clinically appropriate.\n\nWhat is known: &#x2022; Narrow-spectrum &#x3b2;-lactams are recommended for uncomplicated pediatric CAP, yet cephalosporins remain commonly prescribed.\n\nWhat is new: &#x2022; In a contemporary post-PCV cohort, penicillin G was associated with shorter hospitalization than cefuroxime/ceftriaxone, without detected differences in treatment failure or complications.",
+  "mesh": [
+    "Humans",
+    "Community-Acquired Pneumonia",
+    "Cefuroxime",
+    "Child, Preschool",
+    "Retrospective Studies",
+    "Female",
+    "Anti-Bacterial Agents",
+    "Ceftriaxone",
+    "Propensity Score",
+    "Male",
+    "Infant",
+    "Length of Stay"
+  ],
+  "palabrasClave": [
+    "Antimicrobial stewardship",
+    "Cephalosporins",
+    "Community-acquired pneumonia",
+    "Penicillin G",
+    "Pneumococcal conjugate vaccine"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 33,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-12",
+  "publicadoEl": "2026-12-12",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-12-pertussis-surveillance-united-states-2010-2025",
+  "estado": "pendiente",
+  "pmid": "43153342",
+  "doi": "10.15585/mmwr.ss7508a1",
+  "titulo": "Pertussis Surveillance - United States, 2010-2025",
+  "tituloEs": null,
+  "revista": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+  "autores": [
+    "Hughes MM",
+    "Rubis AB",
+    "Wang D",
+    "Rosenblum HG",
+    "Pawloski L",
+    "Link-Gelles R"
+  ],
+  "fechaPublicacion": "2026 Dec 10",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43153342/",
+  "resumenOriginal": "Problem/condition: Pertussis is an acute respiratory disease caused by the bacteria Bordetella pertussis. Characterized by prolonged cough, pertussis can lead to significant morbidity and mortality, particularly among infants. Pertussis vaccination, widely introduced for children in the United States in 1948, has substantially reduced pertussis incidence. However, after a low of fewer than 1,100 pertussis cases reported in 1976, a 99% reduction from the prevaccine era, pertussis incidence has increased over the past 50 years.\n\nPeriod covered: 2010-2025.\n\nDescription of system: The U.S. National Notifiable Diseases Surveillance System receives reports on confirmed and probable pertussis cases from U.S. jurisdictions. Pertussis cases are classified using a standardized case definition from the Council of State and Territorial Epidemiologists (CSTE). Beginning in 2012, additional information was reported for pertussis-related deaths through a supplemental death worksheet, including clinical characteristics and clinical care received.\n\nResults: During 2010-2025, the highest annual incidence of pertussis was in 2012 (15.4 per 100,000 population), followed by 2024 (12.7), and the lowest was in 2021 (0.6), reflecting a marked rise in incidence from that during the COVID-19 pandemic to the year after the pandemic. The percentage of persons with pertussis who were hospitalized and case-fatality ratios were similar across the surveillance period. Sixty-five percent of infants aged <2 months with pertussis were hospitalized. Of the 179 reported pertussis-related deaths, 73% (n = 131) were among infants aged <1 year. The highest case-fatality ratio among all age groups was 1.4% for those aged <2 months.During 2012-2025, a total of 126 (91%) of 139 patients with pertussis-related deaths had a completed supplemental death worksheet. Among these 126 deaths were 70 infants aged <2 months, most (89%) of whom were born to mothers who had not received a tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine (Tdap) during pregnancy &#x2265;2 weeks before delivery and 66% had no underlying medical conditions. Also among these 126 deaths were 11 persons aged 1-17 years, 82% of whom were not up-to-date with recommended childhood pertussis vaccination doses.\n\nInterpretation: After a peak of pertussis cases in 2012, incidence dropped during the COVID-19 pandemic (2020-2023) to the lowest in decades. Despite the increased incidence in the most recent years (post-COVID-19 pandemic), pertussis severity remained stable over the surveillance period. Although a highly effective maternal vaccine is recommended for each pregnancy to protect infants from pertussis, most infants who died were born to mothers who were not vaccinated during pregnancy.Several factors likely contributed to increases in pertussis incidence during the post-COVID-19 pandemic period. These include 1) the CSTE pertussis case definition change in January 2020, 2) diagnostic practices changes (e.g., increased use of multipathogen respiratory panel testing), 3) increases in the susceptible population attributable to lower pertussis transmission and exposure during the COVID-19 pandemic, 4) continued cohort effects of a population primed with acellular pertussis vaccines rather than whole-cell pertussis vaccines, 5) genomic changes in B. pertussis (e.g., pertactin deficiency and shifts from ptxP1 to ptxP3 lineages), and 6) decreases in diphtheria and tetanus toxoids and acellular pertussis (DTaP) vaccine coverage among kindergarten students.National surveillance data show that pertussis continues to be a significant cause of morbidity and mortality, particularly among young infants. Pertussis-containing vaccines and antibiotic treatments are effective in preventing disease and lessening the risk for severe outcomes.\n\nPublic health action: Continued monitoring of pertussis-containing vaccination coverage and effectiveness, efforts to develop improved pertussis vaccines, development of laboratory capacity to monitor genomic changes and antimicrobial resistance, and increased submission of B. pertussis specimens and isolates for laboratory testing would be beneficial. In addition, improvements in maternal Tdap coverage are needed to protect younger infants from severe morbidity and mortality from pertussis.",
+  "mesh": [
+    "Humans",
+    "Whooping Cough",
+    "United States",
+    "Infant",
+    "Population Surveillance",
+    "Incidence",
+    "Female",
+    "Child, Preschool",
+    "Child",
+    "Adolescent",
+    "Male",
+    "Adult"
+  ],
+  "palabrasClave": [],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-12",
+  "publicadoEl": "2026-12-12",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

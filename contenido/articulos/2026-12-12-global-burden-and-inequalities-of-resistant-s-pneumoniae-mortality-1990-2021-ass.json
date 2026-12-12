@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-12-global-burden-and-inequalities-of-resistant-s-pneumoniae-mortality-1990-2021-ass",
+  "estado": "pendiente",
+  "pmid": "43166685",
+  "doi": "10.1016/j.ijantimicag.2026.108103",
+  "titulo": "Global burden and inequalities of resistant S. pneumoniae mortality, 1990-2021: associations with vaccination coverage and socioeconomic development",
+  "tituloEs": null,
+  "revista": "International journal of antimicrobial agents",
+  "autores": [
+    "Wen S",
+    "Wang S",
+    "Sang S"
+  ],
+  "fechaPublicacion": "2026 Dec 10",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43166685/",
+  "resumenOriginal": "Antimicrobial resistance (AMR) in Streptococcus pneumoniae remains a major public health challenge. Using Global Burden of Disease 2021 data from 204 countries and territories, we examined mortality associated with drug-resistant infections (AMR-associated) and excess mortality attributable to resistance (AMR-attributable) during 1990-2021. We assessed temporal trends using estimated annual percentage changes (EAPCs) and piecewise log-linear regression, socioeconomic inequalities using the slope index of inequality (SII) and concentration index, and associations with third-dose pneumococcal conjugate vaccine (PCV3) coverage and the Socio-demographic Index (SDI) using generalized additive models (GAMs). In 2021, AMR-associated and AMR-attributable deaths were 0.78 million (95% UI: 0.68-0.88) and 0.15 million (0.12-0.19), respectively. Corresponding age-standardized mortality rates (ASMRs) declined with EAPCs of -2.90 and -2.83. Selected accelerations in decline occurred around 1998-2000 in high-income regions and 2011 in sub-Saharan Africa. Absolute socioeconomic inequality narrowed, whereas changes in relative inequality were uncertain. Deaths among children aged <5 years declined, whereas deaths among adults aged &#x2265;60 years increased despite declining age-specific mortality rates. Lower respiratory and bloodstream infections accounted for >95% of AMR-associated deaths. In the 2021 ecological GAMs, hierarchical partitioning allocated approximately 80% of model-explained variation in log-transformed ASMR to SDI and 20% to PCV3 coverage. Interpretation is limited by the ecological design and uncertainty in GBD estimates. Despite declining ASMRs, persistent socioeconomic disparities and increasing deaths among older adults highlight the need for equitable vaccination, targeted prevention, antimicrobial stewardship, and action on upstream socioeconomic determinants.",
+  "mesh": [],
+  "palabrasClave": [
+    "Antimicrobial resistance",
+    "Health inequality",
+    "Mortality burden",
+    "Pneumococcal conjugate vaccine",
+    "Socio-demographic Index",
+    "Streptococcus pneumoniae"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 30.5,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-12",
+  "publicadoEl": "2026-12-12",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
