@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-16-reduction-of-newborn-antibiotic-exposure-in-newborns-35-weeks-gestation-through-",
+  "estado": "pendiente",
+  "pmid": "43179075",
+  "doi": "10.1097/pq9.0000000000000945",
+  "titulo": "Reduction of Newborn Antibiotic Exposure in Newborns ≥35 Weeks' Gestation Through Implementation of a Standardized Early-onset Sepsis Guideline: A Quality Improvement Initiative",
+  "tituloEs": null,
+  "revista": "Pediatric quality & safety",
+  "autores": [
+    "Keck K",
+    "Brock W",
+    "Weiss K",
+    "Newberry D"
+  ],
+  "fechaPublicacion": "2026 Nov-Dec",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43179075/",
+  "resumenOriginal": "Introduction: Unnecessary antibiotic exposure in term and late-preterm newborns contributes to antimicrobial resistance, disruption of the developing microbiome, and adverse neonatal outcomes. At our institution, newborn antibiotic exposure (NAE) among newborns &#x2265;35 weeks' gestation exceeded national exposure rates. Internal review identified variation in early-onset sepsis (EOS) risk assessment and management, including inconsistent thresholds for neonatal intensive care unit (NICU) admission and empiric antibiotic initiation, contributing to unnecessary NAE.\n\nMethods: We implemented a standardized EOS guideline for newborns &#x2265;35 weeks' gestation across 2 NICUs in July 2025. The primary aim was to reduce NAE &#x2265;15% within 8 months. The guideline emphasized clinical reassessments, selective laboratory evaluation, collecting blood cultures before starting antibiotics, and a 36-hour antibiotic hard stop for culture-negative evaluations. Implementation strategies included multidisciplinary education, workflow aids, and plan-do-study-act cycles. We analyzed outcomes using statistical process control charts. The primary outcome was NAE. Process measures included guideline adherence and antibiotic discontinuation at 36 hours. Balancing measures included blood culture utilization, antibiotic starts per blood culture obtained, NICU admission rates, and missed EOS cases.\n\nResults: NAE decreased at the level III NICU from 4.7% to 2.7%. The level II NICU showed lower rates but did not meet criteria for special-cause variation. Blood culture utilization transiently increased during early implementation, whereas antibiotic exposure declined. Guideline adherence exceeded 80%, and adherence to the 36-hour hard stop reached 100% by the end of the initiative. No culture-positive EOS cases occurred.\n\nConclusions: A standardized EOS guideline reduced unnecessary antibiotic exposure while maintaining patient safety across 2 NICUs.",
+  "mesh": [],
+  "palabrasClave": [],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S51",
+  "descubiertoEl": "2026-12-16",
+  "publicadoEl": "2026-12-16",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-16-testing-stewardship-for-antibiotic-reduction-bright-star-united-kingdom-a-diagno",
+  "estado": "pendiente",
+  "pmid": "43191215",
+  "doi": "10.1097/PCC.0000000000004105",
+  "titulo": "Testing Stewardship for Antibiotic Reduction (BrighT STAR), United Kingdom: A Diagnostic Stewardship Program to Rationalize Blood Culture Use in a U.K. Pediatric Critical Care Unit",
+  "tituloEs": null,
+  "revista": "Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies",
+  "autores": [
+    "Green JA",
+    "Larru B",
+    "Sridhar L",
+    "Baxter J",
+    "Koontz DW",
+    "Elhaissouni N",
+    "Sick-Samuels A",
+    "Milstone AM",
+    "Woods-Hill CZ"
+  ],
+  "fechaPublicacion": "2026 Dec 15",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43191215/",
+  "resumenOriginal": "Objectives: To evaluate the impact of a Testing Stewardship for Antibiotic Reduction (BrighT STAR) diagnostic stewardship program on blood culture use in a U.K. PICU.\n\nDesign: Retrospective cohort evaluating a quality improvement (QI) program.\n\nSetting: PICU, Alder Hey Children's National Health Service Foundation Trust, Liverpool, United Kingdom.\n\nSubjects: All patients admitted to a 21-bedded PICU during a 24-month pre-intervention period (from January 2022 to December 2023) and an 18-month post-intervention period (from February 2024 to July 2025).\n\nInterventions: A QI program guided by the BrighT STAR collaborative and implemented by local Pediatric Critical Care and Infection Prevention and Control teams.\n\nMeasurements and main results: The primary outcome was blood culture rate per 1000 patient-days. Secondary outcomes included culture positivity, proportion of peripheral cultures, central line-associated bloodstream infection (CLABSI) rates, antimicrobial use in patients receiving extracorporeal membrane oxygenation (ECMO), mortality, and length of stay. Baseline blood culture rates were 236.36 per 1000 patient-days. Following BrighT STAR implementation, average monthly rates decreased to 166.74 per 1000 patient-days, a 29.5% reduction (95% CI, 23.92-33.37%). Culture positivity remained stable (10.0%), while peripheral culture collection increased from 17.9% to 34.5%. CLABSI rates decreased from 2.58 to 2.10 per 1000 line-days. Among ECMO patients, blood culture rates per ECMO day fell from 1.17 to 0.54, a 54.7% reduction (95% CI, 47.24-61.28%). Antibiotic exposure decreased from 1.79 to 1.58 days of therapy per ECMO day (15.3% reduction; 95% CI, 6.24-23.4%). Program adherence was 89.8%. No delays in recognition or treatment of bacteremia were identified, and balancing measures were comparable between periods.\n\nConclusions: Diagnostic stewardship using the BrighT STAR methodology was associated with a reduction in blood cultures and antimicrobial exposure, supporting practice change and improved alignment with consensus recommendations in pediatric critical care.",
+  "mesh": [],
+  "palabrasClave": [
+    "antimicrobial resistance",
+    "blood culture",
+    "diagnostic stewardship",
+    "quality improvement",
+    "sepsis"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 38,
+  "semana": "2026-S51",
+  "descubiertoEl": "2026-12-16",
+  "publicadoEl": "2026-12-16",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

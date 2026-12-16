@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-16-observational-study-examining-nasopharyngeal-resistome-evolution-among-children-",
+  "estado": "pendiente",
+  "pmid": "43187211",
+  "doi": "10.1136/bmjopen-2026-130940",
+  "titulo": "Observational study examining nasopharyngeal resistome evolution among children under the selective pressure of antibiotic exposure and hospitalisation for pneumonia in Malawi: a study protocol",
+  "tituloEs": null,
+  "revista": "BMJ open",
+  "autores": [
+    "O'Connor L",
+    "Kalizang'oma A",
+    "Chimalizeni Y",
+    "Meehan CJ",
+    "Androga G",
+    "Brown C",
+    "Henrion MY",
+    "Chaguza C",
+    "French N",
+    "Heyderman RS",
+    "Kwambana-Adams B"
+  ],
+  "fechaPublicacion": "2026 Dec 14",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43187211/",
+  "resumenOriginal": "Introduction: Antimicrobial resistance (AMR) to first-line antibiotics for pneumonia is a major global health problem, and AMR-attributable deaths are prevalent in sub-Saharan Africa. Improved data on how AMR develops and influences health outcomes in resource-limited settings is crucial. The nasopharynx is a reservoir for pneumonia pathogens and their resistome, the genetic determinants of AMR. No study has explored whether human resistome composition in children with pneumonia is associated with health outcomes. This study will examine whether antibiotic treatment and hospital admission for pneumonia generate a persistent hospital-acquired nasopharyngeal resistome (NPR) in children and whether this is associated with rehospitalisation. The primary objectives are to estimate the difference in diversity and relative abundance of the NPR between hospitalised pneumonia participants when compared with (1) healthy community and (2) community pneumonia participants and to investigate whether participants rehospitalised with pneumonia within a 3-month period have a persistent hospital-acquired NPR pattern.\n\nMethods: This observational case-control study will recruit 350 children aged 12-36 months from four groups in Blantyre, Malawi: healthy community, community pneumonia, hospitalised pneumonia and rehospitalised pneumonia. Nasopharyngeal swabs will be taken at recruitment and follow-up study visits for metagenomic sequencing to characterise the nasopharyngeal microbiome and resistome; urine samples will be taken for an antibiotic bioassay. Sociodemographic data, comorbidities, pneumonia severity, antibiotic exposure and health outcomes will be recorded.\n\nAnalysis: Cross-sectional comparisons between groups at recruitment will examine whether NPR composition differs by pneumonia severity, antibiotic and healthcare exposure. Longitudinal comparisons within groups will assess the dynamics of NPR composition over time. Primary outcomes are the difference in beta diversity (Bray-Curtis dissimilarity index) and the relative abundance of antibiotic resistance gene classes in the NPR.\n\nEthics and dissemination: The study has been approved by the Kamuzu University of Health Sciences Research Ethics Committee (KUREC; Ref: P.10/24-1200) and Liverpool School of Tropical Medicine Research Ethics Committee (LSTM REC; Ref: 24-076). Study findings will be published on open-source platforms and shared with participating communities, local and international stakeholders.\n\nTrial registration number: ISRCTN64027792.",
+  "mesh": [],
+  "palabrasClave": [
+    "Africa South of the Sahara",
+    "Antibiotics",
+    "Epidemiology",
+    "MOLECULAR BIOLOGY",
+    "Paediatric infectious disease & immunisation",
+    "Respiratory infections"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S51",
+  "descubiertoEl": "2026-12-16",
+  "publicadoEl": "2026-12-16",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
