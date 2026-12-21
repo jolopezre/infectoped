@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-21-a-prospective-study-on-etiology-and-outcome-of-febrile-bloodstream-infections-in",
+  "estado": "pendiente",
+  "pmid": "43198771",
+  "doi": "10.1016/j.ijid.2026.109339",
+  "titulo": "A prospective study on etiology and outcome of febrile bloodstream infections in pediatric onco-hematology patients, on behalf of the Infectious Working Group of the Italian Pediatric Hematology Oncology Association (IWG-AIEOP)",
+  "tituloEs": null,
+  "revista": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "autores": [
+    "Cesaro S",
+    "Chiusaroli L",
+    "Baccelli F",
+    "Spadea M",
+    "Muggeo P",
+    "Compagno F",
+    "Mura R",
+    "Petris MG",
+    "Perruccio K",
+    "Boghen S",
+    "Diamanti C",
+    "Massei MS"
+  ],
+  "fechaPublicacion": "2026 Dec 16",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43198771/",
+  "resumenOriginal": "Objectives: Antibiotic resistance is an emerging threat in immunosuppressed patients after chemotherapy or hematopoietic cell transplantation. This study reports on the clinical-microbiological characteristics and outcomes of bloodstream infections in pediatric onco-hematological patients.\n\nMethods: We analyzed 509 bloodstream infections collected prospectively from 2020 to 2023 across 24 Italian pediatric hematology-oncology centers.\n\nResults: We isolated 593 germs from blood cultures: 320 Gram-negatives, 261 Gram-positives, and 12 fungi. Septic shock occurred in 53/509 (10%) BSIs. Among Gram-negatives, antibiotic resistance was 9.1% for carbapenems, 15.4% for aminoglycosides, 26.7% for antipseudomonal cephalosporins (ceftazidime/cefepime), 34% for piperacillin/tazobactam, and 35.2% for 2nd-generation quinolones. Among Gram-positives, vancomycin resistance was 1.7%. Intestinal colonization with enzyme-antibiotic-resistant producer bacteria was found in 15.9% of bloodstream infections. With early clinical adjustments, the appropriateness of empiric antibiotic monotherapy and of combination therapy increased from 64.5% and 82.7% at 48 hours to 74.5% and 90.8% at 96 hours, respectively. Overall 30-day and 90-day mortality was 1.8% and 2.9%, respectively.\n\nConclusions: This study shows a low overall mortality rate among pediatric hemato-oncological patients with bloodstream infections. This result highlights the importance of appropriate early antibiotic therapy in a country context of moderate-to-high antibiotic resistance.",
+  "mesh": [],
+  "palabrasClave": [
+    "Gram-negative",
+    "Gram-positive",
+    "bacteremia",
+    "chemotherapy",
+    "hematopoietic cell transplantation",
+    "neutropenia",
+    "pediatric"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-21",
+  "publicadoEl": "2026-12-21",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

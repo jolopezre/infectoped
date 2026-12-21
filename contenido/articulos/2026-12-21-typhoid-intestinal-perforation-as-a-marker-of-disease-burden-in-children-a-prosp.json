@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-21-typhoid-intestinal-perforation-as-a-marker-of-disease-burden-in-children-a-prosp",
+  "estado": "pendiente",
+  "pmid": "43198768",
+  "doi": "10.1016/j.ijid.2026.109367",
+  "titulo": "Typhoid intestinal perforation as a marker of disease burden in children: a prospective hospital-based study in rural Niger",
+  "tituloEs": null,
+  "revista": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "autores": [
+    "Hobbs L",
+    "Sukri L",
+    "Shafer K",
+    "Datta S",
+    "Qazi SH",
+    "Avery A",
+    "Banza A",
+    "Mpongo Y",
+    "Eby J",
+    "Howe K",
+    "Irankunda S",
+    "Ikwutah E"
+  ],
+  "fechaPublicacion": "2026 Dec 16",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43198768/",
+  "resumenOriginal": "Background: Typhoid fever remains a major public health challenge in low-income and middle-income countries, where limited diagnostic capacity leads to substantial underestimation of disease burden. In many endemic settings, blood culture, the diagnostic gold standard, is unavailable, and policy decisions regarding typhoid conjugate vaccine (TCV) introduction are often made in the absence of robust data. Typhoid intestinal perforation (TIP), a severe complication of infection, may serve as a pragmatic surveillance indicator of disease burden, particularly among children.\n\nMethods: We conducted a prospective hospital-based study of children aged 3-17 years presenting with non-traumatic acute abdomen requiring surgical evaluation at a regional referral hospital in rural Niger between Aug 31, 2023, and Dec 31, 2024. Clinical, operative, microbiological, and pathological data were collected using standardised protocols. Patients were classified as having typhoid-related disease based on blood culture confirmation and/or intraoperative findings consistent with typhoid perforation. Descriptive analyses were performed to characterise disease burden, clinical outcomes, and antimicrobial resistance patterns.\n\nFindings: Among 459 enrolled patients, 426 underwent surgical intervention, of whom 425 met inclusion criteria. Of these, 346 (81&#xb7;4%) met criteria for typhoid-related disease, including 61 (17&#xb7;6%) with S. Typhi isolated from blood cultures, highlighting the limited sensitivity of microbiologic confirmation in this setting. Typhoid accounted for the vast majority of paediatric surgical abdominal emergencies. Patients with typhoid-related disease experienced substantial morbidity, including high rates of surgical complications, and 57&#xb7;5% underwent reoperations; the mortality rate was 20&#xb7;5%. Blood culture S. Typhi isolates demonstrated high levels of ciprofloxacin resistance but retained susceptibility to azithromycin. Temporal trends in surgical cases paralleled patterns of blood culture positivity, suggesting seasonal transmission.\n\nInterpretation: TIP represents a major and under-recognised cause of paediatric morbidity and mortality in this setting. In the absence of routine laboratory surveillance, surgical data may provide a feasible and informative proxy for estimating typhoid burden. These findings suggest that TIP could serve as a pragmatic surveillance indicator in similar high-burden settings. Results provide context-specific evidence to inform and prioritise TCV introduction. The broader applicability of this approach could improve burden estimation and accelerate vaccine policy decisions in other endemic regions.\n\nFunding: Gates Foundation (INV-030857).",
+  "mesh": [],
+  "palabrasClave": [],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Vacunas e inmunización",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 29.5,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-21",
+  "publicadoEl": "2026-12-21",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

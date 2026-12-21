@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-21-elizabethkingia-infections-diagnosis-antimicrobial-resistance-treatment-and-infe",
+  "estado": "pendiente",
+  "pmid": "43209138",
+  "doi": "10.17305/bb.2026.14876",
+  "titulo": "Elizabethkingia infections-Diagnosis, antimicrobial resistance, treatment, and infection control: A review",
+  "tituloEs": null,
+  "revista": "Biomolecules & biomedicine",
+  "autores": [
+    "Asiri T",
+    "Qazzaz FM",
+    "Altalhi R",
+    "Gazzaz M",
+    "Amboon MM",
+    "Alsufyani HA",
+    "Mokhtar JA",
+    "Saleh BH",
+    "Niyazi HA",
+    "Niyazi HA",
+    "Juma NA",
+    "Zubair MA"
+  ],
+  "fechaPublicacion": "2026 Dec 17",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Review"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43209138/",
+  "resumenOriginal": "Elizabethkingia&#xa0;species are emerging opportunistic Gram-negative pathogens with intrinsic resistance to multiple antimicrobial agents. Healthcare-associated outbreaks have been linked to contaminated water systems and medical devices. Infections, particularly those caused by E. anophelis&#xa0;and E. meningoseptica, include meningitis, sepsis, and pneumonia and can be fatal in neonates, immunocompromised patients, and critically ill patients. This narrative review synthesizes evidence on species identification, epidemiology, antimicrobial resistance, treatment, and infection control, integrating genomic and clinical perspectives. Conventional biochemical assays and matrix-assisted laser desorption/ionization-time-of-flight mass spectrometry (MALDI-TOF MS) may misidentify species when reference databases are incomplete. Molecular methods, including 16S rRNA gene sequencing, polymerase chain reaction (PCR)-based assays, and whole-genome sequencing (WGS), improve species delineation, although some closely related species remain difficult to distinguish and routine WGS implementation faces practical limitations. Antimicrobial susceptibility varies across species, isolates, and testing methods, and no standardized treatment regimen has been established. Minocycline, rifampin, fluoroquinolones, and piperacillin-tazobactam show variable activity; antimicrobial combinations have demonstrated promising findings in laboratory studies, animal models, and selected clinical reports. Intraventricular therapy has been reported as part of multimodal management of complicated central nervous system (CNS) infection, but its independent contribution to recovery is uncertain. Bacteriophage-based approaches remain experimental, with no established human efficacy. Accurate identification, susceptibility-guided treatment, surveillance, hand hygiene, and environmental source control are central to management. Further clinical studies are needed to validate emerging therapies and define optimal regimens while distinguishing preclinical activity from clinical effectiveness.",
+  "mesh": [],
+  "palabrasClave": [],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 32,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-21",
+  "publicadoEl": "2026-12-21",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

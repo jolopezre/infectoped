@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-21-infection-inflammation-and-immune-dysregulation-evolving-perspectives-on-the-hos",
+  "estado": "pendiente",
+  "pmid": "42161577",
+  "doi": "10.1136/archdischild-2025-330158",
+  "titulo": "Infection, inflammation and immune dysregulation: evolving perspectives on the host response",
+  "tituloEs": null,
+  "revista": "Archives of disease in childhood",
+  "autores": [
+    "O'Donovan CJ",
+    "Ramanan AV"
+  ],
+  "fechaPublicacion": "2026 Dec 15",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Review"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/42161577/",
+  "resumenOriginal": "Host inflammatory responses contribute substantially to infection-related morbidity, and in severe cases such as sepsis, acute respiratory distress syndrome (ARDS) and haemophagocytic lymphohistiocytosis, immune-mediated tissue injury may exceed the direct effects of pathogens themselves. Although traditional wisdom has considered immunosuppression risky when antimicrobial therapy is required, modern insights into immune biology reveal a more nuanced landscape in which targeted immunomodulators can attenuate harmful inflammation without broadly compromising host defence. This evolution is particularly relevant in paediatrics, influenced by developmental stage, distinct exposure history and patterns of host response. The COVID-19 pandemic catalysed wider acceptance of immunomodulation in infection management, including corticosteroids in children and highlighted safe use of agents such as baricitinib. Platform trials of the hyperinflammatory syndrome (paediatric inflammatory multisystem syndrome temporally associated with SARS-CoV-2) also identified benefits of methylprednisolone and tocilizumab in select groups. For other paediatric infections, including dengue, influenza and Epstein-Barr virus, the evidence remains sparse, with emerging mechanistic and early-phase clinical studies exploring interleukin (IL)-1 blockade, corticosteroids, immunoglobulin and anticytokine biologics. In paediatric sepsis, immunophenotype-guided trials represent a major conceptual advance. Adaptive studies, such as TRIPS and GRACE-2, aim to tailor immunomodulation to hyperinflammation or immunoparalysis, though definitive efficacy data are awaited. Parallel efforts in ARDS explore statins, IL-6 blockade and cell-based therapies, but robust paediatric evidence is still lacking. Collectively, evolving insights and trial designs offer renewed opportunities to use targeted immunomodulation in the management of paediatric infection. Large-scale, collaborative paediatric research networks will be essential to translate these advances and better integrate infection research into everyday paediatric practice.",
+  "mesh": [
+    "Humans",
+    "COVID-19",
+    "SARS-CoV-2",
+    "Inflammation",
+    "Child",
+    "Pandemics",
+    "Coronavirus Infections",
+    "Betacoronavirus",
+    "Pneumonia, Viral",
+    "Systemic Inflammatory Response Syndrome",
+    "Immunomodulating Agents",
+    "Sepsis"
+  ],
+  "palabrasClave": [
+    "Allergy and Immunology",
+    "Covid-19",
+    "Infectious Disease Medicine",
+    "Intensive Care Units",
+    "Sepsis"
+  ],
+  "temas": [
+    "Sepsis y cuidado crítico",
+    "Infecciones tropicales"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-21",
+  "publicadoEl": "2026-12-21",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
