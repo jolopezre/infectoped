@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-26-hyperinflammatory-phenotype-in-pediatric-severe-dengue-experience-of-adjunctive-",
+  "estado": "pendiente",
+  "pmid": "43224621",
+  "doi": "10.1097/INF.0000000000005483",
+  "titulo": "Hyperinflammatory Phenotype in Pediatric Severe Dengue: Experience of Adjunctive Tocilizumab in a Case Series",
+  "tituloEs": null,
+  "revista": "The Pediatric infectious disease journal",
+  "autores": [
+    "Llamas-Guillén BA",
+    "Zárraga-Vargas LC",
+    "Cano-Hernández KS",
+    "Ruiz-Fernández M",
+    "Morales-García M",
+    "Sánchez-Martínez MA",
+    "Becerril-García MÁ",
+    "Donis-Maturano L"
+  ],
+  "fechaPublicacion": "2026 Dec 22",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43224621/",
+  "resumenOriginal": "Background: During 2023-2024, Mexico experienced a historic dengue outbreak, with children 10-14 years of age disproportionately affected by severe disease. Severe dengue is characterized by plasma leakage, shock, hemorrhage and multiorgan dysfunction driven by dysregulated hyperinflammation responses. Despite advances in supportive care, no specific antiviral or widely accepted targeted immunomodulatory therapy has been established for severe dengue.\n\nMethods: We report 6 pediatric cases of severe dengue treated at a tertiary referral hospital in South-Central Mexico. Cases exhibited a hyperinflammatory phenotype characterized by multiorgan dysfunction, elevated inflammatory biomarkers, complement consumption and increased interleukin-6 (IL-6) concentrations. Based on this profile, an emergency off-label compassionate-use immunomodulatory regimen was initiated: methylprednisolone (2&#x2009;mg/kg/d), with 1 patient receiving pulse therapy (30&#x2009;mg/kg/d), followed by tocilizumab (IL-6 receptor antagonist, 8-12&#x2009;mg/kg for 1-2 doses).\n\nResults: Patients presented with refractory shock, acute liver injury and capillary leak syndrome. After immunomodulatory therapy, clinical and laboratory improvement was observed, including hemodynamic stabilization, withdrawal of vasoactive support, resolution of cytopenias and decreases in inflammatory markers, including ferritin and lactate dehydrogenase. Five patients recovered and were discharged. One patient died from a healthcare-associated infection after initial stabilization and improvement of the hyperinflammatory state.\n\nConclusions: This case series reports severe dengue with a hyperinflammatory phenotype overlapping secondary hemophagocytic lymphohistiocytosis/macrophage activation syndrome. Fever resolution preceded peak inflammation, so it is not reassuring if cytopenia, hyperferritinemia, coagulopathy or organ dysfunction worsen. Tocilizumab was feasible without attributable adverse events, but its independent effect is unknown. HLH-2004/HScore criteria are not routinely assessed in pediatric severe dengue; prospective studies are needed to validate biomarkers and support timely, evidence-based monitoring and management.",
+  "mesh": [],
+  "palabrasClave": [
+    "cytokine storm",
+    "hemophagocytic lymphohistiocytosis/macrophage activation syndrome",
+    "hyperinflamation",
+    "immunomodulatory therapy",
+    "pediatric severe dengue",
+    "tocilizumab"
+  ],
+  "temas": [
+    "Infecciones tropicales",
+    "Diagnóstico microbiológico",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-26",
+  "publicadoEl": "2026-12-26",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

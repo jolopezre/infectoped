@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-26-typhoid-intestinal-perforation-in-children-epidemiology-antimicrobial-resistance",
+  "estado": "pendiente",
+  "pmid": "43231231",
+  "doi": "10.1093/jpids/piag139",
+  "titulo": "Typhoid Intestinal Perforation in Children: Epidemiology, Antimicrobial Resistance and Opportunities for Prevention",
+  "tituloEs": null,
+  "revista": "Journal of the Pediatric Infectious Diseases Society",
+  "autores": [
+    "Hobbs LK",
+    "Shafer K",
+    "Sukri L",
+    "Sanoussi Y",
+    "Qazi SH",
+    "Neuzil KM",
+    "Laurens MB"
+  ],
+  "fechaPublicacion": "2026 Dec 23",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43231231/",
+  "resumenOriginal": "Typhoid fever remains a major public health problem in low- and middle-income countries, where access to clean water, reliable diagnostics, and effective antimicrobial therapy is limited. One of its most severe complications is typhoid intestinal perforation (TIP), a life-threatening condition that requires urgent surgical intervention and disproportionately affects children and adolescents. Despite advances in surgical management, TIP is associated with high morbidity, mortality, and catastrophic financial consequences for families. Increasing antimicrobial resistance, including the emergence of extensively drug-resistant Salmonella Typhi, further complicates disease management and contributes to delayed effective therapy. This narrative review synthesizes current evidence on TIP in children, including its epidemiology, diagnosis, surgical management, antimicrobial resistance, and prevention. We also examine the potential role of systematically collected TIP data as a complementary indicator of typhoid burden. Such surveillance may provide actionable information for vaccine policy and public health prioritization in settings where laboratory surveillance is limited.",
+  "mesh": [],
+  "palabrasClave": [
+    "Typhoid fever",
+    "antimicrobial resistance",
+    "intestinal perforation",
+    "pediatric surgery",
+    "typhoid conjugate vaccine"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 34,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-26",
+  "publicadoEl": "2026-12-26",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

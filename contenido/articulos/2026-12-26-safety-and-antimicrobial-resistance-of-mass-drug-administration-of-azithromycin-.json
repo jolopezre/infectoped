@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-26-safety-and-antimicrobial-resistance-of-mass-drug-administration-of-azithromycin-",
+  "estado": "pendiente",
+  "pmid": "43227335",
+  "doi": "10.2196/95708",
+  "titulo": "Safety and Antimicrobial Resistance of Mass Drug Administration of Azithromycin Among Children in Nigeria (SARMAAN) Project: Protocol for a Repeated Cross-Sectional Study",
+  "tituloEs": null,
+  "revista": "JMIR research protocols",
+  "autores": [
+    "Salako AO",
+    "Musa AZ",
+    "Bamidele TA",
+    "Chukwu EE",
+    "Idigbe IE",
+    "Osuolale K",
+    "Fowora MA",
+    "Ajibaye O",
+    "Herbertson E",
+    "Akinsolu FT",
+    "Adekola HA",
+    "Oladele DA"
+  ],
+  "fechaPublicacion": "2026 Dec 22",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43227335/",
+  "resumenOriginal": "Background: Mass drug administration (MDA) of azithromycin (AZM) has been shown to reduce childhood morbidity and mortality in high-mortality settings in sub-Saharan Africa, with the greatest benefits observed among infants. In 2020, the World Health Organization (WHO) conditionally recommended MDA of AZM for child survival in countries with high infant and under-5 mortality rates. However, concerns remain regarding antimicrobial resistance (AMR), safety in infants aged 1 month to 11 months, and the feasibility and cost-effectiveness of delivering MDA of AZM through existing child health platforms. Context-specific evidence is needed to inform national policy decisions in Nigeria.\n\nObjective: This paper describes the protocol for the Safety and Antimicrobial Resistance of Mass Drug Administration of Azithromycin among Children in Nigeria (SARMAAN) project, which aims to evaluate the safety, AMR implications, operational feasibility, and cost-effectiveness of MDA of AZM delivered through established child health platforms in high-mortality Nigerian settings.\n\nMethods: The SARMAAN project is a prospective, community-based, repeated, cross-sectional study conducted over 36 months in 6 Nigerian states meeting WHO mortality thresholds. Independent samples of children aged 1 month to 11 months were assessed at baseline and at 6, 12, 18, and 24 months following MDA delivery. AZM was administered through 4 established child health platforms: Neglected Tropical Diseases, Seasonal Malaria Chemoprevention, Polio Eradication Initiative, and the National Programme on Immunization. Primary outcomes include safety, assessed through active and passive pharmacovigilance over a 14-day monitoring window following each dose, with key end points including the incidence of adverse events (vomiting, diarrhea, fever, rash) and serious adverse events (requiring hospitalization, life-threatening events, or death) and population-level prevalence of AZM resistance among selected enteric and respiratory bacterial pathogens. Secondary outcomes include trends in caregiver-reported morbidity and mortality, costs and cost-effectiveness using microcosting and modeling approaches, and feasibility and acceptability assessed through qualitative methods.\n\nResults: The project was funded in October 2020, and protocol development and stakeholder engagement activities commenced in January 2021. Baseline data collection began on May 22, 2021, following community entry and enumeration. The 36-month study was completed on December 15, 2024, with final results submitted for publication in July 2026.\n\nConclusions: The SARMAAN project will generate critical population-level evidence on the safety, AMR implications, operational feasibility, and economic considerations of MDA of AZM in high-mortality Nigerian settings. Findings will inform national policy and guide the responsible integration and potential scale-up of MDA of AZM within existing child health systems.",
+  "mesh": [
+    "Azithromycin",
+    "Nigeria",
+    "Humans",
+    "Cross-Sectional Studies",
+    "Infant",
+    "Mass Drug Administration",
+    "Anti-Bacterial Agents",
+    "Prospective Studies",
+    "Cost-Benefit Analysis",
+    "Female"
+  ],
+  "palabrasClave": [
+    "Nigeria",
+    "antimicrobial resistance",
+    "azithromycin",
+    "children",
+    "cost-effectiveness",
+    "infant",
+    "mass drug administration",
+    "safety"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Vacunas e inmunización",
+    "Infecciones tropicales"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-26",
+  "publicadoEl": "2026-12-26",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

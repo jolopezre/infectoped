@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-26-beyond-antibiotics-innovative-therapeutic-approaches-against-drug-resistant-stre",
+  "estado": "pendiente",
+  "pmid": "43235820",
+  "doi": "10.1080/14787210.2026.2784178",
+  "titulo": "Beyond antibiotics: innovative therapeutic approaches against drug-resistant streptococcus pneumoniae",
+  "tituloEs": null,
+  "revista": "Expert review of anti-infective therapy",
+  "autores": [
+    "Chandran V",
+    "Biswas L",
+    "Kumar VA",
+    "Mohan CG",
+    "Biswas R"
+  ],
+  "fechaPublicacion": "2026 Dec 23",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Review"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43235820/",
+  "resumenOriginal": "Introduction: Streptococcus pneumoniae is a major global pathogen that is responsible for a broad spectrum of diseases, including noninvasive infections like otitis media and community-acquired pneumonia to invasive conditions including meningitis, bacteremia, and septicemia. Pneumococci colonize the nasopharynx, particularly during childhood. Despite advances in antimicrobial therapy and widespread vaccination, the disease burden remains high, especially among young children, the elderly, and immunocompromised populations. The effectiveness of current treatments is increasingly compromised by rising antimicrobial resistance. Vaccine strategies are limited by serotype-specific coverage, serotype replacement, and uneven global accessibility.\n\nAreas covered: This narrative review, based on PubMed and google scholar searches (2010-2026 August, with older foundational articles) discusses the existing strategies for treatment of pneumococcal diseases, and limitations followed by emerging anti-pneumococcal approaches including novel antibiotics, drug repurposing, nanoparticles, phytochemicals, antimicrobial peptides, Phage therapy including whole phages and phage lysins. and endolysins, photodynamic therapy, quorum sensing inhibition, and host-directed therapies.\n\nExpert opinion: Alternatives to conventional antibiotics and serotype independent vaccine are urgently needed to combat pneumococcal infections. Nanoparticles, phytochemicals, antimicrobial peptides, endolysins, and repurposed drugs show anti-pneumococcal activity. However, most of the results are limited to in silico and in vitro studies with few in vivo validations. Further detailed in vivo validations and clinical trials are needed to translate these studies into therapies.",
+  "mesh": [],
+  "palabrasClave": [
+    "S. pneumonia",
+    "bacteriophages",
+    "nanoparticles",
+    "novel antibiotics",
+    "phytochemicals"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Sepsis y cuidado crítico",
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 36.5,
+  "semana": "2026-S52",
+  "descubiertoEl": "2026-12-26",
+  "publicadoEl": "2026-12-26",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
