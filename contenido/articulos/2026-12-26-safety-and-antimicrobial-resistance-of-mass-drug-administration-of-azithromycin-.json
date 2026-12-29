@@ -1,10 +1,10 @@
 {
   "id": "2026-12-26-safety-and-antimicrobial-resistance-of-mass-drug-administration-of-azithromycin-",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43227335",
   "doi": "10.2196/95708",
   "titulo": "Safety and Antimicrobial Resistance of Mass Drug Administration of Azithromycin Among Children in Nigeria (SARMAAN) Project: Protocol for a Repeated Cross-Sectional Study",
-  "tituloEs": null,
+  "tituloEs": "Azitromicina masiva en lactantes de Nigeria: protocolo para evaluar seguridad y resistencia",
   "revista": "JMIR research protocols",
   "autores": [
     "Salako AO",
@@ -58,8 +58,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-26",
   "publicadoEl": "2026-12-26",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Esperar resultados antes de concluir",
+      "texto": "Ante consultas sobre esta estrategia, conviene aclarar que este resumen describe un protocolo y no permite afirmar que la intervención sea segura, eficaz o costo-efectiva en la población estudiada."
+    },
+    {
+      "titulo": "Delimitar el contexto de aplicación",
+      "texto": "Evitar extrapolar esta estrategia a la prescripción individual o a cualquier población. La Organización Mundial de la Salud (OMS) la recomienda de forma condicional en países con alta mortalidad infantil y de menores de 5 años."
+    },
+    {
+      "titulo": "Vigilar eventos tras cada dosis",
+      "texto": "En programas de administración masiva, considerar como referencia la vigilancia activa y pasiva del protocolo durante 14 días tras cada dosis, incluidos vómitos, diarrea, fiebre y exantema."
+    },
+    {
+      "titulo": "Registrar los eventos adversos graves",
+      "texto": "Al evaluar lactantes expuestos en estos programas, conviene documentar y notificar hospitalizaciones, eventos potencialmente mortales o muertes, definidos en el protocolo como eventos adversos graves."
+    },
+    {
+      "titulo": "Incluir la resistencia en la valoración",
+      "texto": "Al analizar programas de azitromicina masiva, considerar junto al posible beneficio en supervivencia la vigilancia poblacional de resistencia en bacterias entéricas y respiratorias."
+    }
+  ],
+  "sintesis": "Protocolo del proyecto SARMAAN, que evalúa la administración masiva de azitromicina en lactantes de 1 a 11 meses en seis estados de Nigeria con alta mortalidad. Contempla seguridad, resistencia antimicrobiana, factibilidad y costo-efectividad. El resumen no presenta resultados de estos desenlaces.",
+  "aplicacionDocente": "En la discusión con residentes, contrastar el beneficio poblacional previamente descrito con las dudas sobre seguridad y resistencia antimicrobiana. Pedir que distingan un protocolo de un estudio con resultados y que identifiquen qué datos necesitarían antes de valorar la estrategia.",
+  "infografia": "/img/infografias/2026-12-26-safety-and-antimicrobial-resistance-of-mass-drug-administration-of-azithromycin-.png",
+  "disenoEstudio": "Protocolo de estudio prospectivo comunitario, transversal repetido, en lactantes de 1 a 11 meses de seis estados de Nigeria",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Azitromicina masiva en lactantes: preguntas de seguridad y resistencia en evaluación",
+  "etiquetas": [
+    "azitromicina",
+    "administración masiva de medicamentos",
+    "resistencia antimicrobiana",
+    "farmacovigilancia",
+    "mortalidad infantil"
+  ],
+  "advertencia": "Se trata de un protocolo sin resultados de desenlaces, cuyo diseño transversal repetido con muestras independientes no permite seguir cambios individuales y cuyo resumen no describe un grupo de control.",
+  "generadoPor": "claude-sonnet-5-6"
 }

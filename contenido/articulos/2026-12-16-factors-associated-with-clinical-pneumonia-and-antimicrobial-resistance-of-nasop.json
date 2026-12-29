@@ -1,10 +1,10 @@
 {
   "id": "2026-12-16-factors-associated-with-clinical-pneumonia-and-antimicrobial-resistance-of-nasop",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43191746",
   "doi": "10.1371/journal.pone.0364456",
   "titulo": "Factors associated with clinical pneumonia and antimicrobial resistance of nasopharyngeal Staphylococcus aureus among children under five attending health facilities in Babati Rural District, Manyara Region, Tanzania: A cross-sectional study",
-  "tituloEs": null,
+  "tituloEs": "Neumonía clínica y resistencia de Staphylococcus aureus nasofaríngeo en menores de 5 años en Tanzania",
   "revista": "PloS one",
   "autores": [
     "Malenga A",
@@ -30,8 +30,41 @@
   "semana": "2026-S51",
   "descubiertoEl": "2026-12-16",
   "publicadoEl": "2026-12-16",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Preguntar por el hacinamiento",
+      "texto": "En la anamnesis, conviene preguntar cuántos niños duermen por habitación. Tres o más, frente a uno, se asoció con mayor prevalencia de neumonía clínica (razón de prevalencia ajustada: 1,66)."
+    },
+    {
+      "titulo": "Evaluar neumonía ante infección alta",
+      "texto": "En niños con infección respiratoria alta, considerar la búsqueda dirigida de signos de neumonía. Ambas condiciones se asociaron (razón de prevalencia ajustada: 1,61), sin que el diseño permita establecer causalidad."
+    },
+    {
+      "titulo": "Explorar el ambiente de cocina",
+      "texto": "Conviene preguntar si el hogar tiene cocina separada. Su ausencia mostró una asociación limítrofe con neumonía clínica (razón de prevalencia ajustada: 1,37; intervalo de confianza del 95 %: 0,99-1,90)."
+    },
+    {
+      "titulo": "No equiparar colonización con etiología",
+      "texto": "Al interpretar un aislamiento nasofaríngeo de Staphylococcus aureus, considerar que no demuestra que sea el agente causal de la neumonía. La decisión terapéutica requiere integrar el cuadro clínico."
+    },
+    {
+      "titulo": "No extrapolar la resistencia",
+      "texto": "Evitar cambiar esquemas empíricos con base en estas cifras: provienen de 13 aislamientos de una zona rural de Tanzania. Conviene revisar los datos locales de susceptibilidad antimicrobiana."
+    }
+  ],
+  "sintesis": "Se estudiaron 384 niños de 2 a 59 meses en consulta externa de una zona rural de Tanzania. La neumonía clínica (39,3 %) se asoció con hacinamiento al dormir, infección respiratoria alta y, de forma limítrofe, falta de cocina separada. Solo hubo 13 aislamientos de Staphylococcus aureus, con resistencia frecuente.",
+  "aplicacionDocente": "En la discusión de casos, pedir a los residentes que incorporen hacinamiento, cocina e infección respiratoria alta a la anamnesis, y que distingan entre asociación y causalidad, así como entre colonización nasofaríngea e infección. El intervalo de confianza de la cocina separada permite discutir resultados limítrofes.",
+  "infografia": "/img/infografias/2026-12-16-factors-associated-with-clinical-pneumonia-and-antimicrobial-resistance-of-nasop.png",
+  "disenoEstudio": "Estudio transversal en 384 niños de 2 a 59 meses atendidos en consulta externa de cuatro establecimientos de salud rurales de Tanzania",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Neumonía en menores de 5 años: preguntar también cómo es y cómo duerme el hogar",
+  "etiquetas": [
+    "neumonía",
+    "staphylococcus aureus",
+    "resistencia antimicrobiana",
+    "determinantes ambientales",
+    "atención ambulatoria"
+  ],
+  "advertencia": "El diseño transversal no permite establecer causalidad, y los resultados de resistencia son exploratorios e imprecisos porque se basan en solo 13 aislamientos nasofaríngeos.",
+  "generadoPor": "claude-sonnet-5-6"
 }

@@ -1,10 +1,10 @@
 {
   "id": "2026-12-29-new-approaches-to-respiratory-syncytial-virus-prevention-in-infants-long-acting-",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43243880",
   "doi": "10.3345/cep.2026.03342",
   "titulo": "New approaches to respiratory syncytial virus prevention in infants: Long-acting monoclonal antibodies and maternal immunization in Korea",
-  "tituloEs": null,
+  "tituloEs": "Prevención del virus sincitial respiratorio en lactantes: anticuerpos monoclonales y vacunación materna",
   "revista": "Clinical and experimental pediatrics",
   "autores": [
     "Choi S",
@@ -31,8 +31,41 @@
   "semana": "2026-S53",
   "descubiertoEl": "2026-12-29",
   "publicadoEl": "2026-12-29",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Incluir a los lactantes sanos",
+      "texto": "Considerar la prevención del VSR también en lactantes nacidos a término sin factores de riesgo reconocidos, pues ellos también pueden requerir hospitalización por infección respiratoria baja."
+    },
+    {
+      "titulo": "Verificar la vacunación materna",
+      "texto": "En el control del recién nacido, conviene confirmar en los registros si la madre recibió la vacuna bivalente de proteína F en prefusión (RSVpreF) y cuándo, en relación con el parto."
+    },
+    {
+      "titulo": "Individualizar la elección del producto",
+      "texto": "Valorar exposición estacional, edad gestacional, intervalo entre vacunación materna y parto, riesgo clínico, disponibilidad, costo y preferencia de los cuidadores."
+    },
+    {
+      "titulo": "Revisar la segunda temporada",
+      "texto": "En niños de alto riesgo que inician su segunda temporada de VSR, considerar que en Corea nirsevimab es el único anticuerpo de acción prolongada autorizado. Conviene verificar la autorización local."
+    },
+    {
+      "titulo": "Distinguir los mecanismos de protección",
+      "texto": "Al orientar a las familias, explicar que nirsevimab y clesrovimab brindan protección pasiva directa con una dosis estacional, mientras la vacuna materna protege mediante anticuerpos transferidos por la placenta."
+    }
+  ],
+  "sintesis": "Revisión narrativa sobre la prevención del virus sincitial respiratorio (VSR) en lactantes de Corea. Según los autores, los ensayos clínicos respaldan reducciones sustanciales de los desenlaces graves con anticuerpos monoclonales de acción prolongada y vacunación materna, con evidencia creciente de efectividad posterior a su implementación.",
+  "aplicacionDocente": "Plantear con residentes el caso de un lactante sano antes de la temporada de VSR: revisar antecedente e intervalo de vacunación materna, riesgo clínico y exposición estacional, y discutir qué opciones están autorizadas, disponibles y financiadas en el medio local.",
+  "infografia": "/img/infografias/2026-12-29-new-approaches-to-respiratory-syncytial-virus-prevention-in-infants-long-acting-.png",
+  "disenoEstudio": "Revisión narrativa sobre inmunoprofilaxis contra el VSR en lactantes, centrada en su implementación en Corea",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Prevenir el VSR grave: considerar también al lactante sano nacido a término",
+  "etiquetas": [
+    "virus sincitial respiratorio",
+    "anticuerpos monoclonales",
+    "vacunación materna",
+    "inmunoprofilaxis",
+    "lactantes"
+  ],
+  "advertencia": "Se trata de una revisión narrativa centrada en Corea, cuyo resumen no describe métodos de búsqueda o selección de estudios ni aporta cifras de eficacia o seguridad, y sus orientaciones pueden no ser extrapolables a Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
 }

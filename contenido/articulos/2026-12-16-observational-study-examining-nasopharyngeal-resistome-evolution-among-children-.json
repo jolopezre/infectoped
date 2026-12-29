@@ -1,10 +1,10 @@
 {
   "id": "2026-12-16-observational-study-examining-nasopharyngeal-resistome-evolution-among-children-",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43187211",
   "doi": "10.1136/bmjopen-2026-130940",
   "titulo": "Observational study examining nasopharyngeal resistome evolution among children under the selective pressure of antibiotic exposure and hospitalisation for pneumonia in Malawi: a study protocol",
-  "tituloEs": null,
+  "tituloEs": "Resistoma nasofaríngeo en niños con neumonía en Malaui: protocolo de un estudio observacional",
   "revista": "BMJ open",
   "autores": [
     "O'Connor L",
@@ -44,8 +44,41 @@
   "semana": "2026-S51",
   "descubiertoEl": "2026-12-16",
   "publicadoEl": "2026-12-16",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "No asumir resultados todavía",
+      "texto": "Al citar este trabajo, precisar que es un protocolo: todavía no respalda cambios en la elección ni en la duración de la antibioticoterapia para la neumonía."
+    },
+    {
+      "titulo": "Documentar la exposición antibiótica",
+      "texto": "En el niño con neumonía, conviene registrar los antibióticos recibidos, una de las variables que el estudio relacionará con la composición del resistoma."
+    },
+    {
+      "titulo": "Indagar hospitalizaciones previas",
+      "texto": "Al ingreso, considerar preguntar por hospitalizaciones por neumonía en los 3 meses previos y dejarlas consignadas. Su relación con un resistoma adquirido en el hospital aún está por investigarse."
+    },
+    {
+      "titulo": "Reservar la metagenómica para investigación",
+      "texto": "La secuenciación metagenómica de hisopados nasofaríngeos se plantea aquí como herramienta de investigación. El resumen no aporta datos para usarla en decisiones terapéuticas individuales."
+    },
+    {
+      "titulo": "Extrapolar con cautela",
+      "texto": "Antes de aplicar futuros resultados en Latinoamérica, conviene comparar edad, contexto de recursos, uso de antibióticos y resistencia local con los de la población estudiada en Malaui."
+    }
+  ],
+  "sintesis": "Este protocolo, aún sin resultados, plantea estudiar en 350 niños de 12 a 36 meses de Blantyre, Malaui, si el tratamiento antibiótico y la hospitalización por neumonía generan un resistoma nasofaríngeo persistente (conjunto de genes de resistencia) y si este se asocia con rehospitalización.",
+  "aplicacionDocente": "En la discusión de casos, pedir a los residentes que reconstruyan la exposición previa a antibióticos y hospitalizaciones de un niño con neumonía, y que distingan entre la hipótesis de este protocolo y la evidencia ya demostrada.",
+  "infografia": "/img/infografias/2026-12-16-observational-study-examining-nasopharyngeal-resistome-evolution-among-children-.png",
+  "disenoEstudio": "Protocolo de estudio observacional de casos y controles con seguimiento, en 350 niños comunitarios y hospitalizados en Malaui",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Neumonía, antibióticos y hospitalización: una pregunta aún abierta sobre resistencia",
+  "etiquetas": [
+    "neumonía",
+    "resistencia antimicrobiana",
+    "resistoma nasofaríngeo",
+    "hospitalización pediátrica",
+    "metagenómica"
+  ],
+  "advertencia": "Se trata de un protocolo sin resultados y, por su diseño observacional en una sola ciudad, el estudio podrá identificar asociaciones, pero no establecer por sí solo causalidad ni asegurar su generalización.",
+  "generadoPor": "claude-sonnet-5-6"
 }

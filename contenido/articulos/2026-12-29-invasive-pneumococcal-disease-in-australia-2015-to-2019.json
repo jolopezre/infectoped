@@ -1,10 +1,10 @@
 {
   "id": "2026-12-29-invasive-pneumococcal-disease-in-australia-2015-to-2019",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43227451",
   "doi": "10.33321/cdi.2026.50.003",
   "titulo": "Invasive pneumococcal disease in Australia: 2015 to 2019",
-  "tituloEs": null,
+  "tituloEs": "Enfermedad neumocócica invasiva en Australia, 2015-2019: serotipos y grupos más afectados",
   "revista": "Communicable diseases intelligence (2018)",
   "autores": [
     "Gorrell L",
@@ -51,8 +51,41 @@
   "semana": "2026-S53",
   "descubiertoEl": "2026-12-29",
   "publicadoEl": "2026-12-29",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "No descartar ENI en vacunados",
+      "texto": "Ante un cuadro compatible en menores de 5 años, mantener la sospecha de ENI aunque exista vacunación antineumocócica; en promedio, 18 % de las notificaciones pudo considerarse falla vacunal."
+    },
+    {
+      "titulo": "Tener presente el serotipo 3",
+      "texto": "En niños vacunados con ENI, considerar que el serotipo 3, incluido en la vacuna conjugada 13-valente (VCN13), fue el más asociado a falla vacunal."
+    },
+    {
+      "titulo": "Solicitar la serotipificación del aislamiento",
+      "texto": "Ante un aislamiento de neumococo en un cuadro invasivo, conviene gestionar su serotipificación y revisar el estado vacunal para identificar posibles fallas vacunales."
+    },
+    {
+      "titulo": "Indagar factores de riesgo",
+      "texto": "En la anamnesis, preguntar por asistencia a guardería y nacimiento prematuro, los factores específicos más comunes entre las fallas vacunales con factores de riesgo registrados."
+    },
+    {
+      "titulo": "Notificar con datos completos",
+      "texto": "Al notificar un caso de ENI, registrar serotipo, antecedentes vacunales, factores de riesgo y susceptibilidad antimicrobiana cuando estén disponibles; el estudio señala la resistencia como área de vigilancia por mejorar."
+    }
+  ],
+  "sintesis": "Se analizaron 9345 casos de enfermedad neumocócica invasiva (ENI) notificados en Australia en todas las edades. Las tasas fueron más altas desde los 65 años, seguidos por los menores de 5, y en poblaciones aborígenes e isleñas del Estrecho de Torres. El serotipo 3 fue el más frecuente.",
+  "aplicacionDocente": "En la discusión de un lactante o preescolar con ENI y vacunación previa, revisar con los residentes el esquema recibido, el serotipo y los factores de riesgo. Contrastar los datos australianos con la vigilancia local antes de extrapolarlos.",
+  "infografia": "/img/infografias/2026-12-29-invasive-pneumococcal-disease-in-australia-2015-to-2019.png",
+  "disenoEstudio": "Estudio observacional de vigilancia nacional con 9345 casos notificados de todas las edades en Australia, 2015-2019",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Vacunación antineumocócica previa no descarta enfermedad invasiva",
+  "etiquetas": [
+    "enfermedad neumocócica invasiva",
+    "serotipos",
+    "vacunas antineumocócicas",
+    "falla vacunal",
+    "vigilancia epidemiológica"
+  ],
+  "advertencia": "Se trata de un análisis descriptivo de casos notificados en Australia, que no permite establecer causalidad ni estimar la efectividad vacunal, y cuyos resultados pueden no ser extrapolables a Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
 }

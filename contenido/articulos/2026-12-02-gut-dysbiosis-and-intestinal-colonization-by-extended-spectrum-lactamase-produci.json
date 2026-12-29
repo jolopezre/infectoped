@@ -1,10 +1,10 @@
 {
   "id": "2026-12-02-gut-dysbiosis-and-intestinal-colonization-by-extended-spectrum-lactamase-produci",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43118900",
   "doi": "10.3345/cep.2026.01970",
   "titulo": "Gut dysbiosis and intestinal colonization by extended-spectrum β-lactamase-producing Enterobacterales in neonatal intensive care units: links to neonatal sepsis",
-  "tituloEs": null,
+  "tituloEs": "Disbiosis intestinal, colonización por enterobacterias productoras de BLEE y sepsis neonatal en la UCIN",
   "revista": "Clinical and experimental pediatrics",
   "autores": [
     "Dash RK",
@@ -40,8 +40,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-02",
   "publicadoEl": "2026-12-02",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Identificar neonatos con mayor riesgo",
+      "texto": "En la ronda, conviene registrar prematurez, bajo peso al nacer, cesárea, alimentación con fórmula, dispositivos invasivos, hospitalización prolongada y exposición prolongada a antibióticos de amplio espectro, factores de riesgo descritos por la revisión."
+    },
+    {
+      "titulo": "Considerar la colonización ante sepsis",
+      "texto": "Ante sospecha de sepsis, conviene revisar si existe colonización intestinal conocida por enterobacterias productoras de BLEE, ya que el intestino puede actuar como reservorio de infección invasiva."
+    },
+    {
+      "titulo": "Revisar diariamente los antibióticos",
+      "texto": "Considerar en cada ronda la indicación, el espectro y la duración de la antibioticoterapia, dado que el uso prolongado de antibióticos de amplio espectro figura entre los principales factores de riesgo."
+    },
+    {
+      "titulo": "Favorecer la leche materna",
+      "texto": "Conviene apoyar desde el ingreso la alimentación con leche materna, que la revisión plantea como estrategia promisoria para reducir la colonización por bacterias productoras de BLEE y la sepsis posterior."
+    },
+    {
+      "titulo": "Vincular vigilancia y control de infecciones",
+      "texto": "Considerar la discusión conjunta de la vigilancia microbiológica y las medidas de prevención y control de infecciones. Los probióticos se plantean como promisorios, pero el resumen no especifica cepas ni dosis."
+    }
+  ],
+  "sintesis": "Esta revisión narrativa analizó la relación entre disbiosis intestinal, colonización por Enterobacterales productores de β-lactamasas de espectro extendido (BLEE) y sepsis neonatal. En unidades de cuidados intensivos neonatales (UCIN), la colonización oscila aproximadamente entre 10 % y más de 54 %, y en una proporción sustancial de neonatos precede a la bacteriemia.",
+  "aplicacionDocente": "Al discutir un caso de prematuro con sospecha de sepsis, se puede pedir a los residentes que identifiquen factores de riesgo de colonización por bacterias productoras de BLEE, distingan los modificables y expliquen por qué colonización no equivale a infección.",
+  "infografia": "/img/infografias/2026-12-02-gut-dysbiosis-and-intestinal-colonization-by-extended-spectrum-lactamase-produci.png",
+  "disenoEstudio": "Revisión narrativa sobre neonatos, con énfasis en prematuros, atendidos en unidades de cuidados intensivos neonatales",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "El intestino neonatal puede ser reservorio de bacterias productoras de BLEE",
+  "etiquetas": [
+    "sepsis neonatal",
+    "resistencia antimicrobiana",
+    "microbiota intestinal",
+    "enterobacterias productoras de blee",
+    "cuidados intensivos neonatales"
+  ],
+  "advertencia": "Al ser una revisión narrativa, el resumen no describe métodos de búsqueda, selección ni evaluación de la calidad de los estudios, y no permite establecer causalidad ni cuantificar la eficacia de las intervenciones.",
+  "generadoPor": "claude-sonnet-5-6"
 }

@@ -1,10 +1,10 @@
 {
   "id": "2026-12-26-hyperinflammatory-phenotype-in-pediatric-severe-dengue-experience-of-adjunctive-",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43224621",
   "doi": "10.1097/INF.0000000000005483",
   "titulo": "Hyperinflammatory Phenotype in Pediatric Severe Dengue: Experience of Adjunctive Tocilizumab in a Case Series",
-  "tituloEs": null,
+  "tituloEs": "Dengue grave pediátrico con fenotipo hiperinflamatorio: serie de casos tratados con tocilizumab adyuvante",
   "revista": "The Pediatric infectious disease journal",
   "autores": [
     "Llamas-Guillén BA",
@@ -40,8 +40,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-26",
   "publicadoEl": "2026-12-26",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Vigilar después de la defervescencia",
+      "texto": "La resolución de la fiebre no debe considerarse tranquilizadora si empeoran las citopenias, la hiperferritinemia, la coagulopatía o la disfunción orgánica; en esta serie, precedió al pico inflamatorio."
+    },
+    {
+      "titulo": "Reconocer el fenotipo hiperinflamatorio",
+      "texto": "Ante choque refractario, lesión hepática aguda o fuga capilar, conviene evaluar marcadores inflamatorios como ferritina y deshidrogenasa láctica, además de consumo de complemento e interleucina 6 cuando estén disponibles."
+    },
+    {
+      "titulo": "Considerar solapamiento hemofagocítico",
+      "texto": "Considerar que este cuadro puede solaparse con linfohistiocitosis hemofagocítica secundaria o síndrome de activación macrofágica. Los criterios HLH-2004 y el puntaje HScore no se evalúan rutinariamente en dengue grave pediátrico."
+    },
+    {
+      "titulo": "Interpretar tocilizumab con cautela",
+      "texto": "Su uso fue de emergencia, compasivo y fuera de indicación, tras metilprednisolona. Fue factible, sin eventos adversos atribuibles, pero se desconoce su efecto independiente; la serie no permite establecer eficacia ni seguridad."
+    },
+    {
+      "titulo": "Mantener vigilancia de infecciones",
+      "texto": "En pacientes que reciben inmunomodulación, conviene mantener la búsqueda activa de infecciones asociadas a la atención de la salud, incluso tras la estabilización; un paciente de la serie falleció por esta causa."
+    }
+  ],
+  "sintesis": "Se describen 6 niños con dengue grave e hiperinflamación en un hospital de tercer nivel de México, tratados con metilprednisolona y tocilizumab (antagonista del receptor de interleucina 6). Se observó mejoría clínica y de laboratorio; 5 egresaron y 1 falleció por una infección asociada a la atención de la salud.",
+  "aplicacionDocente": "En la discusión de casos, comparar la curva térmica con la evolución de citopenias, ferritina, coagulación y función orgánica. Analizar con los residentes por qué la mejoría observada tras una intervención, sin grupo comparador, no demuestra que esta la haya causado.",
+  "infografia": "/img/infografias/2026-12-26-hyperinflammatory-phenotype-in-pediatric-severe-dengue-experience-of-adjunctive-.png",
+  "disenoEstudio": "Serie de 6 casos pediátricos de dengue grave en un hospital de referencia de tercer nivel del centro-sur de México",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "En dengue grave, la caída de la fiebre no descarta una inflamación en ascenso",
+  "etiquetas": [
+    "dengue grave",
+    "hiperinflamación",
+    "tocilizumab",
+    "activación macrofágica",
+    "cuidados intensivos pediátricos"
+  ],
+  "advertencia": "Se trata de una serie de solo 6 casos sin grupo comparador y con tratamiento combinado, por lo que no es posible atribuir la mejoría al tocilizumab.",
+  "generadoPor": "claude-sonnet-5-6"
 }

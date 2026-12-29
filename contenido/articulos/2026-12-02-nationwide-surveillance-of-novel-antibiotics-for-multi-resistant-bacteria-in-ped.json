@@ -1,10 +1,10 @@
 {
   "id": "2026-12-02-nationwide-surveillance-of-novel-antibiotics-for-multi-resistant-bacteria-in-ped",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43110209",
   "doi": "10.1016/j.idnow.2026.105400",
   "titulo": "Nationwide surveillance of novel antibiotics for multi-resistant bacteria in pediatric infections",
-  "tituloEs": null,
+  "tituloEs": "Antibióticos de último recurso en niños: uso y adecuación de la prescripción en 13 servicios pediátricos",
   "revista": "Infectious diseases now",
   "autores": [
     "Raymond J",
@@ -43,8 +43,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-02",
   "publicadoEl": "2026-12-02",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Revisar cada indicación",
+      "texto": "Al indicar un antibiótico de último recurso, conviene contrastarlo con el cuadro clínico y la microbiología. Una proporción relevante de estas prescripciones se consideró injustificada."
+    },
+    {
+      "titulo": "Atención a los gramnegativos",
+      "texto": "Ante nuevos agentes contra gramnegativos, considerar una revisión especialmente cuidadosa del mecanismo de resistencia y la justificación clínica: el 35,1 % de las prescripciones se juzgó injustificado."
+    },
+    {
+      "titulo": "Reevaluar el tratamiento empírico",
+      "texto": "Cuando el inicio sea empírico, conviene programar una reevaluación con los resultados microbiológicos. El uso empírico representó el 29 % en agentes contra grampositivos y el 17,4 % contra gramnegativos."
+    },
+    {
+      "titulo": "Integrar microbiología e infectología",
+      "texto": "Considerar la discusión conjunta temprana con microbiología e infectología pediátrica para interpretar aislamientos y ajustar la antibioticoterapia, una colaboración que los autores sugieren reforzar."
+    },
+    {
+      "titulo": "Usar diagnóstico molecular rápido",
+      "texto": "Si está disponible, considerar el diagnóstico molecular rápido para orientar la elección del antibiótico. Los autores plantean que mejorar su acceso contribuiría al uso apropiado, aunque el resumen no informa su efecto."
+    }
+  ],
+  "sintesis": "Se revisó el uso de antibióticos de último recurso en 297 niños de 1 día a 18 años: 260 recibieron agentes contra grampositivos y 37, nuevos agentes contra gramnegativos. Un comité experto consideró injustificadas el 21,6 % y el 35,1 % de las prescripciones, respectivamente.",
+  "aplicacionDocente": "En la discusión de casos, pedir a los residentes que justifiquen cada antibiótico de último recurso: foco infeccioso, microorganismo, mecanismo de resistencia y alternativas. Luego, definir qué resultado permitiría desescalar o suspender el tratamiento.",
+  "infografia": "/img/infografias/2026-12-02-nationwide-surveillance-of-novel-antibiotics-for-multi-resistant-bacteria-in-ped.png",
+  "disenoEstudio": "Estudio observacional retrospectivo multicéntrico en 297 niños atendidos en 13 servicios pediátricos (abril de 2023 a diciembre de 2025)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Antibióticos de último recurso: cada prescripción merece una segunda revisión",
+  "etiquetas": [
+    "uso racional de antibióticos",
+    "resistencia antimicrobiana",
+    "infectología pediátrica",
+    "optimización de antimicrobianos",
+    "diagnóstico microbiológico"
+  ],
+  "advertencia": "Su diseño retrospectivo y descriptivo, limitado a niños que recibieron estos antibióticos, no permite evaluar el efecto de la adecuación de la prescripción ni de las medidas propuestas sobre los resultados clínicos.",
+  "generadoPor": "claude-sonnet-5-6"
 }

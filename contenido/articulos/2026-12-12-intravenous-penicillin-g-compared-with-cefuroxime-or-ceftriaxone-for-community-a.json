@@ -1,10 +1,10 @@
 {
   "id": "2026-12-12-intravenous-penicillin-g-compared-with-cefuroxime-or-ceftriaxone-for-community-a",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43165076",
   "doi": "10.1007/s00431-026-07690-z",
   "titulo": "Intravenous penicillin G compared with cefuroxime or ceftriaxone for community-acquired pneumonia in hospitalized children: a propensity score-matched cohort study",
-  "tituloEs": null,
+  "tituloEs": "Penicilina G frente a cefuroxima o ceftriaxona en niños hospitalizados por neumonía comunitaria",
   "revista": "European journal of pediatrics",
   "autores": [
     "Ehrlich S",
@@ -49,8 +49,41 @@
   "semana": "2026-S50",
   "descubiertoEl": "2026-12-12",
   "publicadoEl": "2026-12-12",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Considerar penicilina G intravenosa",
+      "texto": "En niños seleccionados, hospitalizados por NAC no complicada, conviene considerar la penicilina G como opción de espectro reducido cuando sea clínicamente apropiado."
+    },
+    {
+      "titulo": "Revisar el uso de cefalosporinas",
+      "texto": "Ante una indicación de cefuroxima o ceftriaxona por NAC no complicada, es útil explicitar en la ronda la razón para preferirlas sobre un betalactámico de espectro reducido."
+    },
+    {
+      "titulo": "Verificar el perfil del paciente",
+      "texto": "Antes de extrapolar los resultados, confirmar que se trate de un niño de 6 meses a 10 años con NAC no complicada. El estudio no permite extenderlos a neumonía complicada."
+    },
+    {
+      "titulo": "Registrar el antecedente vacunal",
+      "texto": "Conviene documentar las dosis de vacuna neumocócica conjugada (PCV) al ingreso. En esta cohorte, 78,5 % había recibido al menos tres, dato relevante al valorar la aplicabilidad local."
+    },
+    {
+      "titulo": "Vigilar la respuesta clínica",
+      "texto": "Al usar penicilina G, mantener el seguimiento de la fiebre, el fracaso terapéutico, las complicaciones y los eventos adversos. La ausencia de diferencias detectadas no demuestra equivalencia."
+    }
+  ],
+  "sintesis": "Se comparó penicilina G intravenosa con cefuroxima o ceftriaxona en 418 niños hospitalizados por neumonía adquirida en la comunidad (NAC) no complicada. La penicilina G se asoció con una estancia hospitalaria algo menor, sin diferencias estadísticamente significativas en fracaso terapéutico, complicaciones ni eventos adversos.",
+  "aplicacionDocente": "Presentar un caso de NAC no complicada y pedir a los residentes que justifiquen el antibiótico elegido. Discutir luego la diferencia ajustada de 0,57 días de estancia, su relevancia clínica y los posibles factores de confusión propios de un diseño observacional.",
+  "infografia": "/img/infografias/2026-12-12-intravenous-penicillin-g-compared-with-cefuroxime-or-ceftriaxone-for-community-a.png",
+  "disenoEstudio": "Cohorte retrospectiva con emparejamiento por puntaje de propensión en 418 niños de 6 meses a 10 años hospitalizados (2015-2022)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Neumonía no complicada: el espectro reducido sigue siendo una opción a considerar",
+  "etiquetas": [
+    "neumonía adquirida en la comunidad",
+    "penicilina g",
+    "cefalosporinas",
+    "optimización de antimicrobianos",
+    "hospitalización pediátrica"
+  ],
+  "advertencia": "Al ser un estudio retrospectivo, con solo 85 niños tratados con penicilina G, puede existir confusión residual o sesgo de selección, y la ausencia de diferencias en otros desenlaces no establece equivalencia ni no inferioridad.",
+  "generadoPor": "claude-sonnet-5-6"
 }

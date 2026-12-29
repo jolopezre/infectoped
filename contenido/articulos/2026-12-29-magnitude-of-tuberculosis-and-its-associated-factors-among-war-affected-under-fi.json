@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-29-magnitude-of-tuberculosis-and-its-associated-factors-among-war-affected-under-fi",
+  "estado": "publicado",
+  "pmid": "43250074",
+  "doi": "10.1371/journal.pone.0365006",
+  "titulo": "Magnitude of tuberculosis and its associated factors among war affected under-five children with severe acute malnutrition in general hospitals of Tigray region, Ethiopia, 2021- 2024: Retrospective cross-sectional study",
+  "tituloEs": "Tuberculosis en menores de 5 años con desnutrición aguda grave en Tigray, Etiopía",
+  "revista": "PloS one",
+  "autores": [
+    "Asgedom SG",
+    "Getahun HF",
+    "Gebre TH",
+    "Wube TB",
+    "Berhe WA",
+    "Jemal ZM",
+    "Abrha SG",
+    "Kidane HH",
+    "Rundasa DT",
+    "Meles DA",
+    "Belay BM"
+  ],
+  "fechaPublicacion": "2026",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43250074/",
+  "resumenOriginal": "Introduction: Tuberculosis (TB) is the leading cause of death among infectious disease and it associated with increased mortality among children with severe acute malnutrition (SAM). An estimated 26% of global tuberculosis incident in children is attributed to malnutrition.\n\nObjective: The study aimed to assess magnitude of tuberculosis and its associate factors among war affected children with severe acute malnutrition admitted in general hospitals of Tigray region, Ethiopia, from January 1, 2021-January 1, 2024.\n\nMethods: An institutional based retrospective cross sectional study was conducted among 795 severe acute malnutrition children; data were extracted from April 01-May 01, 2025. A pre-tested, structured questionnaire was used to collect data from selected general hospitals of Tigray region. Data were entered into Epi-Data version 4.2 and exported to SPSS version 25 for analysis. Logistic regression model was used to identify the factors associated with tuberculosis.\n\nResult: The magnitude of tuberculosis among children with severe acute malnutrition was 8.9% (95% Confidence interval [CI]: 7.0-11.1%). Age less than 24 months (Adjusted odds ratio [AOR] = 4.774, 95% CI: 2.715-8.395), malaria (AOR&#x2009;=&#x2009;3.052, 95% CI: 1.432-6.503), pneumonia (AOR&#x2009;=&#x2009;2.132, 95% CI: 1.210-3.756), TB contact history (AOR&#x2009;=&#x2009;2.016, 95% CI: 1.158-3.510), and urban residency (AOR&#x2009;=&#x2009;3.537, 95% CI: 2.002-6.249) were statistically significantly associated with tuberculosis.\n\nConclusion: The study revealed a high prevalence of tuberculosis among severely malnourished under-five children, which was significantly associated with age&#x2264;&#x2009;24 months, urban residency, malaria, pneumonia, and a history of Tuberculosis contact.",
+  "mesh": [
+    "Humans",
+    "Ethiopia",
+    "Retrospective Studies",
+    "Cross-Sectional Studies",
+    "Child, Preschool",
+    "Infant",
+    "Hospitals, General",
+    "Female",
+    "Male",
+    "Severe Acute Malnutrition",
+    "Tuberculosis",
+    "Risk Factors"
+  ],
+  "palabrasClave": [],
+  "temas": [
+    "Infecciones respiratorias",
+    "Infecciones tropicales",
+    "Tuberculosis y VIH"
+  ],
+  "puntaje": 23.5,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": [
+    {
+      "titulo": "Buscar TB en la desnutrición",
+      "texto": "Ante un menor de cinco años hospitalizado con DAG, considerar la TB en la evaluación inicial; en esta cohorte se registró en 8,9 % de los casos."
+    },
+    {
+      "titulo": "Preguntar por contactos con TB",
+      "texto": "Incluir en la anamnesis de ingreso la búsqueda dirigida de contacto con TB, antecedente que se asoció con la enfermedad (odds ratio ajustada [ORa] 2,02)."
+    },
+    {
+      "titulo": "Mayor atención en menores pequeños",
+      "texto": "Mantener un alto índice de sospecha en los niños de hasta 24 meses con DAG, grupo en el que se observó una asociación marcada con TB (ORa 4,77)."
+    },
+    {
+      "titulo": "Reevaluar ante neumonía",
+      "texto": "En niños con DAG y neumonía, conviene considerar también la TB en el diagnóstico diferencial, dado que ambas se asociaron (ORa 2,13)."
+    },
+    {
+      "titulo": "No detenerse en la malaria",
+      "texto": "En contextos donde la malaria es frecuente, su confirmación en un niño con DAG no debería cerrar la evaluación: se asoció con TB (ORa 3,05)."
+    }
+  ],
+  "sintesis": "Se estudió la frecuencia de tuberculosis (TB) en 795 menores de cinco años con desnutrición aguda grave (DAG), afectados por la guerra. La prevalencia fue 8,9 % (IC 95 %: 7,0-11,1) y se asoció con menor edad, residencia urbana, malaria, neumonía y antecedente de contacto con TB.",
+  "aplicacionDocente": "Discutir con residentes el caso de un lactante con DAG y neumonía: qué preguntar sobre contactos, cuándo sospechar TB y cuánto pueden extrapolarse al medio local asociaciones observadas en una población afectada por la guerra.",
+  "infografia": "/img/infografias/2026-12-29-magnitude-of-tuberculosis-and-its-associated-factors-among-war-affected-under-fi.png",
+  "disenoEstudio": "Estudio transversal retrospectivo en 795 menores de cinco años con DAG, ingresados en hospitales generales de Tigray (2021-2024)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Desnutrición aguda grave en menores de cinco años: considerar la tuberculosis",
+  "etiquetas": [
+    "tuberculosis infantil",
+    "desnutrición aguda grave",
+    "factores asociados",
+    "infectología pediátrica",
+    "emergencias humanitarias"
+  ],
+  "advertencia": "Su diseño transversal retrospectivo no permite establecer causalidad y depende de la calidad de los registros; además, el resumen no informa los criterios utilizados para diagnosticar tuberculosis.",
+  "generadoPor": "claude-sonnet-5-6"
+}

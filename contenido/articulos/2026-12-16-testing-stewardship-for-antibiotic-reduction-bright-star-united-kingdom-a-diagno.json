@@ -1,10 +1,10 @@
 {
   "id": "2026-12-16-testing-stewardship-for-antibiotic-reduction-bright-star-united-kingdom-a-diagno",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43191215",
   "doi": "10.1097/PCC.0000000000004105",
   "titulo": "Testing Stewardship for Antibiotic Reduction (BrighT STAR), United Kingdom: A Diagnostic Stewardship Program to Rationalize Blood Culture Use in a U.K. Pediatric Critical Care Unit",
-  "tituloEs": null,
+  "tituloEs": "Programa BrighT STAR: menos hemocultivos en una unidad de cuidados intensivos pediátricos británica",
   "revista": "Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies",
   "autores": [
     "Green JA",
@@ -41,8 +41,41 @@
   "semana": "2026-S51",
   "descubiertoEl": "2026-12-16",
   "publicadoEl": "2026-12-16",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Revisar la indicación del hemocultivo",
+      "texto": "Antes de solicitar un hemocultivo en la UCIP, conviene valorar su indicación clínica. Un programa estructurado para racionalizar su uso se asoció con 29,5 % menos cultivos por 1000 días-paciente."
+    },
+    {
+      "titulo": "Considerar la vía periférica",
+      "texto": "Al indicar un hemocultivo, considerar la obtención de una muestra periférica. Durante el programa, la proporción de cultivos periféricos aumentó de 17,9 % a 34,5 %."
+    },
+    {
+      "titulo": "Vigilar la seguridad al reducir",
+      "texto": "Al implementar estrategias similares, conviene monitorizar retrasos en la detección y el tratamiento de bacteriemias, mortalidad y estancia. El estudio no identificó retrasos y sus medidas de balance fueron comparables."
+    },
+    {
+      "titulo": "Incluir a pacientes con ECMO",
+      "texto": "En niños con oxigenación por membrana extracorpórea (ECMO), considerar la revisión de los cultivos rutinarios. Los hemocultivos por día de ECMO bajaron de 1,17 a 0,54, con menor exposición antibiótica."
+    },
+    {
+      "titulo": "Medir adherencia y resultados",
+      "texto": "Un equipo conjunto de cuidados intensivos y control de infecciones puede auditar la adherencia, la tasa de hemocultivos y su positividad. En el estudio, la adherencia fue de 89,8 %."
+    }
+  ],
+  "sintesis": "Se evaluó un programa de optimización diagnóstica en una unidad de cuidados intensivos pediátricos (UCIP) del Reino Unido. Su implementación se asoció con una reducción del 29,5 % en la tasa de hemocultivos, con positividad estable y sin retrasos identificados en el reconocimiento o tratamiento de bacteriemias.",
+  "aplicacionDocente": "En la ronda, pedir al residente que explicite ante cada hemocultivo la pregunta clínica, el sitio de obtención y la decisión que cambiaría según el resultado. Discutir que este estudio observacional muestra una asociación y no demuestra causalidad.",
+  "infografia": "/img/infografias/2026-12-16-testing-stewardship-for-antibiotic-reduction-bright-star-united-kingdom-a-diagno.png",
+  "disenoEstudio": "Cohorte retrospectiva antes y después de una intervención de mejora de calidad en una UCIP de 21 camas",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Hemocultivos en la UCIP: solicitar con un criterio clínico claro",
+  "etiquetas": [
+    "hemocultivo",
+    "optimización diagnóstica",
+    "cuidados intensivos pediátricos",
+    "uso de antimicrobianos",
+    "mejora de calidad"
+  ],
+  "advertencia": "El diseño retrospectivo, unicéntrico y de antes y después no permite establecer causalidad; además, la reducción antibiótica informada en ECMO (15,3 %) no concuerda con las cifras publicadas (de 1,79 a 1,58 días de terapia, cerca de 12 %), por lo que conviene verificarla en el texto completo.",
+  "generadoPor": "claude-sonnet-5-6"
 }

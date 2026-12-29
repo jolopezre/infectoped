@@ -1,10 +1,10 @@
 {
   "id": "2026-12-12-pertussis-surveillance-united-states-2010-2025",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43153342",
   "doi": "10.15585/mmwr.ss7508a1",
   "titulo": "Pertussis Surveillance - United States, 2010-2025",
-  "tituloEs": null,
+  "tituloEs": "Vigilancia de tosferina en Estados Unidos, 2010-2025: los lactantes pequeños siguen en mayor riesgo",
   "revista": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
   "autores": [
     "Hughes MM",
@@ -45,8 +45,41 @@
   "semana": "2026-S50",
   "descubiertoEl": "2026-12-12",
   "publicadoEl": "2026-12-12",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Verificar Tdap durante el embarazo",
+      "texto": "En menores de 2 meses, conviene preguntar si la madre recibió la vacuna contra tétanos, difteria y tosferina acelular (Tdap) al menos 2 semanas antes del parto. Entre los fallecidos analizados, 89 % de las madres no cumplía este antecedente."
+    },
+    {
+      "titulo": "Vigilar estrechamente al lactante pequeño",
+      "texto": "Ante tosferina en menores de 2 meses, considerar su alto riesgo: 65 % fue hospitalizado y este grupo presentó la mayor letalidad. El hallazgo respalda una evaluación cuidadosa y un seguimiento estrecho."
+    },
+    {
+      "titulo": "No descartar riesgo sin comorbilidades",
+      "texto": "La ausencia de enfermedad de base no debe considerarse garantía de buena evolución: 66 % de los menores de 2 meses fallecidos con información complementaria no tenía condiciones médicas subyacentes."
+    },
+    {
+      "titulo": "Revisar el esquema en cada contacto",
+      "texto": "Conviene comprobar las dosis contra tosferina en niños y adolescentes. Entre 11 fallecidos de 1 a 17 años con información complementaria, 82 % no tenía el esquema recomendado al día."
+    },
+    {
+      "titulo": "Aprovechar el control prenatal y pediátrico",
+      "texto": "En consultas con familias que esperan otro hijo, considerar orientar sobre la Tdap en cada embarazo y coordinar con obstetricia. La vacunación materna busca proteger al lactante durante sus primeros meses."
+    }
+  ],
+  "sintesis": "Se analizó la vigilancia nacional estadounidense de tosferina entre 2010 y 2025. La incidencia cayó durante la pandemia de COVID-19 y aumentó marcadamente después. De 179 muertes notificadas, 73 % correspondió a menores de 1 año; la letalidad más alta (1,4 %) se observó en menores de 2 meses.",
+  "aplicacionDocente": "Ante un lactante con sospecha de tosferina, discutir con residentes la edad, la vacunación materna y los criterios de vigilancia clínica. Contrastar además cómo los cambios en la definición de caso y en las pruebas diagnósticas pueden influir en la incidencia observada.",
+  "infografia": "/img/infografias/2026-12-12-pertussis-surveillance-united-states-2010-2025.png",
+  "disenoEstudio": "Análisis descriptivo de vigilancia poblacional de casos confirmados y probables de tosferina en Estados Unidos, 2010-2025",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Tosferina: en el lactante pequeño, preguntar por la Tdap materna",
+  "etiquetas": [
+    "tosferina",
+    "lactantes",
+    "vacunación materna",
+    "vigilancia epidemiológica",
+    "inmunizaciones"
+  ],
+  "advertencia": "Al tratarse de vigilancia descriptiva en Estados Unidos, los cambios en la definición de caso y en las prácticas diagnósticas limitan la comparación temporal, y los resultados pueden no ser extrapolables a Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
 }

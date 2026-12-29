@@ -1,10 +1,10 @@
 {
   "id": "2026-12-06-risk-factors-for-mortality-in-neonates-with-bloodstream-infections-development-a",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43135936",
   "doi": "10.21037/tp-2026-0726",
   "titulo": "Risk factors for mortality in neonates with bloodstream infections: development and validation of a nomogram",
-  "tituloEs": null,
+  "tituloEs": "Nomograma exploratorio de desenlace adverso en neonatos con infección del torrente sanguíneo",
   "revista": "Translational pediatrics",
   "autores": [
     "Li JZ",
@@ -35,8 +35,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-06",
   "publicadoEl": "2026-12-06",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Variables para vigilar el riesgo",
+      "texto": "En neonatos con infección del torrente sanguíneo, considerar en la evaluación la edad gestacional, el puntaje de Apgar, la dificultad respiratoria, la hiperbilirrubinemia, la procalcitonina (PCT) y la exposición a carbapenémicos."
+    },
+    {
+      "titulo": "No usar aún para decidir",
+      "texto": "Conviene no basar decisiones terapéuticas ni pronósticas en este nomograma hasta contar con validación externa independiente y evaluación prospectiva de su utilidad clínica."
+    },
+    {
+      "titulo": "Interpretar con cautela los carbapenémicos",
+      "texto": "La inclusión de la exposición a carbapenémicos en el modelo no demuestra causalidad. Evitar modificar la antibioticoterapia solo por este hallazgo; podría reflejar mayor gravedad previa, una hipótesis que el resumen no evalúa."
+    },
+    {
+      "titulo": "Discriminación no equivale a calibración",
+      "texto": "El área bajo la curva (AUC) fue 0,822 en desarrollo y 0,863 en validación temporal. Al comunicar riesgos, recordar que esto no garantiza probabilidades individuales exactas."
+    },
+    {
+      "titulo": "Revisar qué desenlace predice",
+      "texto": "Antes de aplicar el modelo en la discusión de un caso, precisar que no predice solo mortalidad: incluye alta contra consejo médico tras deterioro, sin confirmación de muerte posterior."
+    }
+  ],
+  "sintesis": "Estudio retrospectivo en neonatos con infección del torrente sanguíneo que desarrolló un nomograma de seis variables para predecir un desenlace compuesto: muerte hospitalaria atribuida a la infección o alta contra consejo médico tras deterioro clínico. Mostró buena discriminación, con desviaciones en la calibración de la cohorte de desarrollo.",
+  "aplicacionDocente": "Al discutir un neonato con hemocultivo positivo, los residentes pueden revisar las seis variables del modelo y analizar la diferencia entre asociación y causalidad, discriminación y calibración, y validación temporal y externa antes de adoptar herramientas predictivas.",
+  "infografia": "/img/infografias/2026-12-06-risk-factors-for-mortality-in-neonates-with-bloodstream-infections-development-a.png",
+  "disenoEstudio": "Cohorte retrospectiva unicéntrica en China, con 181 neonatos para el desarrollo del modelo y validación temporal en el mismo hospital",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Sepsis neonatal: seis variables para estimar riesgo, aún sin validación externa",
+  "etiquetas": [
+    "neonatología",
+    "infección del torrente sanguíneo",
+    "sepsis neonatal",
+    "modelos predictivos",
+    "pronóstico"
+  ],
+  "advertencia": "Es un estudio retrospectivo unicéntrico, sin validación externa, con desviaciones de calibración y un desenlace compuesto que incluye altas sin confirmación de muerte posterior.",
+  "generadoPor": "claude-sonnet-5-6"
 }

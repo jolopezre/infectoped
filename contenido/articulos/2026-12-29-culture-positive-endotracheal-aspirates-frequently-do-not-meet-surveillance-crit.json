@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-29-culture-positive-endotracheal-aspirates-frequently-do-not-meet-surveillance-crit",
+  "estado": "publicado",
+  "pmid": "43228297",
+  "doi": "10.1016/j.ajic.2026.12.012",
+  "titulo": "Culture-Positive Endotracheal Aspirates Frequently Do Not Meet Surveillance Criteria for Ventilator-Associated Pneumonia: A Five-Year Pediatric Intensive Care Cohort",
+  "tituloEs": "Aspirado endotraqueal positivo en UCIP: con frecuencia no cumple criterios de neumonía asociada a ventilador",
+  "revista": "American journal of infection control",
+  "autores": [
+    "Kasapoğlu H",
+    "Girgin Fİ",
+    "Öztürk MNY"
+  ],
+  "fechaPublicacion": "2026 Dec 22",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43228297/",
+  "resumenOriginal": "Background: Positive endotracheal aspirate (ETA) cultures often support a diagnosis of ventilator-associated pneumonia (VAP) in children, but growth in culture may reflect airway colonization. We quantified how often ETA culture positivity corresponds to VAP defined by the Centers for Disease Control and Prevention (CDC).\n\nMethods: Retrospective cohort of children aged 1 month-18 years ventilated >48 hours with at least one ETA culture, in a 14-bed tertiary academic pediatric intensive care unit in Istanbul, T&#xfc;rkiye, 2017-2021. VAP was defined by CDC/National Healthcare Safety Network (NHSN) pediatric criteria requiring concordant radiographic, clinical, and microbiological findings. Five prespecified characteristics were explored in unadjusted analyses.\n\nResults: Among 189 eligible children, ETA culture was positive in 54 (28.6%) and 18 (9.5%) met CDC/NHSN criteria, so 33.3% (95% confidence interval 21.1-47.5) of positive cultures corresponded to VAP. Organisms were similar in culture-positive children with and without VAP, gram-negatives predominating. VAP was more frequent with neurometabolic disease, tracheostomy, and proton pump inhibitor exposure. Of 36 culture-positive children without VAP, 29 (80.6%) received &#x2265;72 hours of antibiotics.\n\nDiscussion: ETA growth alone discriminated poorly between airway colonization and VAP.\n\nConclusions: ETA cultures should be interpreted with radiographic and clinical findings before antimicrobial therapy is started or continued.",
+  "mesh": [],
+  "palabrasClave": [
+    "antimicrobial stewardship",
+    "bacterial colonization",
+    "diagnostic stewardship",
+    "endotracheal aspirate",
+    "pediatric intensive care",
+    "ventilator-associated pneumonia"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Infecciones respiratorias",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 24.5,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": [
+    {
+      "titulo": "No diagnosticar solo por cultivo",
+      "texto": "Ante un AET positivo, conviene no asumir NAV: en este estudio, dos de cada tres cultivos positivos no cumplieron los criterios de vigilancia."
+    },
+    {
+      "titulo": "Integrar clínica, imagen y microbiología",
+      "texto": "Antes de iniciar antibioticoterapia, contrastar el resultado del AET con los hallazgos clínicos y radiográficos, en busca de concordancia."
+    },
+    {
+      "titulo": "Reevaluar el tratamiento en curso",
+      "texto": "Para decidir si se continúa la antibioticoterapia, revisar en la ronda si la clínica y la radiografía respaldan NAV, además de otras posibles indicaciones antibióticas."
+    },
+    {
+      "titulo": "El germen aislado no discrimina",
+      "texto": "Evitar inferir NAV a partir del microorganismo: los aislamientos fueron similares con y sin NAV, con predominio de gramnegativos."
+    },
+    {
+      "titulo": "Atender a posibles factores asociados",
+      "texto": "La NAV fue más frecuente con enfermedad neurometabólica, traqueostomía o exposición a inhibidores de la bomba de protones. Son análisis sin ajuste, que no establecen causalidad."
+    }
+  ],
+  "sintesis": "Se estudiaron 189 niños con ventilación mecánica por más de 48 horas y al menos un cultivo de aspirado endotraqueal (AET). Hubo 54 cultivos positivos, pero solo 18 (33,3 %) cumplieron criterios de vigilancia de neumonía asociada a ventilador (NAV).",
+  "aplicacionDocente": "Presentar un caso de un niño ventilado con AET positivo y pedir a los residentes que distingan colonización de NAV. Discutir que 29 de 36 niños con cultivo positivo sin NAV (80,6 %) recibieron antibióticos por al menos 72 horas.",
+  "infografia": "/img/infografias/2026-12-29-culture-positive-endotracheal-aspirates-frequently-do-not-meet-surveillance-crit.png",
+  "disenoEstudio": "Cohorte retrospectiva de 189 niños de 1 mes a 18 años en una UCIP terciaria de Estambul (2017-2021)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Un aspirado endotraqueal positivo no basta para diagnosticar NAV",
+  "etiquetas": [
+    "neumonía asociada a ventilador",
+    "cuidados intensivos pediátricos",
+    "aspirado endotraqueal",
+    "uso racional de antibióticos",
+    "diagnóstico microbiológico"
+  ],
+  "advertencia": "Se trata de un estudio retrospectivo, unicéntrico y con análisis sin ajuste, que utilizó criterios de vigilancia epidemiológica para definir NAV, los cuales no equivalen necesariamente al diagnóstico clínico.",
+  "generadoPor": "claude-sonnet-5-6"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-29-nursing-care-of-a-patient-with-septic-shock-caused-by-infection-during-pregnancy",
+  "estado": "publicado",
+  "pmid": "43245205",
+  "doi": "10.1097/MD.0000000000051879",
+  "titulo": "Nursing care of a patient with septic shock caused by infection during pregnancy: A case report",
+  "tituloEs": "Choque séptico por infección intrauterina en el embarazo: reporte de un caso con daño renal persistente",
+  "revista": "Medicine",
+  "autores": [
+    "Fang Y",
+    "Wu L",
+    "Duan Y"
+  ],
+  "fechaPublicacion": "2026 Dec 28",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Case Reports"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43245205/",
+  "resumenOriginal": "Rationale: Sepsis is a life-threatening condition characterized by organ dysfunction resulting from a dysregulated host response to infection. Septic shock is a severe form of sepsis associated with substantial maternal morbidity and mortality. Maternal sepsis can occur during pregnancy, childbirth, after abortion, or in the postpartum period. Comprehensive management, including timely infection control, hemodynamic support, and definitive source control, is essential to improve maternal outcomes.\n\nPatient concerns: A 27-year-old woman in the second trimester of pregnancy developed septic shock secondary to intrauterine infection. Initial management at a referring local hospital was aimed at prolonging the pregnancy, including cervical cerclage. However, her clinical condition subsequently deteriorated, necessitating transfer to our intensive care unit for further management.\n\nDiagnoses: The patient was diagnosed with septic shock caused by intrauterine infection, accompanied by severe organ dysfunction, including acute kidney injury requiring renal replacement therapy.\n\nInterventions: After admission to our center, comprehensive intensive care was initiated, including continuous renal replacement therapy, broad-spectrum antimicrobial therapy, mechanical ventilation, hemodynamic support, and definitive surgical source control.\n\nOutcomes and lessons: The patient's hemodynamic status improved after comprehensive treatment, and she was discharged in a stable clinical condition. However, longitudinal follow-up demonstrated persistent renal dysfunction without recovery of renal function. Progressive renal impairment ultimately culminated in end-stage renal disease (stage 5 chronic kidney disease), requiring ongoing renal replacement therapy. This case highlights the importance of comprehensive management of maternal septic shock, including timely infection control, appropriate source control, intensive organ support, and long-term follow-up. Particular attention should be paid to post-sepsis complications, especially persistent renal dysfunction and chronic kidney disease in women of reproductive age.",
+  "mesh": [
+    "Humans",
+    "Female",
+    "Shock, Septic",
+    "Pregnancy",
+    "Adult",
+    "Pregnancy Complications, Infectious",
+    "Acute Kidney Injury",
+    "Renal Replacement Therapy",
+    "Anti-Bacterial Agents"
+  ],
+  "palabrasClave": [
+    "continuity of care",
+    "follow-up",
+    "nursing",
+    "pregnancy",
+    "septic shock",
+    "uremia"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Sepsis y cuidado crítico",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 25,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": [
+    {
+      "titulo": "Vigilar el deterioro clínico",
+      "texto": "Ante una gestante con infección intrauterina, incluida una adolescente, conviene reevaluar de forma seriada la perfusión y la función de órganos, especialmente si se intenta prolongar el embarazo."
+    },
+    {
+      "titulo": "Anticipar la referencia oportuna",
+      "texto": "La paciente se deterioró tras un manejo inicial orientado a prolongar el embarazo. Considerar precozmente la referencia a un centro con cuidados intensivos cuando exista sospecha de sepsis materna."
+    },
+    {
+      "titulo": "Plantear el control del foco",
+      "texto": "En la sepsis de origen intrauterino, conviene discutir tempranamente con obstetricia el control definitivo del foco, junto con la antibioticoterapia de amplio espectro y el soporte hemodinámico."
+    },
+    {
+      "titulo": "Monitorear la función renal",
+      "texto": "Ante un choque séptico, considerar el control estrecho de diuresis, creatinina y electrolitos para reconocer la lesión renal aguda y valorar oportunamente la necesidad de terapia de reemplazo renal."
+    },
+    {
+      "titulo": "Programar seguimiento renal prolongado",
+      "texto": "El egreso en condición estable no descarta secuelas. Conviene dejar definido el seguimiento nefrológico después de una sepsis con lesión renal aguda, sobre todo si requirió terapia de reemplazo."
+    }
+  ],
+  "sintesis": "Se describe a una mujer de 27 años, en el segundo trimestre del embarazo, con choque séptico por infección intrauterina y lesión renal aguda. Con cuidados intensivos y control quirúrgico del foco mejoró la hemodinamia y egresó estable, pero evolucionó a enfermedad renal crónica estadio 5.",
+  "aplicacionDocente": "Discutir el caso con residentes identificando momentos de decisión: signos de deterioro, referencia, control del foco y plan de egreso. Aclarar que se trata de una paciente adulta y que su aplicación a adolescentes embarazadas es una extrapolación.",
+  "infografia": "/img/infografias/2026-12-29-nursing-care-of-a-patient-with-septic-shock-caused-by-infection-during-pregnancy.png",
+  "disenoEstudio": "Reporte de un caso de una gestante adulta atendida en cuidados intensivos tras ser referida desde un hospital local",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Sepsis materna: el seguimiento de la función renal continúa después del egreso",
+  "etiquetas": [
+    "choque séptico",
+    "sepsis materna",
+    "infección intrauterina",
+    "lesión renal aguda",
+    "control del foco"
+  ],
+  "advertencia": "Se trata de un único caso en una paciente adulta, sin grupo de comparación, por lo que no permite establecer causalidad ni generalizar los resultados, en particular a población pediátrica.",
+  "generadoPor": "claude-sonnet-5-6"
+}

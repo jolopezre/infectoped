@@ -1,10 +1,10 @@
 {
   "id": "2026-12-26-beyond-antibiotics-innovative-therapeutic-approaches-against-drug-resistant-stre",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43235820",
   "doi": "10.1080/14787210.2026.2784178",
   "titulo": "Beyond antibiotics: innovative therapeutic approaches against drug-resistant streptococcus pneumoniae",
-  "tituloEs": null,
+  "tituloEs": "Neumococo resistente: alternativas a los antibióticos convencionales aún en fase experimental",
   "revista": "Expert review of anti-infective therapy",
   "autores": [
     "Chandran V",
@@ -39,8 +39,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-26",
   "publicadoEl": "2026-12-26",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Reservar las alternativas para investigación",
+      "texto": "Considerar experimentales las nanopartículas, los fitoquímicos, los péptidos antimicrobianos, las endolisinas y los fármacos reposicionados. La revisión no respalda su uso asistencial fuera de protocolos de investigación."
+    },
+    {
+      "titulo": "No descartar neumococo en vacunados",
+      "texto": "Ante un cuadro compatible, mantener la sospecha de enfermedad neumocócica pese a la vacunación, porque la cobertura es específica de serotipo y existe reemplazo de serotipos."
+    },
+    {
+      "titulo": "Vigilar la resistencia antimicrobiana",
+      "texto": "Dado que la resistencia compromete cada vez más los tratamientos, conviene buscar aislamiento microbiológico cuando esté indicado, revisar la sensibilidad y ajustar la antibioticoterapia según el resultado y la evolución."
+    },
+    {
+      "titulo": "Priorizar a los grupos vulnerables",
+      "texto": "En niños pequeños e inmunocomprometidos, considerar la elevada carga de enfermedad neumocócica al evaluar cuadros compatibles, incluidas las formas invasivas como meningitis, bacteriemia y septicemia."
+    },
+    {
+      "titulo": "Verificar la fase de la evidencia",
+      "texto": "Antes de trasladar una terapia novedosa a la discusión clínica, identificar si los datos son in silico, in vitro, in vivo o de ensayos clínicos. La actividad en laboratorio no demuestra eficacia en pacientes."
+    }
+  ],
+  "sintesis": "Esta revisión narrativa analizó los tratamientos actuales contra Streptococcus pneumoniae, sus limitaciones y las alternativas emergentes. Varias muestran actividad antineumocócica, pero la mayoría de los resultados proviene de estudios in silico (simulación computacional) e in vitro, con escasa validación in vivo.",
+  "aplicacionDocente": "Ante un caso de enfermedad neumocócica, pedir a los residentes que revisen el estado vacunal y la sensibilidad del aislamiento, y que distingan entre las opciones terapéuticas disponibles y las experimentales, justificando qué evidencia faltaría para incorporar estas últimas.",
+  "infografia": "/img/infografias/2026-12-26-beyond-antibiotics-innovative-therapeutic-approaches-against-drug-resistant-stre.png",
+  "disenoEstudio": "Revisión narrativa de literatura de PubMed y Google Scholar sobre enfermedad neumocócica, sin población propia de pacientes",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Neumococo resistente: nuevas terapias prometedoras, todavía sin validación clínica suficiente",
+  "etiquetas": [
+    "neumococo",
+    "resistencia antimicrobiana",
+    "terapias emergentes",
+    "vacunación",
+    "infectología pediátrica"
+  ],
+  "advertencia": "Se trata de una revisión narrativa, susceptible a sesgo de selección, y la mayoría de los resultados sobre las alternativas proviene de estudios in silico e in vitro, con pocas validaciones in vivo.",
+  "generadoPor": "claude-sonnet-5-6"
 }

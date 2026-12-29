@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-29-early-onset-morganella-morganii-sepsis-in-a-very-low-birth-weight-preterm-neonat",
+  "estado": "publicado",
+  "pmid": "43246118",
+  "doi": "10.1055/a-3028-2176",
+  "titulo": "Early-Onset Morganella morganii Sepsis in a Very Low Birth Weight Preterm Neonate: A Case Report from Saudi Arabia",
+  "tituloEs": "Sepsis neonatal temprana por Morganella morganii en una prematura de muy bajo peso al nacer",
+  "revista": "AJP reports",
+  "autores": [
+    "Alhasoon M"
+  ],
+  "fechaPublicacion": "2026 Oct",
+  "tiposPublicacion": [
+    "Case Reports",
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43246118/",
+  "resumenOriginal": "Objective: The objective of this study is to describe early-onset Morganella morganii sepsis in a very low birth weight preterm neonate and highlight the importance of organism identification and susceptibility-guided treatment.\n\nStudy design: The present study is a case report.\n\nResults: A female infant was born at 28 weeks' gestation with a birth weight of 1.3 kg. She developed respiratory distress syndrome requiring mechanical ventilation and surfactant. Empirical ampicillin and gentamicin were initiated after blood culture collection. On day 2, blood culture grew M. morganii , which was resistant to ampicillin and susceptible to gentamicin and ceftazidime, among other agents. Ampicillin was discontinued and ceftazidime was added, with gentamicin continued. She completed 7 days of targeted therapy. Follow-up blood culture was sterile, inflammatory markers normalized, and respiratory support was weaned. Grade III periventricular leukomalacia was identified later during admission. The infant was discharged in stable condition on full oral feeds and room air.\n\nConclusion: M. morganii is an uncommon cause of early-onset sepsis in preterm infants. Prompt culture identification and susceptibility-guided antimicrobial treatment are important for appropriate management.",
+  "mesh": [],
+  "palabrasClave": [
+    "Morganella morganii",
+    "Saudi Arabia",
+    "VLBW",
+    "early-onset sepsis",
+    "neonatal sepsis",
+    "prematurity"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 25,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": [
+    {
+      "titulo": "Hemocultivo antes del antibiótico",
+      "texto": "Ante la sospecha de sepsis neonatal temprana, conviene obtener el hemocultivo antes de iniciar la antibioticoterapia empírica, como se hizo en este caso, para permitir la identificación del microorganismo."
+    },
+    {
+      "titulo": "Revisar pronto el antibiograma",
+      "texto": "Conviene dar seguimiento estrecho al hemocultivo y a la susceptibilidad. En esta paciente hubo crecimiento de Morganella morganii al día 2, con resistencia a ampicilina, uno de los antibióticos empíricos."
+    },
+    {
+      "titulo": "Ajustar según la susceptibilidad",
+      "texto": "Con el antibiograma disponible, considerar retirar los fármacos sin actividad y dirigir el tratamiento. En este caso se suspendió ampicilina, se agregó ceftazidima y se mantuvo gentamicina."
+    },
+    {
+      "titulo": "Documentar la respuesta al tratamiento",
+      "texto": "Considerar el control con hemocultivo, marcadores inflamatorios y evolución respiratoria. La paciente completó 7 días de terapia dirigida, duración que corresponde a este caso y no permite generalizaciones."
+    },
+    {
+      "titulo": "Mantener la vigilancia neurológica",
+      "texto": "La resolución de la infección no descarta complicaciones. Conviene mantener la evaluación neurológica y por imágenes del prematuro; en este caso se identificó posteriormente leucomalacia periventricular, sin que se pueda establecer causalidad."
+    }
+  ],
+  "sintesis": "Se describe el caso de una neonata de 28 semanas y 1,3 kg con sepsis de inicio temprano por Morganella morganii, resistente a ampicilina y susceptible a gentamicina y ceftazidima. Tras ajustar el tratamiento, el hemocultivo de control fue estéril; posteriormente se identificó leucomalacia periventricular grado III.",
+  "aplicacionDocente": "En la discusión de casos, pedir a los residentes que planteen el esquema empírico, definan qué modificar al recibir el antibiograma y justifiquen el seguimiento. Recalcar que Morganella morganii es una causa infrecuente de sepsis temprana en prematuros.",
+  "infografia": "/img/infografias/2026-12-29-early-onset-morganella-morganii-sepsis-in-a-very-low-birth-weight-preterm-neonat.png",
+  "disenoEstudio": "Reporte de caso de una neonata prematura de muy bajo peso al nacer, en Arabia Saudita",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Sepsis neonatal temprana: identificar el germen y ajustar según el antibiograma",
+  "etiquetas": [
+    "sepsis neonatal",
+    "prematuridad",
+    "morganella morganii",
+    "hemocultivo",
+    "antibioticoterapia dirigida"
+  ],
+  "advertencia": "Al tratarse de un solo caso, no permite estimar la frecuencia, comparar tratamientos ni atribuir los desenlaces a la infección o a la terapia recibida.",
+  "generadoPor": "claude-sonnet-5-6"
+}

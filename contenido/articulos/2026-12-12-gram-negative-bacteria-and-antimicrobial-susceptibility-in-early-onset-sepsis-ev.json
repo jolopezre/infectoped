@@ -1,10 +1,10 @@
 {
   "id": "2026-12-12-gram-negative-bacteria-and-antimicrobial-susceptibility-in-early-onset-sepsis-ev",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43155174",
   "doi": "10.1038/s41390-026-05609-w",
   "titulo": "Gram-negative bacteria and antimicrobial susceptibility in early-onset sepsis evaluation: national cross-sectional analysis, Israel, 2013-2022",
-  "tituloEs": null,
+  "tituloEs": "Bacilos gramnegativos y susceptibilidad antimicrobiana en la sepsis neonatal temprana en Israel",
   "revista": "Pediatric research",
   "autores": [
     "Binyaminy B",
@@ -37,8 +37,41 @@
   "semana": "2026-S50",
   "descubiertoEl": "2026-12-12",
   "publicadoEl": "2026-12-12",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Considerar E. coli y Klebsiella",
+      "texto": "Ante la sospecha de sepsis neonatal temprana, considerar que E. coli (66,1 %) y K. pneumoniae (12,4 %) predominaron entre los BGN, con mayor carga el día 0 y en prematuros."
+    },
+    {
+      "titulo": "Revisar cobertura con ampicilina-gentamicina",
+      "texto": "Verificar el antibiograma de todo BGN aislado: la falta de susceptibilidad a ampicilina-gentamicina alcanzó 11,7 % en E. coli y 25,0 % en K. pneumoniae."
+    },
+    {
+      "titulo": "No asumir cobertura con cefalosporinas",
+      "texto": "Al agregar cefotaxima o ceftriaxona a ampicilina-gentamicina, la falta de susceptibilidad fue 3,9 % en E. coli, pero persistió en 22,4 % en K. pneumoniae."
+    },
+    {
+      "titulo": "Contrastar amikacina con datos locales",
+      "texto": "La falta de susceptibilidad a amikacina fue mínima en este estudio. Conviene contrastar este hallazgo con la vigilancia local antes de plantear cambios en el esquema empírico."
+    },
+    {
+      "titulo": "No descartar resistencia sin antecedentes",
+      "texto": "La resistencia múltiple fue más frecuente tras parto vaginal o exposición a antimicrobianos en el embarazo, sin significación estadística. Estos datos no bastan para estimar el riesgo individual."
+    }
+  ],
+  "sintesis": "Se analizaron 548 aislamientos de bacilos gramnegativos (BGN) de líquidos estériles de recién nacidos de 0 a 3 días, en 30 hospitales israelíes (2013-2022). Predominaron Escherichia coli y Klebsiella pneumoniae, con falta de susceptibilidad relevante a esquemas empíricos habituales, especialmente en K. pneumoniae.",
+  "aplicacionDocente": "Discutir con residentes un caso de sospecha de sepsis en el primer día de vida: identificar qué BGN podrían quedar sin cobertura con el esquema de la unidad, revisar la susceptibilidad local y definir cuándo reevaluar el tratamiento según el hemocultivo y el antibiograma.",
+  "infografia": "/img/infografias/2026-12-12-gram-negative-bacteria-and-antimicrobial-susceptibility-in-early-onset-sepsis-ev.png",
+  "disenoEstudio": "Estudio transversal nacional retrospectivo de 548 aislamientos neonatales en 30 hospitales de Israel",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Sepsis neonatal temprana: el esquema empírico requiere vigilancia de la susceptibilidad",
+  "etiquetas": [
+    "sepsis neonatal temprana",
+    "bacilos gramnegativos",
+    "resistencia antimicrobiana",
+    "antibioticoterapia empírica",
+    "neonatología"
+  ],
+  "advertencia": "Se trata de un análisis retrospectivo y descriptivo de aislamientos de Israel, por lo que sus cifras de susceptibilidad no son directamente extrapolables a las unidades latinoamericanas.",
+  "generadoPor": "claude-sonnet-5-6"
 }

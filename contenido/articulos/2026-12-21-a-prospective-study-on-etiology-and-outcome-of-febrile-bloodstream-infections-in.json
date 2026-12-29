@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21-a-prospective-study-on-etiology-and-outcome-of-febrile-bloodstream-infections-in",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43198771",
   "doi": "10.1016/j.ijid.2026.109339",
   "titulo": "A prospective study on etiology and outcome of febrile bloodstream infections in pediatric onco-hematology patients, on behalf of the Infectious Working Group of the Italian Pediatric Hematology Oncology Association (IWG-AIEOP)",
-  "tituloEs": null,
+  "tituloEs": "Bacteriemias febriles en oncohematología pediátrica: etiología, resistencia y mortalidad",
   "revista": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
   "autores": [
     "Cesaro S",
@@ -46,8 +46,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-21",
   "publicadoEl": "2026-12-21",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Conocer la resistencia local",
+      "texto": "Contrastar el esquema empírico con la epidemiología del propio centro. En esta cohorte italiana, la resistencia de gramnegativos a piperacilina/tazobactam fue del 34 % y a ceftazidima/cefepima, del 26,7 %."
+    },
+    {
+      "titulo": "Reevaluar el tratamiento empírico",
+      "texto": "Revisar la cobertura a las 48 y 96 horas según la clínica y la microbiología. Con ajustes tempranos, la adecuación de la monoterapia pasó del 64,5 % al 74,5 %."
+    },
+    {
+      "titulo": "Valorar terapia combinada",
+      "texto": "Considerarla según el riesgo del paciente y la resistencia local. Su adecuación fue del 82,7 % a las 48 horas, frente al 64,5 % de la monoterapia, sin que esto demuestre mejores desenlaces."
+    },
+    {
+      "titulo": "Revisar la colonización intestinal",
+      "texto": "Al elegir la antibioticoterapia, conviene consultar si existe colonización por bacterias productoras de enzimas de resistencia, identificada en el 15,9 % de los episodios de este estudio."
+    },
+    {
+      "titulo": "Vigilar el choque séptico",
+      "texto": "Ante fiebre y sospecha de bacteriemia en estos pacientes, monitorizar estrechamente la perfusión y la hemodinamia. El choque séptico se presentó en el 10 % de los episodios."
+    }
+  ],
+  "sintesis": "Estudio prospectivo de 509 infecciones del torrente sanguíneo (ITS) en pacientes oncohematológicos pediátricos de 24 centros italianos. Se aislaron 320 bacterias gramnegativas, 261 grampositivas y 12 hongos. Hubo choque séptico en el 10 % de los episodios y la mortalidad a 30 días fue del 1,8 %.",
+  "aplicacionDocente": "Ante un caso de fiebre en un paciente oncohematológico, pedir a los residentes que propongan un esquema empírico según la resistencia institucional y la colonización previa, y que definan qué datos clínicos y microbiológicos motivarían ajustarlo a las 48 y 96 horas.",
+  "infografia": "/img/infografias/2026-12-21-a-prospective-study-on-etiology-and-outcome-of-febrile-bloodstream-infections-in.png",
+  "disenoEstudio": "Estudio prospectivo multicéntrico de 509 episodios de ITS en oncohematología pediátrica en Italia (2020-2023)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Bacteriemia en oncohematología pediátrica: tratar temprano y reevaluar",
+  "etiquetas": [
+    "bacteriemia",
+    "oncohematología pediátrica",
+    "resistencia antimicrobiana",
+    "antibioticoterapia empírica",
+    "choque séptico"
+  ],
+  "advertencia": "Se trata de un estudio observacional cuyo resumen no presenta análisis que vinculen la adecuación antibiótica con la mortalidad, y sus datos de resistencia en Italia pueden no ser extrapolables a Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
 }

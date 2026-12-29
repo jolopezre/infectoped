@@ -1,10 +1,10 @@
 {
   "id": "2026-12-29-maternal-colostrum-in-preterm-infants-from-passive-transfer-to-mucosal-immune-pr",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43223623",
   "doi": "10.1080/14767058.2026.2730833",
   "titulo": "Maternal colostrum in preterm infants: from passive transfer to mucosal immune priming",
-  "tituloEs": null,
+  "tituloEs": "Calostro materno en prematuros: una posible función de preparación inmunitaria de las mucosas",
   "revista": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
   "autores": [
     "Boscarino G",
@@ -45,8 +45,41 @@
   "semana": "2026-S53",
   "descubiertoEl": "2026-12-29",
   "publicadoEl": "2026-12-29",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Considerar la exposición temprana",
+      "texto": "En la ronda neonatal, conviene revisar la posibilidad de exposición temprana al calostro materno en cada prematuro, según el protocolo local y la condición clínica."
+    },
+    {
+      "titulo": "Informar beneficios con cautela",
+      "texto": "Al conversar con las familias, se puede explicar que la administración orofaríngea de calostro muestra posibles beneficios, sin presentarla como protección asegurada contra infecciones o enterocolitis."
+    },
+    {
+      "titulo": "Mantener la vigilancia clínica",
+      "texto": "La exposición al calostro no justifica reducir la vigilancia de sepsis tardía o enterocolitis necrosante, ni modificar el estudio ante signos de sospecha."
+    },
+    {
+      "titulo": "Registrar exposición y desenlaces",
+      "texto": "Conviene documentar el inicio de la administración de calostro, la tolerancia alimentaria, la sepsis tardía y la enterocolitis necrosante para evaluar la práctica local."
+    },
+    {
+      "titulo": "Distinguir mecanismo de eficacia",
+      "texto": "Al discutir protocolos, conviene separar la plausibilidad biológica de los resultados clínicos: la preparación inmunitaria de las mucosas aún no está demostrada."
+    }
+  ],
+  "sintesis": "Esta revisión narrativa propone que el calostro materno podría participar en la maduración inmunitaria de las mucosas del recién nacido prematuro. La evidencia sobre su administración orofaríngea sugiere posibles beneficios en tolerancia alimentaria, sepsis tardía y enterocolitis necrosante, pero es indirecta.",
+  "aplicacionDocente": "Ante un caso de un recién nacido prematuro, pedir a los residentes que distingan entre transferencia pasiva de inmunidad, posibles mecanismos de maduración de las mucosas y desenlaces clínicos, señalando qué aspectos siguen siendo hipotéticos.",
+  "infografia": "/img/infografias/2026-12-29-maternal-colostrum-in-preterm-infants-from-passive-transfer-to-mucosal-immune-pr.png",
+  "disenoEstudio": "Revisión narrativa sobre calostro materno e inmunidad de las mucosas en recién nacidos prematuros",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Calostro en prematuros: una hipótesis inmunitaria prometedora, aún por demostrar",
+  "etiquetas": [
+    "calostro materno",
+    "prematuridad",
+    "inmunidad de las mucosas",
+    "enterocolitis necrosante",
+    "sepsis neonatal"
+  ],
+  "advertencia": "Se trata de una revisión narrativa que propone un marco conceptual a partir de evidencia indirecta, la cual todavía no demuestra una verdadera preparación inmunitaria de las mucosas.",
+  "generadoPor": "claude-sonnet-5-6"
 }

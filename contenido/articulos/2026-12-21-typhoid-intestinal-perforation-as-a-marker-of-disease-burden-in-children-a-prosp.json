@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21-typhoid-intestinal-perforation-as-a-marker-of-disease-burden-in-children-a-prosp",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43198768",
   "doi": "10.1016/j.ijid.2026.109367",
   "titulo": "Typhoid intestinal perforation as a marker of disease burden in children: a prospective hospital-based study in rural Niger",
-  "tituloEs": null,
+  "tituloEs": "Perforación intestinal tifoidea en niños como indicador de carga de enfermedad en Níger rural",
   "revista": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
   "autores": [
     "Hobbs L",
@@ -38,8 +38,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-21",
   "publicadoEl": "2026-12-21",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Sospechar perforación tifoidea",
+      "texto": "En niños con abdomen agudo no traumático en zonas endémicas de fiebre tifoidea, considerar la perforación intestinal tifoidea y solicitar evaluación quirúrgica oportuna."
+    },
+    {
+      "titulo": "No descartar por hemocultivo negativo",
+      "texto": "Solo 17,6 % de los casos clasificados como tifoideos tuvo aislamiento de Salmonella Typhi en hemocultivo. Ante hallazgos intraoperatorios compatibles, un resultado negativo no permite excluir la enfermedad."
+    },
+    {
+      "titulo": "Vigilar las complicaciones posoperatorias",
+      "texto": "Conviene mantener una vigilancia estrecha después de la cirugía, dada la elevada frecuencia de complicaciones quirúrgicas y reintervenciones observada en los pacientes con enfermedad tifoidea."
+    },
+    {
+      "titulo": "Revisar la susceptibilidad antimicrobiana",
+      "texto": "Los aislamientos mostraron alta resistencia a ciprofloxacina y conservaron susceptibilidad a azitromicina. Considerar el antibiograma y los patrones locales antes de extrapolar estos resultados a la antibioticoterapia."
+    },
+    {
+      "titulo": "Registrar las perforaciones tifoideas",
+      "texto": "Donde no existe vigilancia de laboratorio sistemática, registrar los casos quirúrgicos compatibles puede aportar información sobre la carga local y orientar la discusión sobre la vacuna conjugada contra la fiebre tifoidea."
+    }
+  ],
+  "sintesis": "Estudio en niños de 3 a 17 años con abdomen agudo no traumático en un hospital rural de Níger. De 425 pacientes operados incluidos, 346 (81,4 %) cumplieron criterios de enfermedad relacionada con fiebre tifoidea. En este grupo, la mortalidad fue de 20,5 % y 57,5 % requirió reintervenciones.",
+  "aplicacionDocente": "Discutir con residentes un caso de abdomen agudo no traumático en zona endémica: diagnóstico diferencial, limitaciones del hemocultivo, hallazgos intraoperatorios, seguimiento de complicaciones y notificación del caso como insumo para la vigilancia.",
+  "infografia": "/img/infografias/2026-12-21-typhoid-intestinal-perforation-as-a-marker-of-disease-burden-in-children-a-prosp.png",
+  "disenoEstudio": "Estudio hospitalario prospectivo y descriptivo en niños de 3 a 17 años con abdomen agudo no traumático en Níger rural",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Perforación tifoidea: una señal quirúrgica de la carga de enfermedad",
+  "etiquetas": [
+    "fiebre tifoidea",
+    "perforación intestinal",
+    "abdomen agudo",
+    "resistencia antimicrobiana",
+    "vacunación"
+  ],
+  "advertencia": "Al tratarse de un estudio descriptivo en un solo hospital de referencia, con casos clasificados en parte solo por hallazgos intraoperatorios, los resultados pueden no ser generalizables y admiten errores de clasificación.",
+  "generadoPor": "claude-sonnet-5-6"
 }

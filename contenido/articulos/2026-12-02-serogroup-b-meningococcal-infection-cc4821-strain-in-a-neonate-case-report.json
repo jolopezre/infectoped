@@ -1,10 +1,10 @@
 {
   "id": "2026-12-02-serogroup-b-meningococcal-infection-cc4821-strain-in-a-neonate-case-report",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43112150",
   "doi": "10.1097/MD.0000000000051797",
   "titulo": "Serogroup B meningococcal infection (CC4821 strain) in a neonate: Case report",
-  "tituloEs": null,
+  "tituloEs": "Enfermedad meningocócica invasiva neonatal por serogrupo B, complejo clonal CC4821: reporte de un caso",
   "revista": "Medicine",
   "autores": [
     "Li Z",
@@ -52,8 +52,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-02",
   "publicadoEl": "2026-12-02",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Incluir meningococo en el diferencial",
+      "texto": "Ante un neonato con cuadro grave o síntomas respiratorios en invierno o primavera, considerar la enfermedad meningocócica invasiva, aunque sea infrecuente a esta edad."
+    },
+    {
+      "titulo": "Vigilar fiebre y síntomas respiratorios",
+      "texto": "La fiebre persistente acompañada de síntomas respiratorios formó parte del cuadro descrito. Conviene no atribuirlos a una infección respiratoria sin evaluar la posibilidad de sepsis."
+    },
+    {
+      "titulo": "Obtener hemocultivo ante sospecha",
+      "texto": "El hemocultivo positivo para Neisseria meningitidis fue parte central del diagnóstico. Ante sospecha de sepsis neonatal, conviene obtenerlo, idealmente antes de iniciar la antibioticoterapia."
+    },
+    {
+      "titulo": "Evaluar el compromiso meníngeo",
+      "texto": "En este neonato coexistieron sepsis y meningitis. Ante una sospecha similar, considerar la evaluación de meningitis e interpretar los hallazgos de laboratorio junto con la clínica."
+    },
+    {
+      "titulo": "Guiar el antibiótico por sensibilidad",
+      "texto": "El caso se trató con meropenem, informado como sensible. Dada la evolución de la resistencia señalada por los autores, conviene solicitar pruebas de sensibilidad; un solo caso no define el tratamiento empírico."
+    }
+  ],
+  "sintesis": "Se describe un neonato de Yantai, China, con sepsis y meningitis diagnosticadas a los 7 días de vida por Neisseria meningitidis del serogrupo B, complejo clonal CC4821. Recibió meropenem y medidas de soporte, y egresó sin signos de secuelas neurológicas.",
+  "aplicacionDocente": "Discutir con residentes un neonato de 7 días con fiebre persistente y síntomas respiratorios: qué diagnósticos diferenciales plantear, qué muestras obtener y cómo ajustar la antibioticoterapia según la sensibilidad. Precisar que la experiencia proviene de un solo caso en China.",
+  "infografia": "/img/infografias/2026-12-02-serogroup-b-meningococcal-infection-cc4821-strain-in-a-neonate-case-report.png",
+  "disenoEstudio": "Reporte de caso de un recién nacido con sepsis y meningitis meningocócica en Yantai, China",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Meningococo en el neonato: infrecuente, pero debe considerarse",
+  "etiquetas": [
+    "enfermedad meningocócica",
+    "sepsis neonatal",
+    "meningitis bacteriana",
+    "serogrupo b",
+    "resistencia antimicrobiana"
+  ],
+  "advertencia": "Al tratarse de un único caso, no permite estimar frecuencia, comparar tratamientos ni generalizar el pronóstico o el patrón epidemiológico a otras poblaciones, incluida la latinoamericana.",
+  "generadoPor": "claude-sonnet-5-6"
 }

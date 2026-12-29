@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21-infection-inflammation-and-immune-dysregulation-evolving-perspectives-on-the-hos",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "42161577",
   "doi": "10.1136/archdischild-2025-330158",
   "titulo": "Infection, inflammation and immune dysregulation: evolving perspectives on the host response",
-  "tituloEs": null,
+  "tituloEs": "Inmunomodulación en infecciones pediátricas: avances y vacíos de evidencia",
   "revista": "Archives of disease in childhood",
   "autores": [
     "O'Donovan CJ",
@@ -46,8 +46,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-21",
   "publicadoEl": "2026-12-21",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Evaluar el daño inmunomediado",
+      "texto": "Ante sepsis, SDRA o linfohistiocitosis hemofagocítica (HLH), considerar que la lesión inmunomediada puede superar el daño directo del patógeno e incorporar la respuesta del huésped a la evaluación clínica."
+    },
+    {
+      "titulo": "Individualizar la inmunomodulación junto al antimicrobiano",
+      "texto": "La necesidad de tratamiento antimicrobiano no descarta por sí sola la inmunomodulación. La revisión sugiere que ciertos agentes dirigidos pueden atenuar la inflamación sin comprometer ampliamente las defensas."
+    },
+    {
+      "titulo": "Seleccionar pacientes con síndrome hiperinflamatorio",
+      "texto": "En el síndrome inflamatorio multisistémico pediátrico asociado a SARS-CoV-2 (PIMS-TS), los ensayos de plataforma citados hallaron beneficios de metilprednisolona y tocilizumab en grupos seleccionados, no necesariamente extrapolables a todos los pacientes."
+    },
+    {
+      "titulo": "Evitar extrapolar entre infecciones",
+      "texto": "En dengue, influenza o infección por virus de Epstein-Barr, conviene reconocer que la evidencia sobre inmunomoduladores es escasa antes de trasladar resultados obtenidos en COVID-19."
+    },
+    {
+      "titulo": "Considerar el fenotipo en sepsis",
+      "texto": "En sepsis pediátrica, conviene distinguir conceptualmente la hiperinflamación de la inmunoparálisis. La inmunomodulación guiada por inmunofenotipo sigue en estudio, sin datos definitivos de eficacia."
+    }
+  ],
+  "sintesis": "Esta revisión describe el papel de la respuesta inflamatoria del huésped en las infecciones pediátricas y el posible uso de inmunomoduladores dirigidos. Señala avances en COVID-19 y en su síndrome hiperinflamatorio asociado, pero evidencia escasa o aún no definitiva en dengue, influenza, virus de Epstein-Barr, sepsis y síndrome de dificultad respiratoria aguda (SDRA).",
+  "aplicacionDocente": "En la discusión de un caso de infección grave, pedir a los residentes que diferencien el daño atribuible al patógeno del inmunomediado, y que precisen qué evidencia pediátrica respalda cada inmunomodulador propuesto y cuáles son sus vacíos.",
+  "infografia": "/img/infografias/2026-12-21-infection-inflammation-and-immune-dysregulation-evolving-perspectives-on-the-hos.png",
+  "disenoEstudio": "Revisión narrativa sobre infección, inflamación e inmunomodulación, con énfasis en la población pediátrica",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Inmunomodular en infecciones pediátricas exige elegir bien al paciente",
+  "etiquetas": [
+    "inmunomodulación",
+    "sepsis pediátrica",
+    "hiperinflamación",
+    "infectología pediátrica",
+    "covid-19"
+  ],
+  "advertencia": "Se trata de una revisión narrativa cuyo resumen no describe métodos de búsqueda, selección ni valoración crítica de los estudios, y reconoce escasa evidencia pediátrica en varias de las condiciones abordadas.",
+  "generadoPor": "claude-sonnet-5-6"
 }

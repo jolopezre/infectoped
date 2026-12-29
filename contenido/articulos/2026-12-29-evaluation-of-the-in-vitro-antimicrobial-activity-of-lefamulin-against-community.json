@@ -1,10 +1,10 @@
 {
   "id": "2026-12-29-evaluation-of-the-in-vitro-antimicrobial-activity-of-lefamulin-against-community",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43223348",
   "doi": "10.1016/j.jgar.2026.12.014",
   "titulo": "Evaluation of the In Vitro Antimicrobial Activity of Lefamulin Against Community-Acquired Pneumonia Pathogens by Disk Diffusion: A Multicenter Study in China",
-  "tituloEs": null,
+  "tituloEs": "Actividad in vitro de lefamulina frente a patógenos de neumonía adquirida en la comunidad en China",
   "revista": "Journal of global antimicrobial resistance",
   "autores": [
     "Zhang G",
@@ -44,8 +44,41 @@
   "semana": "2026-S53",
   "descubiertoEl": "2026-12-29",
   "publicadoEl": "2026-12-29",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Distinguir sensibilidad de eficacia",
+      "texto": "Al discutir lefamulina, conviene precisar que este estudio midió actividad in vitro, no curación, evolución clínica ni seguridad. Sus resultados no bastan para sustentar un cambio del tratamiento empírico pediátrico."
+    },
+    {
+      "titulo": "Interpretar la estratificación pediátrica",
+      "texto": "El grupo pediátrico incluyó aislamientos de menores de 18 años, pero el resumen no informa su número ni cifras específicas. Evitar extrapolar los porcentajes globales a lactantes u otros subgrupos."
+    },
+    {
+      "titulo": "Contrastar con la epidemiología local",
+      "texto": "Los aislamientos provienen de hospitales terciarios de China. Antes de extrapolar los hallazgos, conviene revisar los datos de resistencia locales y consultar con el laboratorio de microbiología."
+    },
+    {
+      "titulo": "Verificar autorización antes de considerarla",
+      "texto": "Ante un posible uso de lefamulina en un niño, verificar la aprobación regulatoria local, la edad autorizada y la información de seguridad, aspectos que el resumen no aborda."
+    },
+    {
+      "titulo": "Consultar sobre difusión con disco",
+      "texto": "El estudio respalda la aplicación práctica de la difusión con disco con criterios del Clinical and Laboratory Standards Institute (CLSI). Conviene confirmar con microbiología su disponibilidad para los aislamientos pertinentes."
+    }
+  ],
+  "sintesis": "Se evaluó por difusión con disco la actividad de lefamulina en 1250 aislamientos de patógenos de neumonía adquirida en la comunidad (NAC). La sensibilidad fue de 100 % en Streptococcus pneumoniae, Haemophilus influenzae y Moraxella catarrhalis, y de 99,20 % en Staphylococcus aureus, con valores uniformemente altos por grupos de edad.",
+  "aplicacionDocente": "En la discusión de un caso de NAC, pedir a los residentes que diferencien sensibilidad in vitro de eficacia clínica y enumeren qué información faltaría para considerar lefamulina en ese paciente: datos pediátricos, seguridad, autorización y epidemiología local.",
+  "infografia": "/img/infografias/2026-12-29-evaluation-of-the-in-vitro-antimicrobial-activity-of-lefamulin-against-community.png",
+  "disenoEstudio": "Estudio multicéntrico in vitro con 1250 aislamientos clínicos de 25 hospitales terciarios de China (2024-2025)",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Lefamulina en neumonía: alta sensibilidad in vitro no equivale a eficacia clínica",
+  "etiquetas": [
+    "lefamulina",
+    "neumonía adquirida en la comunidad",
+    "sensibilidad antimicrobiana",
+    "difusión con disco",
+    "pediatría"
+  ],
+  "advertencia": "Al tratarse de un estudio in vitro, no permite establecer la eficacia ni la seguridad clínica de lefamulina, y el resumen no presenta cifras específicas para la población pediátrica.",
+  "generadoPor": "claude-sonnet-5-6"
 }

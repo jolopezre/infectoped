@@ -1,10 +1,10 @@
 {
   "id": "2026-12-12-global-burden-and-inequalities-of-resistant-s-pneumoniae-mortality-1990-2021-ass",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43166685",
   "doi": "10.1016/j.ijantimicag.2026.108103",
   "titulo": "Global burden and inequalities of resistant S. pneumoniae mortality, 1990-2021: associations with vaccination coverage and socioeconomic development",
-  "tituloEs": null,
+  "tituloEs": "Mortalidad por neumococo resistente, 1990-2021: vínculo con vacunación y desarrollo social",
   "revista": "International journal of antimicrobial agents",
   "autores": [
     "Wen S",
@@ -36,8 +36,41 @@
   "semana": "2026-S50",
   "descubiertoEl": "2026-12-12",
   "publicadoEl": "2026-12-12",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Verificar el esquema antineumocócico",
+      "texto": "En cada consulta u hospitalización, conviene revisar si se completó la tercera dosis de la vacuna neumocócica conjugada (VNC) según la edad y el esquema local, y gestionar las dosis pendientes."
+    },
+    {
+      "titulo": "Vigilar foco respiratorio y sangre",
+      "texto": "Las infecciones respiratorias bajas y del torrente sanguíneo concentraron más del 95 % de las muertes asociadas a resistencia, en todas las edades. Ante estos cuadros, conviene evaluar oportunamente la gravedad."
+    },
+    {
+      "titulo": "Documentar microbiología y susceptibilidad",
+      "texto": "Ante sospecha de neumonía grave o bacteriemia, considerar el hemocultivo antes del antibiótico, sin retrasar el tratamiento, y revisar la susceptibilidad para ajustar la antibioticoterapia."
+    },
+    {
+      "titulo": "Aplicar el uso racional de antibióticos",
+      "texto": "En la ronda diaria, conviene revisar indicación, espectro y duración de la antibioticoterapia. Los autores señalan la optimización de antimicrobianos como una de las medidas necesarias; el estudio no evaluó intervenciones específicas."
+    },
+    {
+      "titulo": "Incorporar el contexto socioeconómico",
+      "texto": "Considerar las barreras de acceso a vacunación, consulta y seguimiento al planificar el alta. El índice sociodemográfico concentró cerca del 80 % de la variación explicada por los modelos, frente al 20 % de la cobertura vacunal."
+    }
+  ],
+  "sintesis": "Con datos de 204 países y territorios (1990-2021), se estimaron en 2021 unas 780 000 muertes asociadas a neumococo resistente, 150 000 de ellas atribuibles a la resistencia. Las tasas estandarizadas por edad disminuyeron, al igual que las muertes en menores de 5 años, pero persisten desigualdades socioeconómicas.",
+  "aplicacionDocente": "Al discutir un caso de neumonía o bacteriemia neumocócica, revisar con residentes vacunación, susceptibilidad y barreras sociales. Aprovechar para distinguir muerte asociada de muerte atribuible a resistencia, y explicar por qué una asociación entre países no permite inferir riesgo individual.",
+  "infografia": "/img/infografias/2026-12-12-global-burden-and-inequalities-of-resistant-s-pneumoniae-mortality-1990-2021-ass.png",
+  "disenoEstudio": "Análisis ecológico de estimaciones del estudio de Carga Global de Enfermedad 2021 en 204 países y territorios, todas las edades",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Neumococo resistente: vacunar, documentar y considerar el contexto social",
+  "etiquetas": [
+    "neumococo",
+    "resistencia antimicrobiana",
+    "vacunación",
+    "mortalidad",
+    "desigualdades en salud"
+  ],
+  "advertencia": "El diseño ecológico y la incertidumbre de las estimaciones de Carga Global de Enfermedad limitan la interpretación y no permiten establecer causalidad ni aplicar las asociaciones a pacientes individuales.",
+  "generadoPor": "claude-sonnet-5-6"
 }

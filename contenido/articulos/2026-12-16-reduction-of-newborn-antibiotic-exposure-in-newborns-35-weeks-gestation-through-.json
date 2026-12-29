@@ -1,10 +1,10 @@
 {
   "id": "2026-12-16-reduction-of-newborn-antibiotic-exposure-in-newborns-35-weeks-gestation-through-",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43179075",
   "doi": "10.1097/pq9.0000000000000945",
   "titulo": "Reduction of Newborn Antibiotic Exposure in Newborns ≥35 Weeks' Gestation Through Implementation of a Standardized Early-onset Sepsis Guideline: A Quality Improvement Initiative",
-  "tituloEs": null,
+  "tituloEs": "Guía estandarizada de sepsis neonatal precoz y exposición a antibióticos en recién nacidos",
   "revista": "Pediatric quality & safety",
   "autores": [
     "Keck K",
@@ -30,8 +30,41 @@
   "semana": "2026-S51",
   "descubiertoEl": "2026-12-16",
   "publicadoEl": "2026-12-16",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Estandarizar la evaluación del riesgo",
+      "texto": "Conviene revisar si existen criterios uniformes de ingreso a la UCIN e inicio empírico de antibióticos ante sospecha de sepsis neonatal precoz; su variabilidad contribuía a exposiciones innecesarias."
+    },
+    {
+      "titulo": "Priorizar la reevaluación clínica seriada",
+      "texto": "Considerar la reevaluación clínica y la solicitud selectiva de exámenes de laboratorio en recién nacidos de 35 semanas o más, componentes centrales de la guía evaluada."
+    },
+    {
+      "titulo": "Hemocultivo antes del antibiótico",
+      "texto": "Cuando se decida iniciar antibioticoterapia empírica, obtener el hemocultivo antes de la primera dosis, como contemplaba la guía implementada."
+    },
+    {
+      "titulo": "Fijar suspensión a las 36 horas",
+      "texto": "Considerar la suspensión programada de antibióticos a las 36 horas cuando el cultivo es negativo; al final de la iniciativa, la adherencia a esta medida alcanzó 100 %."
+    },
+    {
+      "titulo": "Vigilar adherencia y seguridad",
+      "texto": "Al implementar una guía similar, conviene monitorizar adherencia, uso de hemocultivos, inicios de antibióticos, ingresos a UCIN y casos de sepsis no detectados."
+    }
+  ],
+  "sintesis": "Una iniciativa de mejora de calidad aplicó una guía de sepsis neonatal precoz en recién nacidos de 35 semanas de gestación o más. En la unidad de cuidados intensivos neonatales (UCIN) de nivel III, la exposición a antibióticos disminuyó de 4,7 % a 2,7 %; en la de nivel II no se demostró un cambio significativo.",
+  "aplicacionDocente": "En la discusión de casos, pedir a los residentes que definan para cada recién nacido evaluado por riesgo de sepsis precoz: plan de reevaluación clínica, justificación de exámenes y antibióticos, toma del hemocultivo y momento previsto para decidir la suspensión.",
+  "infografia": "/img/infografias/2026-12-16-reduction-of-newborn-antibiotic-exposure-in-newborns-35-weeks-gestation-through-.png",
+  "disenoEstudio": "Iniciativa de mejora de calidad en recién nacidos de 35 semanas o más, en dos UCIN de una institución",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Sepsis neonatal precoz: criterios comunes para reducir antibióticos innecesarios",
+  "etiquetas": [
+    "sepsis neonatal precoz",
+    "neonatología",
+    "uso racional de antibióticos",
+    "mejora de calidad",
+    "hemocultivo"
+  ],
+  "advertencia": "Al ser una iniciativa de mejora de calidad en una sola institución, sin grupo de control descrito, no permite atribuir causalmente los cambios a la guía ni garantizar su seguridad en otros entornos, aunque no hubo casos de sepsis precoz con cultivo positivo.",
+  "generadoPor": "claude-sonnet-5-6"
 }

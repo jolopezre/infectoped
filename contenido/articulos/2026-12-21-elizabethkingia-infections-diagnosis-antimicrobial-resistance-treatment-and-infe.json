@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21-elizabethkingia-infections-diagnosis-antimicrobial-resistance-treatment-and-infe",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43209138",
   "doi": "10.17305/bb.2026.14876",
   "titulo": "Elizabethkingia infections-Diagnosis, antimicrobial resistance, treatment, and infection control: A review",
-  "tituloEs": null,
+  "tituloEs": "Infecciones por Elizabethkingia: identificación, resistencia, tratamiento y control de infecciones",
   "revista": "Biomolecules & biomedicine",
   "autores": [
     "Asiri T",
@@ -39,8 +39,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-21",
   "publicadoEl": "2026-12-21",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Verificar la identificación de especie",
+      "texto": "Ante un aislamiento de Elizabethkingia, conviene confirmar con microbiología la fiabilidad de la especie informada: las pruebas bioquímicas y la espectrometría de masas MALDI-TOF pueden errar si las bases de datos están incompletas."
+    },
+    {
+      "titulo": "Guiar el tratamiento por susceptibilidad",
+      "texto": "Solicitar pruebas de susceptibilidad de cada aislamiento y revisar el esquema con sus resultados. La susceptibilidad varía entre especies, aislamientos y métodos de prueba."
+    },
+    {
+      "titulo": "Interpretar las opciones con cautela",
+      "texto": "Minociclina, rifampicina, fluoroquinolonas y piperacilina-tazobactam muestran actividad variable. Las combinaciones son prometedoras en laboratorio, animales y casos seleccionados; esto no establece su eficacia clínica. Considerar la seguridad según la edad."
+    },
+    {
+      "titulo": "Individualizar la infección neurológica complicada",
+      "texto": "En infecciones complicadas del sistema nervioso central, la terapia intraventricular se ha descrito dentro de un manejo multimodal, pero su contribución independiente a la recuperación es incierta."
+    },
+    {
+      "titulo": "Buscar la fuente ambiental",
+      "texto": "Ante casos asociados a la atención en salud, considerar la revisión de sistemas de agua y dispositivos médicos con el equipo de control de infecciones, además de reforzar la higiene de manos y la vigilancia."
+    }
+  ],
+  "sintesis": "Esta revisión narrativa sintetiza la evidencia sobre Elizabethkingia, bacilos gramnegativos oportunistas con resistencia intrínseca a múltiples antimicrobianos. Pueden causar meningitis, sepsis y neumonía, potencialmente fatales en neonatos, pacientes inmunocomprometidos o críticos. No existe un esquema terapéutico estandarizado.",
+  "aplicacionDocente": "Discutir con residentes un caso de sepsis o meningitis neonatal por Elizabethkingia: valorar la certeza de la identificación, interpretar el antibiograma, distinguir evidencia preclínica de eficacia clínica y definir qué fuentes hospitalarias investigar.",
+  "infografia": "/img/infografias/2026-12-21-elizabethkingia-infections-diagnosis-antimicrobial-resistance-treatment-and-infe.png",
+  "disenoEstudio": "Revisión narrativa sobre infecciones por especies de Elizabethkingia, con perspectivas genómicas y clínicas",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Elizabethkingia: identificar bien, tratar según susceptibilidad y buscar la fuente",
+  "etiquetas": [
+    "elizabethkingia",
+    "resistencia antimicrobiana",
+    "sepsis neonatal",
+    "meningitis",
+    "control de infecciones"
+  ],
+  "advertencia": "Al tratarse de una revisión narrativa, el resumen no describe una búsqueda sistemática ni una evaluación de la calidad de la evidencia, y parte de los datos terapéuticos es preclínica o proviene de reportes clínicos seleccionados.",
+  "generadoPor": "claude-sonnet-5-6"
 }

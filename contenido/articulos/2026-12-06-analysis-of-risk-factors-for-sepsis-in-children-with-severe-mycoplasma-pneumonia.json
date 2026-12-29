@@ -1,10 +1,10 @@
 {
   "id": "2026-12-06-analysis-of-risk-factors-for-sepsis-in-children-with-severe-mycoplasma-pneumonia",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43135492",
   "doi": "10.21037/tp-2026-0825",
   "titulo": "Analysis of risk factors for sepsis in children with severe Mycoplasma pneumoniae pneumonia",
-  "tituloEs": null,
+  "tituloEs": "Lactato, LDH e IL-6 se asocian con sepsis en niños con neumonía grave por Mycoplasma pneumoniae",
   "revista": "Translational pediatrics",
   "autores": [
     "You Z",
@@ -34,8 +34,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-06",
   "publicadoEl": "2026-12-06",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Incluir lactato en la evaluación",
+      "texto": "En niños con neumonía grave por Mycoplasma pneumoniae, considerar la medición de lactato sérico; fue el marcador con la asociación más fuerte con sepsis."
+    },
+    {
+      "titulo": "Atender la LDH elevada",
+      "texto": "Ante una LDH elevada, conviene reforzar la vigilancia clínica de sepsis; su asociación se mantuvo en los análisis de sensibilidad."
+    },
+    {
+      "titulo": "Interpretar la IL-6 con cautela",
+      "texto": "Si se dispone de IL-6, considerarla como información complementaria; su asociación con sepsis fue menor que las del lactato y la LDH."
+    },
+    {
+      "titulo": "No fijar puntos de corte",
+      "texto": "El resumen no informa umbrales ni rendimiento diagnóstico; evitar usar un valor aislado de estos marcadores para confirmar o descartar sepsis."
+    },
+    {
+      "titulo": "Mantener la vigilancia clínica",
+      "texto": "Aunque la sepsis fue infrecuente, conviene reevaluar periódicamente el estado clínico e integrar los resultados de laboratorio con los hallazgos de cada paciente."
+    }
+  ],
+  "sintesis": "En una cohorte retrospectiva de 2106 niños hospitalizados con neumonía grave por Mycoplasma pneumoniae, 35 (1,66 %) desarrollaron sepsis. El lactato, la lactato deshidrogenasa (LDH) y la interleucina 6 (IL-6) elevados se asociaron de forma independiente con esta complicación; el lactato mostró la asociación más fuerte.",
+  "aplicacionDocente": "En la discusión de un caso de neumonía grave por Mycoplasma pneumoniae, pedir a los residentes que integren clínica, lactato, LDH e IL-6 para estimar la preocupación por sepsis, y que expliquen por qué una asociación estadística no equivale a una herramienta predictiva validada.",
+  "infografia": "/img/infografias/2026-12-06-analysis-of-risk-factors-for-sepsis-in-children-with-severe-mycoplasma-pneumonia.png",
+  "disenoEstudio": "Cohorte retrospectiva de 2106 niños hospitalizados en el Tianjin Children's Hospital entre 2021 y 2024",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Neumonía grave por Mycoplasma: lactato, LDH e IL-6 como señales de alerta",
+  "etiquetas": [
+    "mycoplasma pneumoniae",
+    "neumonía grave",
+    "sepsis pediátrica",
+    "lactato",
+    "biomarcadores"
+  ],
+  "advertencia": "Se trata de un estudio retrospectivo de un solo centro con pocos casos de sepsis (35), por lo que no permite establecer causalidad y sus resultados requieren validación externa.",
+  "generadoPor": "claude-sonnet-5-6"
 }

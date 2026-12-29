@@ -1,10 +1,10 @@
 {
   "id": "2026-12-06-antimicrobial-resistance-related-signals-in-preschool-communities-a-one-year-lon",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43130986",
   "doi": "10.1093/jpids/piag128",
   "titulo": "Antimicrobial resistance-related signals in preschool communities: a one-year longitudinal wastewater study",
-  "tituloEs": null,
+  "tituloEs": "Señales de resistencia antimicrobiana en aguas residuales de centros preescolares",
   "revista": "Journal of the Pediatric Infectious Diseases Society",
   "autores": [
     "Fonzo C A M",
@@ -35,8 +35,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-06",
   "publicadoEl": "2026-12-06",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Considerar el entorno preescolar",
+      "texto": "En la anamnesis infecciosa, conviene registrar la asistencia a centros preescolares como contexto, sin asumir por ello que un niño está colonizado o infectado por bacterias resistentes."
+    },
+    {
+      "titulo": "Guiarse por datos clínicos",
+      "texto": "Este estudio no justifica cambiar la antibioticoterapia empírica en preescolares. La elección debe seguir apoyándose en el cuadro clínico, los cultivos y los patrones locales de susceptibilidad."
+    },
+    {
+      "titulo": "Revisar cada indicación antibiótica",
+      "texto": "La detección sostenida de señales en preescolares respalda aprovechar cada consulta para revisar la indicación, el espectro y la duración del antibiótico, aunque el estudio no evaluó el efecto de estas medidas."
+    },
+    {
+      "titulo": "No extrapolar al paciente",
+      "texto": "Al interpretar estos resultados, conviene recordar que las aguas residuales de un edificio ofrecen una señal colectiva; no sustituyen el hemocultivo, el urocultivo ni las pruebas de susceptibilidad individuales cuando estén indicados."
+    },
+    {
+      "titulo": "Interpretar comparaciones con cautela",
+      "texto": "Frente a la comunidad adulta, la señal global fue mayor en preescolares (razón de momios ajustada 3,43; IC 95 %: 1,03-11,44). El amplio intervalo de confianza (IC) indica considerable imprecisión."
+    }
+  ],
+  "sintesis": "Durante un año se analizaron aislamientos de Escherichia coli de aguas residuales de edificios en Padua, Italia. En preescolares, 41,7 % de los aislamientos presentó señales relacionadas con resistencia antimicrobiana o elementos genéticos móviles, frente a 20,5 % en la comunidad adulta y 53,7 % en entornos sanitarios.",
+  "aplicacionDocente": "Discutir con residentes la diferencia entre vigilancia poblacional y diagnóstico individual: qué aporta una señal en aguas residuales, por qué no identifica niños portadores y cómo interpretar una razón de momios con un intervalo de confianza amplio.",
+  "infografia": "/img/infografias/2026-12-06-antimicrobial-resistance-related-signals-in-preschool-communities-a-one-year-lon.png",
+  "disenoEstudio": "Estudio observacional longitudinal de aguas residuales en 9 edificios de Padua, Italia, con 435 aislamientos de E. coli",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Aguas residuales preescolares: una ventana a la resistencia antimicrobiana",
+  "etiquetas": [
+    "resistencia antimicrobiana",
+    "aguas residuales",
+    "preescolares",
+    "escherichia coli",
+    "vigilancia epidemiológica"
+  ],
+  "advertencia": "Las comparaciones entre entornos fueron imprecisas y provienen de un estudio observacional en solo 9 edificios de una ciudad, lo que limita su generalización.",
+  "generadoPor": "claude-sonnet-5-6"
 }

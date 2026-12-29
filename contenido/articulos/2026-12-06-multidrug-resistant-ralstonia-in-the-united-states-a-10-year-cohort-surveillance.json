@@ -1,10 +1,10 @@
 {
   "id": "2026-12-06-multidrug-resistant-ralstonia-in-the-united-states-a-10-year-cohort-surveillance",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43130578",
   "doi": "10.1128/aac.01082-26",
   "titulo": "Multidrug-resistant Ralstonia in the United States: a 10-year cohort surveillance to antimicrobials including OXA-active β-lactamase inhibitors",
-  "tituloEs": null,
+  "tituloEs": "Ralstonia multirresistente: actividad in vitro de antimicrobianos en aislados clínicos de Estados Unidos",
   "revista": "Antimicrobial agents and chemotherapy",
   "autores": [
     "Kenyon KA",
@@ -34,8 +34,41 @@
   "semana": "2026-S49",
   "descubiertoEl": "2026-12-06",
   "publicadoEl": "2026-12-06",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Identificar la especie aislada",
+      "texto": "Ante un aislamiento de Ralstonia, conviene solicitar identificación a nivel de especie: R. mannitolilytica mostró CIM de β-lactámicos más elevadas que R. pickettii y R. insidiosa."
+    },
+    {
+      "titulo": "Solicitar pruebas de sensibilidad",
+      "texto": "Conviene solicitar la CIM de cada aislado para orientar la antibioticoterapia y discutir su interpretación con microbiología, especialmente en neonatos y pacientes inmunocomprometidos."
+    },
+    {
+      "titulo": "Opciones no β-lactámicas",
+      "texto": "Considerar trimetoprima-sulfametoxazol (CIM90 0,25 mg/L), levofloxacino (1 mg/L) o minociclina (2 mg/L) como opciones según el antibiograma, valorando su seguridad según la edad del paciente."
+    },
+    {
+      "titulo": "Cautela con los β-lactámicos",
+      "texto": "Evitar asumir actividad de los β-lactámicos o de las combinaciones con avibactam. Sulbactam-durlobactam fue muy activo in vitro (CIM90 1 mg/L), aunque este estudio no evaluó su eficacia clínica."
+    },
+    {
+      "titulo": "No descartar su patogenicidad",
+      "texto": "Evitar atribuir baja virulencia a todo el género: en ratones neutropénicos hubo crecimiento pulmonar con R. mannitolilytica, no con R. pickettii ni R. insidiosa. Correlacionar cada aislamiento con la clínica."
+    }
+  ],
+  "sintesis": "Se evaluaron 102 aislados clínicos de Ralstonia recolectados en Estados Unidos (2016-2025). Trimetoprima-sulfametoxazol, levofloxacino y minociclina mostraron alta potencia in vitro. Los β-lactámicos presentaron en general concentraciones inhibitorias mínimas (CIM) elevadas, con la excepción destacada de sulbactam-durlobactam.",
+  "aplicacionDocente": "Plantear con residentes el caso de un neonato o paciente inmunocomprometido con hemocultivo positivo para Ralstonia: discutir su significado clínico, la identificación de especie, la elección antibiótica según CIM y los límites de extrapolar datos in vitro.",
+  "infografia": "/img/infografias/2026-12-06-multidrug-resistant-ralstonia-in-the-united-states-a-10-year-cohort-surveillance.png",
+  "disenoEstudio": "Vigilancia in vitro de 102 aislados clínicos en Estados Unidos, con modelo murino neutropénico de infección pulmonar",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Ralstonia: la especie y la CIM importan al elegir el antibiótico",
+  "etiquetas": [
+    "ralstonia",
+    "resistencia antimicrobiana",
+    "sensibilidad antibiótica",
+    "inmunocomprometidos",
+    "neonatología"
+  ],
+  "advertencia": "Los hallazgos provienen de pruebas in vitro y de un modelo murino con cinco cepas, sin datos de desenlaces clínicos en pacientes, y cinco de los antimicrobianos se evaluaron solo en un subgrupo de aislados.",
+  "generadoPor": "claude-sonnet-5-6"
 }

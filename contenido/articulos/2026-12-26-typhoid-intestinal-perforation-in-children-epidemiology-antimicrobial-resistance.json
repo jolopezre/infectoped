@@ -1,10 +1,10 @@
 {
   "id": "2026-12-26-typhoid-intestinal-perforation-in-children-epidemiology-antimicrobial-resistance",
-  "estado": "pendiente",
+  "estado": "publicado",
   "pmid": "43231231",
   "doi": "10.1093/jpids/piag139",
   "titulo": "Typhoid Intestinal Perforation in Children: Epidemiology, Antimicrobial Resistance and Opportunities for Prevention",
-  "tituloEs": null,
+  "tituloEs": "Perforación intestinal tifoidea en niños: epidemiología, resistencia antimicrobiana y prevención",
   "revista": "Journal of the Pediatric Infectious Diseases Society",
   "autores": [
     "Hobbs LK",
@@ -38,8 +38,41 @@
   "semana": "2026-S52",
   "descubiertoEl": "2026-12-26",
   "publicadoEl": "2026-12-26",
-  "tips": null,
-  "sintesis": null,
-  "aplicacionDocente": null,
-  "infografia": null
+  "tips": [
+    {
+      "titulo": "Activar la evaluación quirúrgica urgente",
+      "texto": "Ante la sospecha de perforación intestinal en un niño o adolescente con fiebre tifoidea posible o confirmada, conviene solicitar valoración quirúrgica inmediata, porque esta complicación requiere cirugía urgente."
+    },
+    {
+      "titulo": "Considerar la resistencia al tratar",
+      "texto": "Al elegir la antibioticoterapia, considerar la posibilidad de Salmonella Typhi extensamente resistente y revisar los patrones locales de susceptibilidad, ya que la resistencia puede contribuir a retrasar el tratamiento eficaz."
+    },
+    {
+      "titulo": "Reconocer los límites diagnósticos",
+      "texto": "Donde el diagnóstico de laboratorio confiable es limitado, conviene mantener la sospecha clínica de fiebre tifoidea y sus complicaciones, sin descartarlas únicamente por la falta de confirmación microbiológica."
+    },
+    {
+      "titulo": "Incorporar la prevención al egreso",
+      "texto": "Durante la hospitalización o el egreso, conviene conversar con la familia sobre el acceso a agua segura y revisar la indicación de vacunación antitifoidea según la normativa local."
+    },
+    {
+      "titulo": "Registrar cada caso de forma sistemática",
+      "texto": "Documentar y notificar los casos de perforación tifoidea puede aportar información complementaria sobre la carga de enfermedad y orientar la política de vacunación, especialmente donde la vigilancia de laboratorio es limitada."
+    }
+  ],
+  "sintesis": "Esta revisión narrativa sintetiza la evidencia sobre perforación intestinal tifoidea en niños, en el contexto de países de ingresos bajos y medianos. La describe como una complicación grave, con alta morbilidad y mortalidad, agravada por la resistencia antimicrobiana, y examina su registro como indicador complementario de la carga de fiebre tifoidea.",
+  "aplicacionDocente": "En la discusión de un niño con fiebre y compromiso abdominal, plantear a los residentes cuándo sospechar perforación tifoidea, cómo coordinar la atención con cirugía, de qué manera influye la resistencia local en el tratamiento y qué oportunidades de prevención y notificación existen.",
+  "infografia": "/img/infografias/2026-12-26-typhoid-intestinal-perforation-in-children-epidemiology-antimicrobial-resistance.png",
+  "disenoEstudio": "Revisión narrativa sobre perforación intestinal tifoidea en niños, con énfasis en países de ingresos bajos y medianos",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Perforación tifoidea: urgencia quirúrgica y oportunidad de prevención",
+  "etiquetas": [
+    "fiebre tifoidea",
+    "perforación intestinal",
+    "resistencia antimicrobiana",
+    "cirugía pediátrica",
+    "prevención"
+  ],
+  "advertencia": "Se trata de una revisión narrativa, y el resumen no describe métodos de búsqueda ni de selección de estudios, por lo que no es posible descartar sesgos en la síntesis de la evidencia.",
+  "generadoPor": "claude-sonnet-5-6"
 }
