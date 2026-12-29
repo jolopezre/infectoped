@@ -2,7 +2,7 @@
 import { esperar, log } from './util.mjs';
 
 const URL_API = 'https://api.anthropic.com/v1/messages';
-const MODELO = process.env.MODELO_IA || 'claude-sonnet-4-5';
+const MODELO = process.env.MODELO_IA || 'claude-sonnet-5-6';
 
 export function hayClave() {
   return Boolean(process.env.ANTHROPIC_API_KEY);
@@ -32,17 +32,12 @@ export async function pedirJSON({ sistema, mensaje, maxTokens = 1600 }) {
         headers: cabeceras(clave),
         body: JSON.stringify({
           model: MODELO,
-          max_tokens: maxTokens,
-          system: sistema,
-          messages: [
-            { role: 'user', content: mensaje },
-            { role: 'assistant', content: '{' },
-          ],
+          max_tokens: Math.max(maxTokens, 16000), output_config: { effort: 'low' }, system: sistema + ' Responda solo con el objeto JSON, sin texto adicional.', messages: [{ role: 'user', content: mensaje }],
         }),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status} — ${(await res.text()).slice(0, 300)}`);
       const datos = await res.json();
-      const texto = '{' + (datos.content ?? []).map((b) => b.text ?? '').join('');
+      const texto = (datos.content ?? []).map((b) => b.text ?? '').join('');
       return JSON.parse(recortarJSON(texto));
     } catch (e) {
       log.aviso(`API Claude intento ${intento}: ${e.message}`);
