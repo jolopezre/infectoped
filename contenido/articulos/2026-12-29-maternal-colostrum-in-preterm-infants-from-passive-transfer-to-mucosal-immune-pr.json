@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-29-maternal-colostrum-in-preterm-infants-from-passive-transfer-to-mucosal-immune-pr",
+  "estado": "pendiente",
+  "pmid": "43223623",
+  "doi": "10.1080/14767058.2026.2730833",
+  "titulo": "Maternal colostrum in preterm infants: from passive transfer to mucosal immune priming",
+  "tituloEs": null,
+  "revista": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+  "autores": [
+    "Boscarino G",
+    "Spanu F",
+    "Natale F",
+    "Terrin G"
+  ],
+  "fechaPublicacion": "2027 Dec",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Review"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43223623/",
+  "resumenOriginal": "Introduction: The third trimester of gestation represents a critical window for mucosal and immune maturation. Preterm birth interrupts this immune developmental program. This contributes to the vulnerability of preterm infants to necrotizing enterocolitis, late-onset sepsis, feeding intolerance, bronchopulmonary dysplasia and adverse developmental outcomes. Maternal colostrum has traditionally been viewed as a source of passive immune protection and nutritional support; however, its complex bioactive composition suggests broader developmental functions. Colostrum contains immunoglobulins, antimicrobial proteins, cytokines, growth factors, human milk oligosaccharides, extracellular vesicles, immune cells, regulatory microRNAs and microbial modulators that may interact with epithelial cells, innate immune pathways, antigen-presenting cells and the developing microbiota.\n\nMethods: We performed a narrative review to propose colostrum-mediated mucosal immune priming as a biologically plausible framework linking maternal immune transfer, epithelial maturation, immune education, microbiota development and neonatal outcomes in preterm infants.\n\nResults: We discuss potential mechanisms through which early colostrum exposure may influence barrier integrity, inflammatory calibration, immune tolerance and host-microbiota interactions. Current evidence from oropharyngeal colostrum administration studies suggests possible benefits on feeding tolerance, late-onset sepsis and necrotizing enterocolitis, but remains indirect and does not yet demonstrate true immune priming.\n\nConclusions: Longitudinal studies integrating mucosal and systemic biomarkers, immune phenotyping, microbiome-metabolome profiling and long-term follow-up are needed to validate this concept and support future precision-based neonatal nutrition strategies.",
+  "mesh": [
+    "Humans",
+    "Colostrum",
+    "Female",
+    "Infant, Newborn",
+    "Infant, Premature",
+    "Pregnancy",
+    "Immunity, Mucosal",
+    "Immunity, Maternally-Acquired"
+  ],
+  "palabrasClave": [
+    "Neonatal immunity",
+    "intestinal barrier",
+    "late-onset sepsis",
+    "microbiota",
+    "necrotizing enterocolitis"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 27,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-29-new-approaches-to-respiratory-syncytial-virus-prevention-in-infants-long-acting-",
+  "estado": "pendiente",
+  "pmid": "43243880",
+  "doi": "10.3345/cep.2026.03342",
+  "titulo": "New approaches to respiratory syncytial virus prevention in infants: Long-acting monoclonal antibodies and maternal immunization in Korea",
+  "tituloEs": null,
+  "revista": "Clinical and experimental pediatrics",
+  "autores": [
+    "Choi S",
+    "Yun KW"
+  ],
+  "fechaPublicacion": "2026 Dec 23",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43243880/",
+  "resumenOriginal": "Respiratory syncytial virus (RSV) is a leading cause of acute lower respiratory tract infection and hospitalization in infants, including healthy infants born at term with no recognized risk factors. Traditional risk-based prophylaxis with palivizumab, a short-acting monoclonal antibody (mAb), does not address this burden; however, long-acting mAbs and maternal vaccination offer broader protection against severe RSV disease. The approval of nirsevimab, clesrovimab, and the maternal bivalent prefusion F (RSVpreF) vaccine has expanded Korea's options for infant RSV prevention, raising practical questions regarding product selection and delivery. This narrative review summarizes the mechanisms, efficacy, safety, and real-world effectiveness of these products and their practical implementation in Korea. Nirsevimab and clesrovimab provide direct passive protection through a single seasonal dose, whereas the maternal RSVpreF vaccination protects through transplacental antibody transfer. Clinical trials support substantial reductions in severe RSV outcomes, with growing global postimplementation evidence of their effectiveness. The 2026 Korean Pediatric Society recommendations express no preference between the 2 long-acting mAbs for eligible first-season infants, while nirsevimab remains the only long-acting mAb licensed in Korea for high-risk children entering their second RSV season. Product selection should account for seasonal exposure, gestational age, maternal vaccination-to-delivery interval, clinical risk, availability, cost, and caregiver preference. Palivizumab remains reimbursed for selected high-risk children, whereas private financing of newer products may limit their equitable access. Korea now requires coordinated maternal and infant guidance, reliable vaccination record transfers, timely seasonal delivery, and sustainable financing. Furthermore, independent economic evaluations and integrated effectiveness, safety, and genomic surveillance are required to guide a national strategy that translates expanded product choices into equitable protection against severe RSV disease in all infants.",
+  "mesh": [],
+  "palabrasClave": [
+    "Infant",
+    "Monoclonal antibodies",
+    "Respiratory syncytial virus",
+    "Vaccines"
+  ],
+  "temas": [
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 27,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

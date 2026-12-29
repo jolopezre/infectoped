@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-29-invasive-pneumococcal-disease-in-australia-2015-to-2019",
+  "estado": "pendiente",
+  "pmid": "43227451",
+  "doi": "10.33321/cdi.2026.50.003",
+  "titulo": "Invasive pneumococcal disease in Australia: 2015 to 2019",
+  "tituloEs": null,
+  "revista": "Communicable diseases intelligence (2018)",
+  "autores": [
+    "Gorrell L",
+    "Jayasinghe S",
+    "Marmor A",
+    "Staples M",
+    "Parasuraman A",
+    "Enhanced Invasive Pneumococcal Disease Surveillance Working Group"
+  ],
+  "fechaPublicacion": "2026 Dec 23",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Observational Study"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43227451/",
+  "resumenOriginal": "During the period 1 January 2015 to 31 December 2019 ('the reporting period'), there were 9,345 cases of invasive pneumococcal disease (IPD) notified to the Australian National Notifiable Diseases Surveillance System (NNDSS). For all years in the reporting period, the number of notifications was highest in New South Wales. However, the rate of notifications per 100,000 population was consistently highest in the Northern Territory. Rates of notification were slightly higher in males than in females for all years in the reporting period, and rates were highest in the 65 years and older age group in all years, followed by the 0-4&#xa0;years age group. The rate of notification among Aboriginal and Torres Strait Islander people was higher than the rate among other Australians for every year in the period, with rates being between 3.9 and 5.5 times higher in Aboriginal and Torres Strait Islander people. Of the five serotypes most commonly causing disease across the period, three (serotypes 3, 19F and 19A) were included in the 13-valent pneumococcal conjugate vaccine (13vPCV), and the remaining two were included in the 23-valent pneumococcal polysaccharide vaccine (23vPPV) (serotypes 22F and 9N). Serotype 3 was the most common serotype causing disease for the period, regardless of the age or Indigenous status of notified cases. According to the definition outlined in the methods section of this report, 18% of notifications among children aged less than 5 years on average over the reporting period can be considered vaccine breakthrough cases. The serotype most associated with vaccine breakthrough was serotype 3. Where risk factors were reported for breakthrough cases, the most common specific risk factor was attendance at childcare, followed by premature birth. The pneumococcal vaccination schedule used in children in Australia was altered during this reporting period; therefore, close monitoring of IPD data is needed to assess the impact of that change. A key area for improvement in the current IPD surveillance program is capturing antimicrobial resistance within the NNDSS to support work in this area.",
+  "mesh": [
+    "Adolescent",
+    "Adult",
+    "Aged",
+    "Aged, 80 and over",
+    "Child",
+    "Child, Preschool",
+    "Female",
+    "Humans",
+    "Infant",
+    "Infant, Newborn",
+    "Male",
+    "Middle Aged"
+  ],
+  "palabrasClave": [
+    "; invasive pneumococcal disease",
+    "Australia",
+    "annual report",
+    "communicable disease surveillance",
+    "epidemiology"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 26,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-29-evaluation-of-the-in-vitro-antimicrobial-activity-of-lefamulin-against-community",
+  "estado": "pendiente",
+  "pmid": "43223348",
+  "doi": "10.1016/j.jgar.2026.12.014",
+  "titulo": "Evaluation of the In Vitro Antimicrobial Activity of Lefamulin Against Community-Acquired Pneumonia Pathogens by Disk Diffusion: A Multicenter Study in China",
+  "tituloEs": null,
+  "revista": "Journal of global antimicrobial resistance",
+  "autores": [
+    "Zhang G",
+    "Zhai X",
+    "Dong R",
+    "Zhang W",
+    "Luo S",
+    "Cheng G",
+    "Zhu Y",
+    "Zhao Q",
+    "Liu Y",
+    "Huang L",
+    "Wu C",
+    "Dong F"
+  ],
+  "fechaPublicacion": "2026 Dec 21",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43223348/",
+  "resumenOriginal": "Objectives: To evaluate the in vitro antimicrobial activity of lefamulin against common community-acquired pneumonia (CAP) pathogens using the standardized disk diffusion method and investigate age-specific susceptibility in clinical isolates.\n\nMethods: A total of 1,250 clinical isolates, including 377 Streptococcus pneumoniae, 375 Staphylococcus aureus, 373 Haemophilus influenzae, and 125 Moraxella catarrhalis, were isolated from 25 tertiary hospitals in China between 2024 and 2025. The in vitro susceptibility of these isolates to lefamulin was assessed using the disk diffusion method, following the interpretive criteria of the Clinical and Laboratory Standards Institute (CLSI). Age-stratified analysis was performed for pediatric (< 18 years), adult (18-65 years), and elderly (> 65 years) populations to assess potential age-related differences in susceptibility.\n\nResults: Lefamulin demonstrated consistently high susceptibility against all tested pathogens, with susceptibility rates of 100.00% for S. pneumoniae, 99.20% for S. aureus, 100.00% for H. influenzae, and 100.00% for M. catarrhalis. Age-stratified analysis revealed that lefamulin exhibited uniformly high susceptibility across all groups.\n\nConclusions: Lefamulin demonstrated broad-spectrum in vitro activity against common CAP pathogens, with consistently high susceptibility across different age groups. The susceptibility patterns observed using disk diffusion were broadly consistent with those reported by the China Antimicrobial Surveillance Network. These findings highlight lefamulin as a potential treatment option for CAP and provide multicenter data supporting the practical application of disk diffusion testing.",
+  "mesh": [],
+  "palabrasClave": [
+    "Antimicrobial resistance",
+    "Community-acquired pneumonia",
+    "Disk diffusion",
+    "Lefamulin",
+    "Staphylococcus aureus",
+    "Streptococcus pneumoniae"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias"
+  ],
+  "puntaje": 26,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-29",
+  "publicadoEl": "2026-12-29",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
