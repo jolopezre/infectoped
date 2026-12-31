@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-31-culture-confirmed-ventilator-associated-pneumonia-in-a-tunisian-paediatric-inten",
+  "estado": "publicado",
+  "pmid": "43258453",
+  "doi": "10.1016/j.idh.2026.100622",
+  "titulo": "Culture-confirmed ventilator-associated pneumonia in a Tunisian paediatric intensive care unit: A retrospective cohort study",
+  "tituloEs": "Neumonía asociada a ventilación mecánica con cultivo positivo en una UCIP de Túnez",
+  "revista": "Infection, disease & health",
+  "autores": [
+    "Elleuch A",
+    "Ben Halima A",
+    "Walha A",
+    "Hadrich Z",
+    "Elleuch I",
+    "Safi F"
+  ],
+  "fechaPublicacion": "2026 Dec 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43258453/",
+  "resumenOriginal": "Background: Ventilator-associated pneumonia (VAP) is a major complication of invasive mechanical ventilation in critically ill children, associated with substantial morbidity and mortality.\n\nAims: To describe the epidemiological, clinical, microbiological, therapeutic, and outcome characteristics of paediatric VAP and explore unadjusted associations with mortality.\n\nMethods: This single-centre retrospective study included children aged 0-14 years admitted to the PICU of H&#xe9;di Chaker University Hospital, Tunisia, between January 2019 and March 2024, who received invasive mechanical ventilation for over 48 h and developed culture-confirmed VAP according to study criteria based on CDC definitions.\n\nResults: Among 592 ventilated children, 52 developed VAP (8.8%). Median age was 4 months; 65.4% were male. Respiratory distress accounted for 80.8% of admissions. VAP developed after a median of 4 days, with early-onset cases representing 55.8%. Fever (75.0%), abnormal auscultation (71.2%), and purulent secretions (69.2%) predominated. Gram-negative bacilli accounted for 81.6% of isolates, with Pseudomonas aeruginosa predominating (30.0%). Antimicrobial-resistant phenotypes represented 31.7% of isolates. Median ventilation duration and PICU stay were 12 and 17.5 days, respectively. All-cause in-hospital mortality reached 30.8%. Older age, comorbidities, later VAP onset, and P. aeruginosa isolation were associated with mortality in unadjusted analyses.\n\nConclusion: Culture-confirmed VAP was associated with substantial morbidity and mortality. Gram-negative predominance and antimicrobial resistance underscore the importance of local surveillance and standardized infection prevention. Prospective multicentre studies are needed to validate these findings and investigate mortality-associated factors.",
+  "mesh": [],
+  "palabrasClave": [
+    "Antimicrobial resistance",
+    "Children",
+    "Mechanical ventilation",
+    "Paediatric intensive care unit",
+    "Pseudomonas aeruginosa",
+    "Ventilator-associated pneumonia"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 29.5,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-31",
+  "publicadoEl": "2026-12-31",
+  "tips": [
+    {
+      "titulo": "Vigilar signos respiratorios diariamente",
+      "texto": "En niños ventilados, conviene evaluar en cada ronda la fiebre, la auscultación y las secreciones: fiebre (75,0%), auscultación anormal (71,2%) y secreciones purulentas (69,2%) predominaron en los casos de NAVM."
+    },
+    {
+      "titulo": "Sospechar NAVM desde los primeros días",
+      "texto": "La NAVM apareció tras una mediana de 4 días y 55,8% de los casos fueron de inicio temprano. Conviene mantener la vigilancia desde el comienzo de la ventilación mecánica."
+    },
+    {
+      "titulo": "Obtener muestra respiratoria para cultivo",
+      "texto": "Ante sospecha de NAVM, considerar la toma de una muestra respiratoria para cultivo, idealmente antes de iniciar o modificar antibióticos, para identificar el microorganismo y orientar el tratamiento según su sensibilidad."
+    },
+    {
+      "titulo": "Basar la cobertura en datos locales",
+      "texto": "Los gramnegativos representaron 81,6% de los aislamientos y los fenotipos resistentes, 31,7%. Conviene revisar la microbiología y la resistencia de la propia UCIP antes de definir esquemas empíricos."
+    },
+    {
+      "titulo": "Revisar las medidas de prevención",
+      "texto": "Considerar la auditoría periódica del cumplimiento de un paquete estandarizado de prevención de NAVM y evaluar en cada ronda la posibilidad de retirar la ventilación mecánica."
+    }
+  ],
+  "sintesis": "Cohorte retrospectiva sobre neumonía asociada a ventilación mecánica (NAVM) en una unidad de cuidados intensivos pediátricos (UCIP). La desarrollaron 52 de 592 niños ventilados (8,8%), con predominio de bacilos gramnegativos, especialmente Pseudomonas aeruginosa, y mortalidad hospitalaria por cualquier causa de 30,8%.",
+  "aplicacionDocente": "En la discusión de un niño ventilado con fiebre o secreciones purulentas, pedir a los residentes que planteen diagnósticos diferenciales, toma de cultivos y cobertura empírica según la microbiología local. Aclarar que las asociaciones con mortalidad no demuestran causalidad.",
+  "infografia": "/img/infografias/2026-12-31-culture-confirmed-ventilator-associated-pneumonia-in-a-tunisian-paediatric-inten.png",
+  "disenoEstudio": "Cohorte retrospectiva unicéntrica en niños de 0 a 14 años ingresados en una UCIP de Túnez (2019-2024)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "NAVM pediátrica: vigilancia temprana y conocimiento de la microbiología local",
+  "etiquetas": [
+    "neumonía asociada a ventilación mecánica",
+    "cuidados intensivos pediátricos",
+    "resistencia antimicrobiana",
+    "pseudomonas aeruginosa",
+    "infecciones asociadas a la atención de salud"
+  ],
+  "advertencia": "El diseño retrospectivo unicéntrico, con solo 52 casos y análisis de mortalidad sin ajuste por factores de confusión, limita la generalización y no permite establecer causalidad.",
+  "generadoPor": "claude-sonnet-5-6"
+}

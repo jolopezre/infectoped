@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-31-healthcare-professionals-awareness-and-knowledge-of-rsv-and-acceptance-of-matern",
+  "estado": "publicado",
+  "pmid": "43259362",
+  "doi": "10.1177/00099228261518368",
+  "titulo": "Healthcare Professionals' Awareness and Knowledge of RSV and Acceptance of Maternal RSV Immunisation: A Multicentre Survey in Misurata, Libya",
+  "tituloEs": "Conocimiento sobre VSR y aceptación de la vacunación materna en personal de salud de Libia",
+  "revista": "Clinical pediatrics",
+  "autores": [
+    "Alhaddad O",
+    "Shenaisheh S",
+    "Elzzain AE",
+    "Elemraid MA"
+  ],
+  "fechaPublicacion": "2026 Dec 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43259362/",
+  "resumenOriginal": "This multicentre survey assessed respiratory syncytial virus (RSV) awareness and knowledge and vaccine acceptance among healthcare professionals working in maternal and child health services in Misurata, Libya, during August to September 2024. Multivariable analyses were performed to identify factors associated with RSV awareness and knowledge and vaccine acceptance. Among 180 participants, most had heard of bronchiolitis, whereas fewer had heard of RSV or an RSV vaccine. Overall, 75.6% met the study-defined threshold for higher RSV awareness and knowledge, and 70.0% reported vaccine acceptance. Professional title was independently associated with awareness and knowledge, with nurses and midwives having lower odds than doctors of higher awareness and knowledge. Professional title and preferred vaccination programme design were independently associated with vaccine acceptance. Vaccine acceptance in this study varied by professional role and preferred programme design, highlighting implementation considerations in a conflict-affected health system and the need for targeted education and strengthened workforce preparedness.",
+  "mesh": [],
+  "palabrasClave": [
+    "health personnel",
+    "maternal immunisation",
+    "pregnancy",
+    "respiratory syncytial virus",
+    "vaccination acceptance",
+    "vaccination hesitancy"
+  ],
+  "temas": [
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 27,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-31",
+  "publicadoEl": "2026-12-31",
+  "tips": [
+    {
+      "titulo": "Vincular bronquiolitis con VSR",
+      "texto": "Al discutir casos de bronquiolitis, conviene explicitar el papel del VSR, pues en la encuesta menos participantes conocían este virus que la bronquiolitis."
+    },
+    {
+      "titulo": "Verificar conocimiento sobre la vacuna",
+      "texto": "Antes de delegar la consejería prenatal, considerar explorar qué sabe el equipo sobre la vacuna contra el VSR, menos conocida que la bronquiolitis entre los encuestados."
+    },
+    {
+      "titulo": "Incluir enfermería y partería",
+      "texto": "Conviene incluir a enfermería y partería en la capacitación sobre VSR: presentaron menor probabilidad que los médicos de alcanzar mayor conocimiento."
+    },
+    {
+      "titulo": "Adaptar la educación al cargo",
+      "texto": "Considerar contenidos diferenciados según la función profesional, dado que el cargo se asoció de forma independiente con el conocimiento y con la aceptación de la vacuna."
+    },
+    {
+      "titulo": "Consultar sobre el programa",
+      "texto": "Al planificar la vacunación materna, conviene recoger las preferencias del personal sobre el diseño del programa, ya que estas se asociaron con la aceptación."
+    }
+  ],
+  "sintesis": "Encuesta a 180 profesionales de servicios maternoinfantiles en Misurata, Libia, sobre el virus respiratorio sincitial (VSR). El 75,6 % alcanzó el umbral de mayor conocimiento definido por el estudio y el 70,0 % aceptó la vacunación. El cargo profesional se asoció con ambos resultados.",
+  "aplicacionDocente": "Ante un lactante con bronquiolitis, se puede pedir a los residentes que expliquen la relación con el VSR y cómo orientarían a una gestante sobre la vacunación materna. La discusión puede extenderse a enfermería y partería para identificar vacíos de conocimiento.",
+  "infografia": "/img/infografias/2026-12-31-healthcare-professionals-awareness-and-knowledge-of-rsv-and-acceptance-of-matern.png",
+  "disenoEstudio": "Encuesta multicéntrica a 180 profesionales de servicios de salud maternoinfantil en Misurata, Libia (agosto a septiembre de 2024)",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "VSR y vacunación materna: la capacitación debe alcanzar a todo el equipo",
+  "etiquetas": [
+    "virus respiratorio sincitial",
+    "vacunación materna",
+    "bronquiolitis",
+    "personal de salud",
+    "educación médica"
+  ],
+  "advertencia": "Al tratarse de una encuesta en una sola ciudad, no permite establecer causalidad y sus resultados pueden no ser generalizables a otros contextos, incluida Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
+}

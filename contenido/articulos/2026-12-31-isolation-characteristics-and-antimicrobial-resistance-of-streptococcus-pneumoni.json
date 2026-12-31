@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-31-isolation-characteristics-and-antimicrobial-resistance-of-streptococcus-pneumoni",
+  "estado": "publicado",
+  "pmid": "43258066",
+  "doi": "10.2196/94367",
+  "titulo": "Isolation Characteristics and Antimicrobial Resistance of Streptococcus pneumoniae in Patients From the Maternal and Child Health Hospital of Hubei Province From 2016 to 2024: Cross-Sectional Study",
+  "tituloEs": "Aislamiento y resistencia de Streptococcus pneumoniae en un hospital materno-infantil de China, 2016-2024",
+  "revista": "JMIR public health and surveillance",
+  "autores": [
+    "Wang YT",
+    "Zhang TZ",
+    "Zhang WX",
+    "Zhao YY",
+    "Zhang SS",
+    "Li PY",
+    "Du J",
+    "Ao L",
+    "Yu J",
+    "Song ZP",
+    "Zeng J",
+    "Hu ZY"
+  ],
+  "fechaPublicacion": "2026 Dec 30",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Observational Study"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43258066/",
+  "resumenOriginal": "Background: Streptococcus pneumoniae is a major pathogen responsible for morbidity and mortality in children and older adults.\n\nObjective: The study aimed to investigate the isolation characteristics and antimicrobial resistance of S pneumoniae from respiratory specimens and blood among patients at the Maternal and Child Health Hospital of Hubei Province, China.\n\nMethods: This observational, retrospective study was conducted using clinical and laboratory data collected from patients at the Maternal and Child Health Hospital of Hubei Province from 2016 to 2024. Patients were tested for S pneumoniae through the isolation and culture of respiratory specimens or blood. A logistic regression model was used to explore factors influencing S pneumoniae detection.\n\nResults: A total of 233,120 patients who received S pneumoniae testing were included in this study, accounting for 234,560 patient visits. The positivity rate of S pneumoniae was 1.58% (95% CI 1.53%-1.63%) in the overall population, with rates of 2.76% (95% CI 2.67%-2.85%) and 0.58&#x2030; (95% CI 0.49&#x2030;-0.70&#x2030;) among those tested using respiratory specimens and blood, respectively. Younger patients, outpatients, patients with acute upper respiratory infection, bronchitis, pneumonia, otitis media, or central nervous system infection, and patients presenting before the COVID-19 pandemic had higher positivity rates (all P<.05). S pneumoniae exhibited the highest resistance rate to erythromycin (99.37%, 95% CI 99.07%-99.57%).\n\nConclusions: The positivity rate of S pneumoniae was low among patients in Hubei Province from 2016 to 2024 and was influenced by multiple factors. S pneumoniae exhibited a high resistance rate to erythromycin. Future investigations into S pneumoniae serotypes and vaccine coverage are needed to guide immunization strategies and reduce the disease burden.",
+  "mesh": [
+    "Humans",
+    "Streptococcus pneumoniae",
+    "Female",
+    "China",
+    "Retrospective Studies",
+    "Cross-Sectional Studies",
+    "Male",
+    "Adult",
+    "Child, Preschool",
+    "Child",
+    "Drug Resistance, Bacterial",
+    "Infant"
+  ],
+  "palabrasClave": [
+    "Streptococcus pneumoniae",
+    "China",
+    "antimicrobial resistance",
+    "associated factors",
+    "isolation and culture"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S53",
+  "descubiertoEl": "2026-12-31",
+  "publicadoEl": "2026-12-31",
+  "tips": [
+    {
+      "titulo": "Cautela con la eritromicina",
+      "texto": "Ante sospecha de infección neumocócica, considerar que la resistencia a eritromicina fue de 99,37 % en este hospital. Conviene contrastar este dato con la vigilancia local antes de elegir tratamiento empírico."
+    },
+    {
+      "titulo": "Revisar el antibiograma",
+      "texto": "Ante un aislamiento de neumococo, conviene verificar la sensibilidad antes de mantener o indicar eritromicina, en lugar de presumir que será eficaz."
+    },
+    {
+      "titulo": "Interpretar el hemocultivo negativo",
+      "texto": "La positividad en sangre fue de apenas 0,58 por cada 1.000 evaluados. Un hemocultivo negativo debe interpretarse junto con la clínica y no basta, por sí solo, para descartar infección neumocócica."
+    },
+    {
+      "titulo": "Considerar edad y cuadro clínico",
+      "texto": "La positividad fue mayor en pacientes más jóvenes y con infección respiratoria alta aguda, bronquitis, neumonía, otitis media o infección del sistema nervioso central. Conviene tenerlo presente al solicitar e interpretar cultivos."
+    },
+    {
+      "titulo": "Registrar vacunación antineumocócica",
+      "texto": "El estudio señala que faltan investigaciones sobre serotipos y cobertura vacunal. En la práctica, conviene documentar el estado de vacunación de cada niño con sospecha o confirmación de infección neumocócica."
+    }
+  ],
+  "sintesis": "Se analizaron cultivos respiratorios o de sangre de 233.120 pacientes de un hospital materno-infantil de Hubei. La positividad para neumococo fue 1,58 %, mayor en pacientes de menor edad y antes de la pandemia de COVID-19 (enfermedad por coronavirus 2019). La resistencia a eritromicina alcanzó 99,37 %.",
+  "aplicacionDocente": "En la discusión de un caso de neumonía u otitis media, pedir a los residentes que justifiquen la elección empírica con datos locales de resistencia y que expliquen qué aporta, y qué no descarta, un cultivo negativo.",
+  "infografia": "/img/infografias/2026-12-31-isolation-characteristics-and-antimicrobial-resistance-of-streptococcus-pneumoni.png",
+  "disenoEstudio": "Estudio observacional, transversal y retrospectivo en 233.120 pacientes de un hospital materno-infantil de Hubei, China",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Neumococo y eritromicina: 99,37 % de resistencia en un hospital de Hubei",
+  "etiquetas": [
+    "neumococo",
+    "resistencia antimicrobiana",
+    "eritromicina",
+    "infecciones respiratorias",
+    "diagnóstico microbiológico"
+  ],
+  "advertencia": "Al ser un estudio retrospectivo de un solo hospital, sin datos en el resumen sobre serotipos ni cobertura vacunal, sus resultados no son directamente extrapolables a Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
+}
