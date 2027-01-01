@@ -1,0 +1,77 @@
+{
+  "id": "2027-01-01-antibiotic-utilization-and-factors-correlated-with-inappropriate-antibiotic-trea",
+  "estado": "publicado",
+  "pmid": "43264474",
+  "doi": "10.21037/tp-2026-1046",
+  "titulo": "Antibiotic utilization and factors correlated with inappropriate antibiotic treatment in hospitalized infants with community-acquired pneumonia: a single-center retrospective cross-sectional study",
+  "tituloEs": "Uso inadecuado de antibióticos en lactantes hospitalizados con neumonía adquirida en la comunidad",
+  "revista": "Translational pediatrics",
+  "autores": [
+    "Li Y",
+    "Chai O",
+    "Zhang W",
+    "Zhang J",
+    "Gao F",
+    "Liu L"
+  ],
+  "fechaPublicacion": "2026 Dec 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43264474/",
+  "resumenOriginal": "Background: Community-acquired pneumonia (CAP) is a leading cause of hospitalization in infants, and inappropriate antibiotic use accelerates antimicrobial resistance. Data from primary care hospitals are scarce. We characterized antibiotic use and identified factors associated with inappropriate prescribing in hospitalized infants with CAP.\n\nMethods: We retrospectively reviewed 311 infants aged 1-12 months hospitalized with CAP between January 2020 and December 2023. Appropriateness was assessed independently by two senior pediatricians and one clinical pharmacist against the guidelines in force during the study period, across four dimensions: indication, drug selection, route of administration, and treatment duration. Univariate and multivariable logistic regression analyses were performed.\n\nResults: All 311 infants received antibiotics; 98.39% intravenously and 97.43% third-generation cephalosporins. Inappropriate use was identified in 106 infants (34.08%), mainly inappropriate drug selection (18.65%), inappropriate duration (17.36%), and use without indication (15.76%). Longer disease duration [odds ratio (OR) 1.256, 95% confidence interval (CI): 1.050-1.503; P=0.01] and abnormal chest radiography (OR 6.476, 95% CI: 1.452-28.880; P=0.01) were independently associated with inappropriate use. Positive sputum culture was associated with lower odds (OR 0.331, 95% CI: 0.178-0.614; P<0.001), an association that likely reflects the evaluation framework and oropharyngeal contamination rather than definitive evidence of bacterial infection.\n\nConclusions: One-third of antibiotic prescriptions for hospitalized infants with CAP in this primary care hospital were inappropriate. Priority interventions are stricter indication control, restriction of intravenous and broad-spectrum therapy, and wider use of rapid etiological testing.",
+  "mesh": [],
+  "palabrasClave": [
+    "Infant",
+    "antibiotics",
+    "antimicrobial stewardship",
+    "appropriate use",
+    "community-acquired pneumonia (CAP)"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias"
+  ],
+  "puntaje": 34,
+  "semana": "2026-S53",
+  "descubiertoEl": "2027-01-01",
+  "publicadoEl": "2027-01-01",
+  "tips": [
+    {
+      "titulo": "Verificar la indicación antibiótica",
+      "texto": "Antes de iniciar antibioticoterapia en un lactante con NAC, conviene documentar su justificación clínica y reevaluarla en la ronda; el uso sin indicación alcanzó el 15,76 %."
+    },
+    {
+      "titulo": "Revisar la selección del antibiótico",
+      "texto": "Conviene contrastar el fármaco elegido con la guía vigente y justificar el espectro, especialmente ante cefalosporinas de tercera generación. La selección inadecuada (18,65 %) fue el problema más frecuente."
+    },
+    {
+      "titulo": "Reevaluar la vía intravenosa",
+      "texto": "Considerar en cada ronda si la vía intravenosa continúa siendo necesaria según el estado clínico y la guía local; el 98,39 % de los lactantes recibió antibióticos por esta vía."
+    },
+    {
+      "titulo": "Definir la duración del tratamiento",
+      "texto": "Conviene registrar desde el inicio la duración prevista según la guía vigente y revisarla durante la evolución; la duración fue inadecuada en el 17,36 % de los lactantes."
+    },
+    {
+      "titulo": "Interpretar la radiografía con cautela",
+      "texto": "Una radiografía de tórax anormal se asoció con mayor uso inadecuado. Conviene integrarla con la valoración clínica y evitar que, por sí sola, determine la conducta antibiótica."
+    }
+  ],
+  "sintesis": "Se revisó el uso de antibióticos en 311 lactantes hospitalizados con neumonía adquirida en la comunidad (NAC). Todos los recibieron, casi siempre por vía intravenosa y con cefalosporinas de tercera generación. El uso fue inadecuado en el 34,08 %, principalmente por selección del fármaco, duración o falta de indicación.",
+  "aplicacionDocente": "En la discusión de casos, pedir a los residentes que evalúen cada prescripción en cuatro dimensiones: indicación, fármaco, vía y duración. Analizar además por qué un cultivo de esputo positivo, potencialmente afectado por contaminación orofaríngea, no confirma infección bacteriana.",
+  "infografia": "/img/infografias/2027-01-01-antibiotic-utilization-and-factors-correlated-with-inappropriate-antibiotic-trea.png",
+  "disenoEstudio": "Estudio transversal retrospectivo en 311 lactantes de 1 a 12 meses hospitalizados con NAC en un solo hospital de atención primaria (2020-2023)",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "NAC en lactantes: revisar indicación, fármaco, vía y duración del antibiótico",
+  "etiquetas": [
+    "neumonía adquirida en la comunidad",
+    "lactantes",
+    "optimización de antimicrobianos",
+    "antibioticoterapia",
+    "hospitalización pediátrica"
+  ],
+  "advertencia": "Su diseño retrospectivo, transversal y de un solo centro no permite establecer causalidad y limita la extrapolación de los resultados a otros ámbitos.",
+  "generadoPor": "claude-sonnet-5-6"
+}

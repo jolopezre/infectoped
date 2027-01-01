@@ -1,0 +1,73 @@
+{
+  "id": "2027-01-01-bioinformatics-analysis-of-neonatal-sepsis-related-immunomodulatory-genes-and-co",
+  "estado": "publicado",
+  "pmid": "43264486",
+  "doi": "10.21037/tp-2026-0947",
+  "titulo": "Bioinformatics analysis of neonatal sepsis-related immunomodulatory genes and construction of a diagnostic model",
+  "tituloEs": "Firma de siete genes inmunomoduladores como candidata diagnóstica en sepsis neonatal",
+  "revista": "Translational pediatrics",
+  "autores": [
+    "Luo H",
+    "Gong Z",
+    "Bai B"
+  ],
+  "fechaPublicacion": "2026 Dec 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43264486/",
+  "resumenOriginal": "Background: Neonatal sepsis (NS) remains a leading cause of neonatal morbidity and mortality, yet early diagnosis is limited by the low sensitivity and specificity of current inflammatory markers. This study aimed to identify immunomodulation-related differentially expressed genes (IMRDEGs) and construct a robust diagnostic model for NS.\n\nMethods: Two Gene Expression Omnibus (GEO) datasets, GSE25504 and GSE69686 (90 NS and 122 control samples), were integrated and corrected for batch effects using sva. Differentially expressed genes (DEGs) were identified with limma and intersected with immunomodulation-related genes (IMRGs). Functional enrichment was evaluated by Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) analyses, gene set enrichment analysis (GSEA), and gene set variation analysis (GSVA). Candidate genes were refined sequentially by logistic regression, support vector machine-recursive feature elimination (SVM-RFE), and least absolute shrinkage and selection operator (LASSO) regression. A risk score was established and assessed by receiver operating characteristic (ROC) curves, nomogram, calibration curves, and decision curve analysis (DCA). Immune cell infiltration was estimated using CIBERSORT.\n\nResults: A total of 360 DEGs were identified, of which 69 overlapped with IMRGs and were designated IMRDEGs. These genes were mainly enriched in inflammatory and immune-regulatory pathways. A seven-gene diagnostic model comprising ARG2, IL18R1, IL1RN, MERTK, RETN, STAT3, and TSPO was constructed. In the combined discovery cohort, the risk score distinguished NS from controls with an area under the curve (AUC) greater than 0.9; this apparent performance requires independent validation. Immune infiltration analysis showed significant differences in monocytes, neutrophils, M2 macrophages, CD8+ T cells, na&#xef;ve CD4+ T cells, resting memory CD4+ T cells, and regulatory T cells (Tregs) between risk groups. IL18R1 expression was positively correlated with neutrophils and negatively correlated with monocytes.\n\nConclusions: The seven-gene immunomodulatory signature is an exploratory candidate biomarker panel for NS and provides hypotheses regarding immune dysregulation underlying the disease. Prospective clinical validation and functional experiments are needed to support translation.",
+  "mesh": [],
+  "palabrasClave": [
+    "Neonatal sepsis (NS)",
+    "bioinformatics",
+    "biomarkers",
+    "diagnostic models",
+    "immune regulation"
+  ],
+  "temas": [
+    "Sepsis y cuidado crítico",
+    "Diagnóstico microbiológico"
+  ],
+  "puntaje": 27.5,
+  "semana": "2026-S53",
+  "descubiertoEl": "2027-01-01",
+  "publicadoEl": "2027-01-01",
+  "tips": [
+    {
+      "titulo": "No aplicar aún el panel",
+      "texto": "Considerar la firma de siete genes como una herramienta en investigación. El estudio no respalda su uso para iniciar, suspender o modificar la antibioticoterapia en neonatos."
+    },
+    {
+      "titulo": "Mantener la evaluación diagnóstica habitual",
+      "texto": "Ante la sospecha de sepsis neonatal, conviene mantener la valoración clínica, el hemocultivo y los estudios del protocolo local, ya que este modelo no ha demostrado que pueda reemplazarlos."
+    },
+    {
+      "titulo": "Interpretar marcadores inflamatorios con cautela",
+      "texto": "Los autores señalan que los marcadores inflamatorios actuales tienen sensibilidad y especificidad limitadas para el diagnóstico temprano. Conviene interpretarlos junto con la evolución clínica y la microbiología, no de forma aislada."
+    },
+    {
+      "titulo": "Leer el AUC con prudencia",
+      "texto": "Antes de trasladar un AUC elevado a la práctica, verificar si existe validación independiente y prospectiva. En este caso, el rendimiento corresponde a la cohorte de descubrimiento y podría estar sobrestimado."
+    },
+    {
+      "titulo": "Tratar los hallazgos inmunológicos como hipótesis",
+      "texto": "Las diferencias estimadas en monocitos, neutrófilos y linfocitos entre grupos de riesgo no justifican decisiones sobre inmunomodulación. Se requieren experimentos funcionales y validación clínica."
+    }
+  ],
+  "sintesis": "Mediante análisis bioinformático de dos bases públicas de expresión génica (90 muestras de sepsis neonatal y 122 controles), se construyó un modelo de siete genes inmunomoduladores. En la cohorte combinada de descubrimiento, distinguió los casos con un área bajo la curva (AUC) superior a 0,9, sin validación independiente.",
+  "aplicacionDocente": "En la discusión de casos con residentes, usar este estudio para distinguir entre rendimiento aparente y utilidad clínica: preguntar en qué muestras se construyó el modelo, dónde se evaluó y qué faltaría demostrar antes de utilizarlo en un neonato con sospecha de sepsis.",
+  "infografia": "/img/infografias/2027-01-01-bioinformatics-analysis-of-neonatal-sepsis-related-immunomodulatory-genes-and-co.png",
+  "disenoEstudio": "Estudio bioinformático de descubrimiento con dos conjuntos de datos públicos: 90 muestras de sepsis neonatal y 122 controles",
+  "nivelEvidencia": "exploratorio",
+  "fraseInfografia": "Siete genes candidatos en sepsis neonatal: prometedores, pero aún sin validar",
+  "etiquetas": [
+    "sepsis neonatal",
+    "biomarcadores",
+    "expresión génica",
+    "diagnóstico",
+    "inmunología"
+  ],
+  "advertencia": "El modelo se desarrolló y evaluó con datos públicos combinados, sin validación independiente ni prospectiva, por lo que su rendimiento podría estar sobrestimado y su aplicabilidad clínica es desconocida.",
+  "generadoPor": "claude-sonnet-5-6"
+}

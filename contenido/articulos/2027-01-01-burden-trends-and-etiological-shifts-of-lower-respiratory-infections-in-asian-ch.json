@@ -1,0 +1,93 @@
+{
+  "id": "2027-01-01-burden-trends-and-etiological-shifts-of-lower-respiratory-infections-in-asian-ch",
+  "estado": "publicado",
+  "pmid": "43259591",
+  "doi": "10.1111/irv.70387",
+  "titulo": "Burden, Trends, and Etiological Shifts of Lower Respiratory Infections in Asian Children and Adolescents, 1990-2023, With Projections to 2038: A Global Burden of Disease Study",
+  "tituloEs": "Infecciones respiratorias bajas en niños y adolescentes de Asia: tendencias 1990-2023 y proyecciones",
+  "revista": "Influenza and other respiratory viruses",
+  "autores": [
+    "Zhou L",
+    "Liu X",
+    "Wu L",
+    "Yu Q",
+    "Chen Z",
+    "Liu L",
+    "Jiang J"
+  ],
+  "fechaPublicacion": "2027 Jan",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43259591/",
+  "resumenOriginal": "Background: Lower respiratory infections (LRIs) remain a leading cause of childhood morbidity and mortality in Asia. The coronavirus disease 2019 (COVID-19) pandemic disrupted respiratory infection epidemiology, yet comprehensive post-pandemic assessments among Asian children and adolescents are lacking. This study aimed to evaluate LRI burden, temporal trends, etiological shifts, and health inequalities among Asian children and adolescents aged 0-19&#x2009;years from 1990 to 2023 using data from the Global Burden of Disease (GBD) 2023 and to project LRI burden through 2038.\n\nMethods: We calculated age-standardized rates and used joinpoint regression, age-period-cohort models, Das Gupta decomposition, data envelopment analysis, and health inequality indices. Multivariable mixed-effects models were used to estimate adjusted associations between the sociodemographic index (SDI) and age-standardized rates. Bayesian age-period-cohort models projected future trends. Etiological shifts attributable to Mycoplasma pneumoniae and respiratory syncytial virus (RSV) were examined.\n\nResults: In 2023, Asian children and adolescents experienced an estimated 283,438 LRI deaths and 25,122,483 disability-adjusted life years (DALYs), with marked regional heterogeneity. The age-standardized mortality rate (ASMR) and age-standardized DALY rate (ASDR) were 8.449 and 750.601 per 100,000 population, respectively. All indicators declined from 1990 to 2023. The estimated annual percentage change (EAPC) in ASMR over this period was -4.884%, whereas ASMR increased by 13.9% per year during 2021-2023. Female infants aged <&#x2009;5&#x2009;years had 6.0% higher mortality than males. Burden reductions were driven by epidemiological effects (91.6%-93.5%). Absolute inequalities narrowed (SII: 75.3% reduction), whereas relative inequalities widened (CI: 82.9% increase). In the primary adjusted model, each 0.10-unit increase in SDI was associated with a 16.2% lower ASMR (95% confidence interval, 13.1%-19.1% lower). M. pneumoniae-attributable DALYs increased in 59.2% of countries, and RSV-attributable mortality declined in 67.3%. By 2038, ASMR was projected to increase 102.2%, with male mortality surging 202.4%.\n\nConclusions: Despite long-term declines, LRI burden increased post-2020 and was projected to rise, particularly among males. The etiological shift-rising Mycoplasma and declining RSV-warrants attention. Region-specific strategies targeting immunization recovery, healthcare equity, and antimicrobial resistance are urgently needed.",
+  "mesh": [
+    "Humans",
+    "Infant",
+    "Male",
+    "Adolescent",
+    "Child, Preschool",
+    "Female",
+    "Child",
+    "Respiratory Tract Infections",
+    "Global Burden of Disease",
+    "Infant, Newborn",
+    "Asia",
+    "Young Adult"
+  ],
+  "palabrasClave": [
+    "Mycoplasma pneumoniae",
+    "age&#x2013;period&#x2013;cohort analysis",
+    "decomposition analysis",
+    "etiology",
+    "lower respiratory infections",
+    "respiratory syncytial virus"
+  ],
+  "temas": [
+    "Antimicrobianos y PROA",
+    "Resistencia antimicrobiana",
+    "Infecciones respiratorias",
+    "Vacunas e inmunización"
+  ],
+  "puntaje": 30,
+  "semana": "2026-S53",
+  "descubiertoEl": "2027-01-01",
+  "publicadoEl": "2027-01-01",
+  "tips": [
+    {
+      "titulo": "Mantener alta la sospecha clínica",
+      "texto": "Ante un niño con síntomas respiratorios, conviene evaluar activamente signos de IRB y de gravedad: el descenso histórico de la mortalidad en Asia no descarta repuntes recientes."
+    },
+    {
+      "titulo": "Incluir Mycoplasma en el diferencial",
+      "texto": "Considerar Mycoplasma pneumoniae en las IRB compatibles y contrastarlo con la vigilancia local; los años de vida ajustados por discapacidad atribuibles aumentaron en 59,2 % de los países asiáticos."
+    },
+    {
+      "titulo": "No descartar el virus sincitial",
+      "texto": "Mantener el virus sincitial respiratorio (VSR) en el diagnóstico diferencial: la reducción de su mortalidad atribuible en 67,3 % de los países asiáticos no implica que haya dejado de ser relevante."
+    },
+    {
+      "titulo": "Revisar el esquema de vacunación",
+      "texto": "Aprovechar cada consulta o ingreso para verificar las vacunas y completar las pendientes; los autores señalan la recuperación de la inmunización como una estrategia prioritaria."
+    },
+    {
+      "titulo": "Valorar el contexto sociodemográfico",
+      "texto": "Considerar las condiciones sociales y el acceso a la atención al planificar el seguimiento o el egreso; un mayor índice sociodemográfico poblacional se asoció con menor mortalidad por IRB."
+    }
+  ],
+  "sintesis": "Se analizaron datos de la Carga Mundial de Enfermedad sobre infecciones respiratorias bajas (IRB) en personas de 0 a 19 años en Asia. La mortalidad estandarizada por edad descendió entre 1990 y 2023, pero aumentó 13,9 % anual durante 2021-2023. Las proyecciones estiman un nuevo incremento hacia 2038.",
+  "aplicacionDocente": "En la discusión de un caso de IRB, pedir a los residentes que contrasten estas tendencias asiáticas con la vigilancia local antes de plantear la etiología probable, y que distingan entre datos observados, estimaciones modeladas y proyecciones.",
+  "infografia": "/img/infografias/2027-01-01-burden-trends-and-etiological-shifts-of-lower-respiratory-infections-in-asian-ch.png",
+  "disenoEstudio": "Análisis secundario y modelado poblacional del estudio Carga Mundial de Enfermedad 2023, en población de 0 a 19 años de Asia",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Infecciones respiratorias bajas en Asia: el descenso histórico no garantiza el futuro",
+  "etiquetas": [
+    "infecciones respiratorias bajas",
+    "carga de enfermedad",
+    "mycoplasma pneumoniae",
+    "virus sincitial respiratorio",
+    "epidemiología pediátrica"
+  ],
+  "advertencia": "Se trata de estimaciones modeladas a nivel poblacional en Asia, con proyecciones inciertas, que no permiten inferir causalidad individual ni extrapolarse directamente a Latinoamérica.",
+  "generadoPor": "claude-sonnet-5-6"
+}

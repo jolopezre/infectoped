@@ -1,0 +1,90 @@
+{
+  "id": "2027-01-01-two-distinct-outbreaks-of-extended-spectrum-beta-lactamase-producing-klebsiella-",
+  "estado": "publicado",
+  "pmid": "42675583",
+  "doi": "10.1097/INF.0000000000005386",
+  "titulo": "Two Distinct Outbreaks of Extended-spectrum Beta-lactamase-producing Klebsiella Species in a Neonatal and Pediatric Intensive Care Unit in Switzerland",
+  "tituloEs": "Dos brotes por Klebsiella productora de BLEE en una unidad de cuidados intensivos neonatales y pediátricos",
+  "revista": "The Pediatric infectious disease journal",
+  "autores": [
+    "Kirchner C",
+    "Werlen L",
+    "Guler C",
+    "Seiffert SN",
+    "Binz N",
+    "Egli A",
+    "Seth-Smith HMB",
+    "Cusini A"
+  ],
+  "fechaPublicacion": "2027 Jan 1",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/42675583/",
+  "resumenOriginal": "Background: Healthcare-associated infections caused by Klebsiella spp. are associated with substantial morbidity and mortality in neonatal and pediatric intensive care units. We describe 2 outbreaks of extended-spectrum beta-lactamase-producing Klebsiella michiganensis and Klebsiella pneumoniae in the same unit.\n\nMethods: Weekly screening for extended-spectrum beta-lactamase-producing Enterobacterales and environmental sampling were performed during outbreaks. Isolates were analyzed using whole genome sequencing (WGS; Illumina) and core genome multilocus sequence typing. Selected isolates underwent long-read sequencing (Oxford Nanopore Technology) to assess plasmid transmission. Risk factors for colonization in patients up to 1 month of age were evaluated using univariable and multivariable logistic regression.\n\nResults: During the first outbreak, K. michiganensis was detected in 16.7% (19/114) of screened patients and in 5 environmental samples. During the second outbreak, K. pneumoniae was identified in 14.4% (17/118) of patients and in 3 environmental samples. WGS demonstrated clonal clustering of the K. michiganensis isolates, belonging to ST-231, carrying blaCTX-M-9 and of the K. pneumoniae belonging to ST-469, carrying blaCTX-M-15. Hybrid genome assembly showed that blaCTX-M-carrying plasmids were unrelated, excluding plasmid-mediated transmission. In multivariable analysis, higher gestational age at birth was associated with lower odds of colonization, adjusted for antibiotic exposure, central venous catheter use, ventilation and pediatric index of mortality 2 score. Infection control interventions included reinforcement of standard precautions, sink disinfection and removal of a contaminated sink.\n\nConclusions: WGS elucidated outbreak transmission dynamics, identified environmental reservoirs, and excluded plasmid transmission, thereby informing targeted infection control measures. Low gestational age at birth was identified as a risk factor for colonization.",
+  "mesh": [
+    "Humans",
+    "Klebsiella Infections",
+    "Disease Outbreaks",
+    "beta-Lactamases",
+    "Switzerland",
+    "Infant, Newborn",
+    "Intensive Care Units, Pediatric",
+    "Cross Infection",
+    "Intensive Care Units, Neonatal",
+    "Female",
+    "Infant",
+    "Klebsiella"
+  ],
+  "palabrasClave": [
+    "intensive care unit",
+    "outbreak",
+    "pediatric",
+    "sequencing"
+  ],
+  "temas": [
+    "Resistencia antimicrobiana",
+    "Infecciones asociadas a la atención"
+  ],
+  "puntaje": 28.5,
+  "semana": "2026-S53",
+  "descubiertoEl": "2027-01-01",
+  "publicadoEl": "2027-01-01",
+  "tips": [
+    {
+      "titulo": "Tamizaje semanal durante brotes",
+      "texto": "Ante un brote por enterobacterias productoras de BLEE, considerar el tamizaje semanal de pacientes, estrategia empleada en esta unidad para detectar la colonización."
+    },
+    {
+      "titulo": "Buscar reservorios en el ambiente",
+      "texto": "Incluir muestreo ambiental en la investigación del brote y revisar los lavamanos. En este estudio se intervino con su desinfección y el retiro de uno contaminado."
+    },
+    {
+      "titulo": "Vigilar a menor edad gestacional",
+      "texto": "En pacientes de hasta un mes de edad, prestar especial atención a los nacidos con menor edad gestacional, característica asociada con mayor probabilidad de colonización."
+    },
+    {
+      "titulo": "Reforzar las precauciones estándar",
+      "texto": "Al detectar transmisión, conviene reforzar las precauciones estándar junto con las medidas ambientales, combinación que formó parte del control de estos brotes."
+    },
+    {
+      "titulo": "Solicitar apoyo de secuenciación genómica",
+      "texto": "Si está disponible, considerar la secuenciación del genoma completo para distinguir transmisión clonal de plasmídica y orientar las medidas de control de infecciones."
+    }
+  ],
+  "sintesis": "En una unidad suiza se estudiaron dos brotes por Klebsiella productora de betalactamasas de espectro extendido (BLEE): K. michiganensis (19/114 pacientes tamizados) y K. pneumoniae (17/118). La secuenciación genómica mostró agrupamiento clonal en cada especie, identificó muestras ambientales positivas y descartó transmisión mediada por plásmidos entre ambas.",
+  "aplicacionDocente": "Discutir con residentes un caso de colonizaciones agrupadas: diferenciar colonización de infección, transmisión clonal de plasmídica y plantear qué pacientes tamizar, qué superficies o lavamanos muestrear y qué medidas de control priorizar.",
+  "infografia": "/img/infografias/2027-01-01-two-distinct-outbreaks-of-extended-spectrum-beta-lactamase-producing-klebsiella-.png",
+  "disenoEstudio": "Estudio observacional de dos brotes en una unidad de cuidados intensivos neonatales y pediátricos de Suiza",
+  "nivelEvidencia": "bajo",
+  "fraseInfografia": "Ante un brote por Klebsiella BLEE, investigar pacientes y también lavamanos",
+  "etiquetas": [
+    "infecciones asociadas a la atención de salud",
+    "klebsiella",
+    "resistencia antimicrobiana",
+    "cuidados intensivos neonatales",
+    "control de infecciones"
+  ],
+  "advertencia": "Se trata de un estudio observacional de brotes en una sola unidad, por lo que sus resultados pueden no ser generalizables ni permiten atribuir el control a una intervención específica.",
+  "generadoPor": "claude-sonnet-5-6"
+}
